@@ -218,9 +218,6 @@
 					"@type": "ImageObject",
 					url: siteProfile.ogImageUrl,
 				},
-				mainEntity: {
-					"@id": `${siteProfile.siteUrl}/#faq`,
-				},
 			},
 			{
 				"@type": "Person",
@@ -305,13 +302,6 @@
 				sameAs: siteSameAs,
 				founder: {
 					"@id": schemaIds.person,
-				},
-				aggregateRating: {
-					"@type": "AggregateRating",
-					ratingValue: siteProfile.reviews.ratingValue,
-					reviewCount: siteProfile.reviews.reviewCount,
-					bestRating: "5",
-					worstRating: "1",
 				},
 			},
 			{
@@ -432,7 +422,7 @@
 				/>
 				<img
 					src="/images/hero/hero-600x800.webp"
-					alt="Bernardo Carielo Psicólogo em Vitória ES"
+					alt="Psicólogo Bernardo Carielo em Vitória ES"
 					width="600"
 					height="800"
 					loading="eager"

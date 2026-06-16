@@ -28,6 +28,8 @@ export const NOINDEX_ROUTES: readonly string[] = [
     "/localizacao",
     "/localizacao/psicologo-vitoria-es",
     "/localizacao/psicologo-jardim-da-penha",
+    // Hub de "links na bio" (Instagram) — não deve ser indexado nem competir na busca.
+    "/links",
 ] as const;
 
 // Lastmod real por rota. Cada página estática indexável DEVE ter uma entrada
@@ -60,7 +62,7 @@ export const STATIC_PAGE_LASTMOD: Record<string, string> = {
     "/psicologo-vitoria-es": "2026-04-14",
     "/psicologo-vitoria-es/psicologo-jardim-da-penha": "2026-04-14",
 
-    "/artigos": "2026-04-14",
+    "/artigos": "2026-05-08",
 
     "/politica-editorial": "2026-04-14",
 };

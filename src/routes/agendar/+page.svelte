@@ -97,7 +97,7 @@
 </script>
 
 <SEO
-    title="Agendar consulta | Bernardo Carielo Psicólogo em Vitória ES"
+    title="Agendar consulta | Psicólogo Bernardo Carielo em Vitória ES"
     description="Agende sua consulta com psicólogo em Vitória ES. Atendimento presencial e online com Bernardo Carielo, com agenda online e WhatsApp para tirar dúvidas antes da primeira sessão."
     canonical="https://psicologobernardo.com.br/agendar/"
     jsonLd={agendarSchema}

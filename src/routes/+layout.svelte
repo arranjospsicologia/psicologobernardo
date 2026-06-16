@@ -2,8 +2,16 @@
 	import "$lib/styles/global.css";
 	import "$lib/styles/animations.css";
 	import { Header, Footer } from "$lib";
+	import { page } from "$app/state";
 
 	let { children } = $props();
+
+	// Rotas "bare" (hubs estilo LinkTree): renderizam isoladas, sem a moldura
+	// pesada do site (header/menu/footer). A página gerencia o próprio layout.
+	const BARE_ROUTES = ["/links"];
+	const isBare = $derived(
+		BARE_ROUTES.includes(page.url.pathname.replace(/\/+$/, "") || "/"),
+	);
 </script>
 
 <svelte:head>
@@ -19,10 +27,14 @@
 	<link rel="icon" href="/favicon.ico" />
 </svelte:head>
 
-<Header />
-
-<main>
+{#if isBare}
 	{@render children()}
-</main>
+{:else}
+	<Header />
 
-<Footer />
+	<main>
+		{@render children()}
+	</main>
+
+	<Footer />
+{/if}

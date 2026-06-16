@@ -67,7 +67,7 @@ export const schemaIds = {
 export const siteProfile: SiteProfile = {
     siteUrl: "https://psicologobernardo.com.br",
     siteName: "Psicólogo Bernardo",
-    clinicalBrandName: "Bernardo Carielo Psicólogo",
+    clinicalBrandName: "Psicólogo Bernardo Carielo",
     personName: "Bernardo Carielo",
     fullName: "Bernardo Carielo Macedo de Oliveira Pinto",
     description:
@@ -114,11 +114,11 @@ export const siteProfile: SiteProfile = {
         instagram: "https://www.instagram.com/bcarielo",
         facebook: "https://www.facebook.com/bcarielo",
         googleMapsPlace:
-            "https://www.google.com/maps/place/Bernardo+Carielo+Psic%C3%B3logo/@-20.2798925,-40.3009252,1019m/data=!3m2!1e3!4b1!4m6!3m5!1s0xb8171b61b8e13b:0x5bab77942d3119e5!8m2!3d-20.2798925!4d-40.3009252!16s%2Fg%2F11hdqw304k?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+            "https://www.google.com/maps/place/Psic%C3%B3logo+Bernardo+Carielo/@-20.2798925,-40.3009252,1019m/data=!3m2!1e3!4b1!4m6!3m5!1s0xb8171b61b8e13b:0x5bab77942d3119e5!8m2!3d-20.2798925!4d-40.3009252!16s%2Fg%2F11hdqw304k?entry=ttu&g_ep=EgoyMDI2MDUwNi4wIKXMDSoASAFQAw%3D%3D",
         googleMapsQuery:
             "https://maps.google.com/?q=Rua+Darcy+Grij%C3%B3,+50,+Jardim+da+Penha,+Vit%C3%B3ria,+ES",
         googleMapsEmbed:
-            "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1871.2565968762556!2d-40.29407481177918!3d-20.279014427004878!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xb8171b61b8e13b%3A0x5bab77942d3119e5!2sPsic%C3%B3logo%20-%20Bernardo%20Carielo%20Macedo%20de%20Oliveira%20Pinto!5e0!3m2!1spt-BR!2sbr!4v1763333002406!5m2!1spt-BR!2sbr",
+            "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4439.33621464563!2d-40.300925199999995!3d-20.2798925!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xb8171b61b8e13b%3A0x5bab77942d3119e5!2sPsic%C3%B3logo%20Bernardo%20Carielo!5e1!3m2!1spt-BR!2sbr!4v1778290534436!5m2!1spt-BR!2sbr",
         arranjos: "https://arranjospsicologia.com.br",
         arranjosProjects: "https://arranjospsicologia.com.br/projetos",
     },

@@ -23,7 +23,7 @@
                 "@type": "ContactPage",
                 "@id": "https://psicologobernardo.com.br/contato/#webpage",
                 url: "https://psicologobernardo.com.br/contato/",
-                name: "Contato - Bernardo Carielo Psicólogo",
+                name: "Contato - Psicólogo Bernardo Carielo",
                 description:
                     "Entre em contato para agendar sua consulta. Atendimento presencial em Vitória e online.",
                 isPartOf: {

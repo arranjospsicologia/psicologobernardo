@@ -32,7 +32,10 @@
       "Bash(git config *)",
       "Bash(ssh -T git@github.com)",
       "Bash(git add *)",
-      "Bash(git commit -m ' *)"
+      "Bash(git commit -m ' *)",
+      "Bash(git push *)",
+      "Bash(git fetch *)",
+      "Bash(git ls-tree *)"
     ],
     "additionalDirectories": [
       "c:\\Users\\bcari\\OneDrive\\Desktop\\Projetos\\site_psicologo_bernardo\\src\\routes\\psicologo-vitoria-es"

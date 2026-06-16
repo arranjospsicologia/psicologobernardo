@@ -53,7 +53,7 @@
 </script>
 
 <SEO
-    title="Como Posso Ajudar | Bernardo Carielo Psicólogo em Vitória ES"
+    title="Como Posso Ajudar | Psicólogo Bernardo Carielo em Vitória ES"
     description="Veja em quais contextos a psicoterapia pode ajudar: ansiedade, depressão, burnout, autoestima e relacionamentos. Atendimento presencial em Vitória e online."
     canonical="https://psicologobernardo.com.br/experiencia/"
     {jsonLd}

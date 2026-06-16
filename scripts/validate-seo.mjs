@@ -37,6 +37,8 @@ const NOINDEX_ROUTES = [
     "/localizacao",
     "/localizacao/psicologo-vitoria-es",
     "/localizacao/psicologo-jardim-da-penha",
+    // Hub de "links na bio" (Instagram) — noindex,follow e fora do sitemap.
+    "/links",
 ];
 const ROUTES_DIR = path.join(ROOT, "src", "routes");
 

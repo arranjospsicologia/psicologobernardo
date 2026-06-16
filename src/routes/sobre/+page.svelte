@@ -166,7 +166,7 @@
                             /images/sobre/bernardo-profissional-450w.webp 450w,
                             /images/sobre/bernardo-profissional.webp 900w"
                     sizes="(max-width: 480px) 225px, 450px"
-                    alt="Bernardo Carielo Psicólogo clínico em Vitória ES"
+                    alt="Psicólogo Bernardo Carielo, clínico em Vitória ES"
                     width="450"
                     height="600"
                     loading="eager"

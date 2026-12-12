@@ -220,7 +220,7 @@
 </script>
 
 <SEO
-    title={`${post.title} - Psicólogo Bernardo`}
+    title={post.seoTitle ?? `${post.title} - Psicólogo Bernardo`}
     description={post.description}
     canonical={`https://psicologobernardo.com.br/${post.categorySlug}/${post.slug}/`}
     type="article"

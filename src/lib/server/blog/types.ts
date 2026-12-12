@@ -16,6 +16,8 @@ export interface BlogFaqItem {
 export interface BlogFrontmatter {
     slug: string;
     title: string;
+    /** Título curto só para a aba e o Google (tag <title>). Se ausente, usa title. */
+    seoTitle?: string;
     description: string;
     category: BlogCategorySlug;
     date: string;
@@ -43,6 +45,7 @@ export interface BlogFrontmatter {
 export interface BlogPostIndexItem {
     slug: string;
     title: string;
+    seoTitle?: string;
     description: string;
     categorySlug: BlogCategorySlug;
     categoryLabel: string;

@@ -73,6 +73,7 @@ function loadAllPosts(): BlogPostFull[] {
             return {
                 slug: frontmatter.slug,
                 title: frontmatter.title,
+                seoTitle: frontmatter.seoTitle,
                 description: frontmatter.description,
                 categorySlug: frontmatter.category,
                 categoryLabel: frontmatter.categoryLabel ?? category.label,

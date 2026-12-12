@@ -1,7 +1,8 @@
 ---
 slug: "seis-condicoes-carl-rogers"
 title: "As Seis Condições Necessárias e Suficientes para a Mudança Terapêutica: O Legado de Carl Rogers"
-description: "Carl Rogers afirmou que são necessárias seis condições para a mudança terapêutica. Entenda o que são as condições centrais (empatia, aceitação, congruência) e as ocultas."
+seoTitle: "As 6 condições de Carl Rogers para a mudança terapêutica"
+description: "Empatia, aceitação e congruência são três das seis condições que Carl Rogers descreveu para a mudança na terapia. Entenda cada uma em linguagem simples."
 category: "acp"
 categoryLabel: "Abordagem Centrada na Pessoa"
 date: "2026-01-28"

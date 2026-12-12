@@ -1,7 +1,8 @@
 ---
 slug: "ciumes-excessivo-cuidado-controle"
 title: "Ciúmes excessivo: quando o cuidado vira controle e sufoca a relação"
-description: "O ciúmes excessivo nasce da insegurança e pode transformar amor em controle. Entenda os sinais, a visão da ACP sobre posse e como a terapia pode ajudar."
+seoTitle: "Ciúmes excessivo: quando o cuidado vira controle"
+description: "O ciúme demais costuma nascer da insegurança e pode virar controle. Veja os sinais, como isso pesa na relação e como a terapia pode ajudar."
 category: "saude-mental"
 categoryLabel: "Saúde Mental"
 date: "2026-01-27"

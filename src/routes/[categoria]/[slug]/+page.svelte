@@ -83,7 +83,7 @@
                         "@type": "ListItem",
                         position: 2,
                         name: category.label,
-                        item: `https://psicologobernardo.com.br/${post.categorySlug}`,
+                        item: `https://psicologobernardo.com.br/${post.categorySlug}/`,
                     },
                     {
                         "@type": "ListItem",

@@ -18,6 +18,25 @@
 		function gtag() { dataLayer.push(arguments); }
 		gtag('js', new Date());
 		gtag('config', 'G-WQ4XBV7333', { anonymize_ip: true });
+
+		// Requer "Cliques de saída" desativado na medição otimizada do GA4.
+		// Conta a intenção de contato sem enviar a URL, a mensagem ou a página temática.
+		document.addEventListener('click', function (event) {
+			if (event.defaultPrevented || !(event.target instanceof Element)) return;
+			const link = event.target.closest('a[href]');
+			if (!link) return;
+
+			const url = new URL(link.href, document.baseURI);
+			if (url.protocol !== 'https:') return;
+			if (url.hostname !== 'wa.me' && url.hostname !== 'api.whatsapp.com') return;
+
+			gtag('event', 'clique_contato', {
+				send_to: 'G-WQ4XBV7333',
+				page_location: 'https://psicologobernardo.com.br/',
+				page_title: 'Contato',
+				page_referrer: ''
+			});
+		});
 	</script>
 	%sveltekit.head%
 </head>

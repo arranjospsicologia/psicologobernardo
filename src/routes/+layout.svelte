@@ -2,6 +2,7 @@
 	import "$lib/styles/global.css";
 	import "$lib/styles/animations.css";
 	import { Header, Footer } from "$lib";
+	import CookieNotice from "$lib/components/CookieNotice.svelte";
 	import { page } from "$app/state";
 
 	let { children } = $props();
@@ -38,3 +39,5 @@
 
 	<Footer />
 {/if}
+
+<CookieNotice />

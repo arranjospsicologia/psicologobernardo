@@ -1,7 +1,8 @@
 ---
 slug: "aceitacao-incondicional"
 title: "Aceitação Incondicional: aprendendo a se acolher (mesmo com os defeitos)"
-description: "A aceitação incondicional não é passividade. Entenda como aprender a se acolher, com suas luzes e sombras, transforma a relação consigo mesmo."
+seoTitle: "Aceitação positiva incondicional: o que é, segundo Carl Rogers"
+description: "O que Carl Rogers chamou de aceitação positiva incondicional, por que ela não é passividade e como ajuda você a se acolher, com luzes e sombras."
 category: "acp"
 categoryLabel: "Abordagem Centrada na Pessoa"
 date: "2026-02-02"

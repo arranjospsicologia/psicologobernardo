@@ -30,7 +30,7 @@
 <section class="legal-hero">
     <div class="container">
         <h1>Política de Privacidade</h1>
-        <p>Última atualização: 25 de março de 2026</p>
+        <p>Última atualização: 16 de dezembro de 2026</p>
     </div>
 </section>
 
@@ -144,9 +144,13 @@
 
             <h3>3.2. Dados coletados automaticamente</h3>
             <p>
-                Este site <strong>não utiliza ferramentas de analytics de terceiros</strong>
-                (como Google Analytics) e não coleta dados de navegação automaticamente.
-                Não há rastreamento de comportamento, perfil publicitário ou cookies de analytics.
+                Este site utiliza o <strong>Google Analytics</strong> para entender, de forma
+                agregada, como as pessoas chegam e navegam pelas páginas (por exemplo: páginas
+                visitadas, tempo de permanência, tipo de dispositivo, cidade aproximada e origem
+                do acesso). Essas informações servem apenas para melhorar o conteúdo e a
+                navegação do site. O endereço IP é tratado de forma anonimizada pelo Google
+                Analytics, não há perfil publicitário nem remarketing, e esses dados nunca são
+                cruzados com informações de contato ou dados clínicos.
             </p>
             <p>
                 Algumas páginas incorporam recursos externos sob demanda: mapas do Google Maps
@@ -221,6 +225,10 @@
             <ul>
                 <li>Quando exigido por lei ou ordem judicial</li>
                 <li>Para proteção de direitos, propriedade ou segurança</li>
+                <li>
+                    Dados de navegação agregados e anonimizados processados pelo Google
+                    Analytics, como descrito na seção 3.2
+                </li>
             </ul>
 
             <div class="legal-highlight">
@@ -237,9 +245,21 @@
         <section id="cookies" class="legal-section">
             <h2>7. Cookies e Tecnologias Similares</h2>
             <p>
-                Este site <strong>não utiliza cookies de rastreamento, analytics ou publicidade</strong>.
-                Não há perfil de comportamento, remarketing ou qualquer cookie de terceiros
-                instalado para fins de rastreamento durante a navegação.
+                Este site utiliza <strong>cookies de análise de tráfego</strong> do Google
+                Analytics (como <code>_ga</code> e <code>_ga_*</code>), que podem permanecer no
+                navegador por até 2 anos. Eles ajudam a contar visitas e entender quais páginas
+                são mais úteis, de forma agregada. Este site <strong>não utiliza cookies de
+                publicidade ou remarketing</strong>. Saiba mais em
+                <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR"
+                    target="_blank" rel="noopener">Como o Google usa dados de sites parceiros</a>.
+            </p>
+            <p>
+                Você pode apagar ou bloquear esses cookies a qualquer momento nas configurações
+                do seu navegador, ou instalar o
+                <a href="https://tools.google.com/dlpage/gaoptout?hl=pt-BR" target="_blank"
+                    rel="noopener">complemento de desativação do Google Analytics</a>. Ao clicar
+                em "Ok" no aviso de cookies, essa escolha fica guardada no seu navegador por
+                12 meses, para que o aviso não apareça a cada visita.
             </p>
             <p>
                 Recursos incorporados de terceiros (Google Maps, Doctoralia, Trustindex) podem

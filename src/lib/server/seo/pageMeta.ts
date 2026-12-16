@@ -62,7 +62,7 @@ export const STATIC_PAGE_LASTMOD: Record<string, string> = {
     "/psicologo-vitoria-es": "2026-04-14",
     "/psicologo-vitoria-es/psicologo-jardim-da-penha": "2026-04-14",
 
-    "/artigos": "2026-05-08",
+    "/artigos": "2026-12-15",
 
     "/politica-editorial": "2026-04-14",
 };

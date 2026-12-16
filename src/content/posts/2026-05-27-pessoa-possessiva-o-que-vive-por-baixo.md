@@ -1,7 +1,8 @@
 ---
 slug: "pessoa-possessiva-o-que-vive-por-baixo"
 title: "O que é ser uma pessoa possessiva: o que vive por baixo"
-description: "Possessiva é um adjetivo que parece fechar o assunto. Entenda o que o gesto possessivo costuma esconder, sem romantizar nem condenar, e por que o rótulo importa menos que a experiência."
+seoTitle: "Pessoa possessiva: o que vive por baixo desse jeito de amar"
+description: "Ser possessivo costuma esconder medo e insegurança. Um olhar cuidadoso, sem julgar nem romantizar, sobre o que move o gesto possessivo nas relações."
 category: "saude-mental"
 date: "2026-05-27"
 publishedOrder: 0

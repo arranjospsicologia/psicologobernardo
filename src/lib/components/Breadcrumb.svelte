@@ -1,4 +1,6 @@
 <script lang="ts">
+    import { absoluteSiteUrl } from "$lib/seo/trailingSlash";
+
     interface BreadcrumbItem {
         name: string;
         href?: string;
@@ -19,9 +21,7 @@
             "@type": "ListItem",
             position: index + 1,
             name: item.name,
-            item: item.href
-                ? `https://psicologobernardo.com.br${item.href}`
-                : undefined,
+            item: item.href ? absoluteSiteUrl(item.href) : undefined,
         })),
     );
 

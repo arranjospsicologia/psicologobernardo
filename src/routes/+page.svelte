@@ -321,8 +321,8 @@
 </script>
 
 <SEO
-	title="Psicólogo em Vitória ES | Consultório em Jardim da Penha | Bernardo Carielo"
-	description="Psicólogo em Vitória com consultório em Jardim da Penha, em frente à UFES. Atendimento presencial e online. Agende uma primeira conversa sem compromisso pelo WhatsApp."
+	title="Psicólogo em Vitória (ES), Jardim da Penha | Bernardo Carielo"
+	description="Psicólogo em Jardim da Penha, Vitória (ES), em frente à UFES. Atendimento presencial e online pela Abordagem Centrada na Pessoa. Agende pelo WhatsApp."
 	canonical="https://psicologobernardo.com.br/"
 	image={siteProfile.ogImageUrl}
 	imageAlt="Bernardo Carielo, psicólogo em Vitória ES"

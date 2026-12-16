@@ -1,4 +1,5 @@
 import { redirect, type Handle } from '@sveltejs/kit';
+import { addTrailingSlashToInternalLinks } from '$lib/seo/trailingSlash';
 
 // Map of old blog URLs to new category-based URLs
 const blogRedirects: Record<string, string> = {
@@ -112,5 +113,16 @@ export const handle: Handle = async ({ event, resolve }) => {
         throw redirect(301, '/artigos');
     }
 
-    return resolve(event);
+    // Junta o HTML inteiro antes de corrigir os links, para nunca cortar um
+    // `href` ao meio entre dois pedaços da página.
+    let html = '';
+    return resolve(event, {
+        transformPageChunk: ({ html: chunk, done }) => {
+            html += chunk;
+            if (!done) return '';
+            const result = addTrailingSlashToInternalLinks(html);
+            html = '';
+            return result;
+        }
+    });
 };

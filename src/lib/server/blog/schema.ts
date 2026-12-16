@@ -145,6 +145,9 @@ export function validateFrontmatter(
 ): BlogFrontmatter {
     const slug = isNonEmptyString(input.slug) ? input.slug.trim() : slugHint;
     const title = isNonEmptyString(input.title) ? input.title.trim() : null;
+    const seoTitle = isNonEmptyString(input.seoTitle)
+        ? input.seoTitle.trim()
+        : undefined;
     const description = isNonEmptyString(input.description)
         ? input.description.trim()
         : null;
@@ -201,6 +204,7 @@ export function validateFrontmatter(
     return {
         slug,
         title,
+        seoTitle,
         description,
         category: category as BlogCategorySlug,
         date,

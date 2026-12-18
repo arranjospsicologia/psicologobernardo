@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { entityNodes } from "$lib/seo/entities";
     import { Section, Button, Breadcrumb, SEO, buildWhatsAppUrl, schemaIds } from "$lib";
     import { Phone, ChevronDown } from "lucide-svelte";
 
@@ -35,11 +36,13 @@
     let anxietySchema = $derived({
         "@context": "https://schema.org",
         "@graph": [
+            ...entityNodes(),
             {
                 "@type": "WebPage",
                 "@id": "https://psicologobernardo.com.br/experiencia/ansiedade/#webpage",
                 url: "https://psicologobernardo.com.br/experiencia/ansiedade/",
                 name: "Psicólogo para Ansiedade em Vitória ES - Acolhimento Humanizado",
+                inLanguage: "pt-BR",
                 isPartOf: {
                     "@id": schemaIds.website,
                 },
@@ -50,9 +53,10 @@
             {
                 "@type": "Article",
                 "@id": "https://psicologobernardo.com.br/experiencia/ansiedade/#article",
-                headline:
-                    "Psicólogo para Ansiedade em Vitória ES – Acolhimento Humanizado",
-                name: "Ansiedade: Como a Psicoterapia pode ajudar?",
+                headline: "Psicólogo para Ansiedade em Vitória ES – Acolhimento Humanizado",
+                name: "Psicólogo para Ansiedade em Vitória ES – Acolhimento Humanizado",
+                datePublished: "2025-12-16",
+                dateModified: "2026-04-21",
                 description:
                     "Psicólogo para ansiedade em Vitória ES. Acolhimento humanizado com a Abordagem Centrada na Pessoa. Atendimento presencial em Jardim da Penha e online.",
                 author: {
@@ -76,6 +80,7 @@
             },
             {
                 "@type": "FAQPage",
+                "@id": "https://psicologobernardo.com.br/experiencia/ansiedade/#faq",
                 mainEntity: faqItems.map((item) => ({
                     "@type": "Question",
                     name: item.question,

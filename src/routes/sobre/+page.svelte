@@ -1,5 +1,6 @@
 ﻿<script lang="ts">
-    import { Section, Button, Card, Breadcrumb, SEO, buildWhatsAppUrl, getFullStreetAddress, schemaIds, siteProfile, siteSameAs } from "$lib";
+    import { organizationNode, personFullNode, websiteNode } from "$lib/seo/entities";
+    import { Section, Button, Card, Breadcrumb, SEO, buildWhatsAppUrl, getFullStreetAddress, schemaIds, siteProfile } from "$lib";
     import {
         Heart,
         Clock,
@@ -30,6 +31,7 @@
                 "@id": "https://psicologobernardo.com.br/sobre/#webpage",
                 url: "https://psicologobernardo.com.br/sobre/",
                 name: "Sobre Bernardo Carielo – Psicólogo em Vitória ES | Abordagem Centrada na Pessoa",
+                inLanguage: "pt-BR",
                 isPartOf: {
                     "@id": schemaIds.website,
                 },
@@ -37,18 +39,7 @@
                     "@id": schemaIds.person,
                 },
             },
-            {
-                "@type": "Person",
-                "@id": schemaIds.person,
-                name: siteProfile.personName,
-                alternateName: siteProfile.fullName,
-                identifier: siteProfile.crp,
-                url: "https://psicologobernardo.com.br/sobre/",
-                image: "https://psicologobernardo.com.br/images/bernardo-avatar.jpg",
-                jobTitle: "Psicólogo Clínico",
-                worksFor: {
-                    "@id": schemaIds.organization,
-                },
+            personFullNode({
                 alumniOf: [
                     {
                         "@type": "EducationalOrganization",
@@ -70,18 +61,10 @@
                     "Ansiedade",
                     "Depressão",
                 ],
-                address: {
-                    "@type": "PostalAddress",
-                    streetAddress:
-                        "Rua Darcy Grijó, 50, Sala 409, Ed. Madison Office Tower",
-                    addressLocality: "Vitória",
-                    addressRegion: "ES",
-                    postalCode: siteProfile.address.postalCode,
-                    addressCountry: "BR",
-                },
-                telephone: siteProfile.phoneHref.replace("tel:", ""),
-                sameAs: [...siteSameAs],
-            },
+                workLocation: { "@id": schemaIds.organization },
+            }),
+            websiteNode(),
+            organizationNode(),
         ],
     };
 

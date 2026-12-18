@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { entityNodes } from "$lib/seo/entities";
     import { Section, Button, Breadcrumb, SEO, buildWhatsAppUrl, schemaIds } from "$lib";
     import { Phone, ChevronDown } from "lucide-svelte";
 
@@ -35,11 +36,13 @@
     let experienceSchema = $derived({
         "@context": "https://schema.org",
         "@graph": [
+            ...entityNodes(),
             {
                 "@type": "WebPage",
                 "@id": "https://psicologobernardo.com.br/experiencia/relacionamento/#webpage",
                 url: "https://psicologobernardo.com.br/experiencia/relacionamento/",
                 name: "Psicólogo para Relacionamentos em Vitória ES",
+                inLanguage: "pt-BR",
                 isPartOf: {
                     "@id": schemaIds.website,
                 },
@@ -51,7 +54,9 @@
                 "@type": "Article",
                 "@id": "https://psicologobernardo.com.br/experiencia/relacionamento/#article",
                 headline: "Psicólogo para Relacionamentos em Vitória ES",
-                name: "Relacionamentos: Como a Psicoterapia pode ajudar?",
+                name: "Psicólogo para Relacionamentos em Vitória ES",
+                datePublished: "2025-12-16",
+                dateModified: "2026-04-21",
                 description:
                     "Psicólogo para dificuldades de relacionamento em Vitória ES. Terapia para conflitos, comunicação e padrões que se repetem. Atendimento presencial em Jardim da Penha e online.",
                 author: {
@@ -75,6 +80,7 @@
             },
             {
                 "@type": "FAQPage",
+                "@id": "https://psicologobernardo.com.br/experiencia/relacionamento/#faq",
                 mainEntity: faqItems.map((item) => ({
                     "@type": "Question",
                     name: item.question,

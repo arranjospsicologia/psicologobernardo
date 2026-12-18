@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { entityNodes } from "$lib/seo/entities";
     import { Breadcrumb, Button, Card, SEO, Section } from "$lib";
     import {
         CircleAlert,
@@ -26,6 +27,7 @@
     const jsonLd = {
         "@context": "https://schema.org",
         "@graph": [
+            ...entityNodes(),
             {
                 "@type": "WebPage",
                 "@id": "https://psicologobernardo.com.br/experiencia/#webpage",

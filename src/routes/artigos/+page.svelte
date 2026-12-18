@@ -2,7 +2,8 @@
     import "$lib/styles/blog.css";
     import { Section, Button, Breadcrumb, SEO, Pagination } from "$lib";
     import { Phone, Calendar, Clock, ArrowRight } from "lucide-svelte";
-    import { buildWhatsAppUrl } from "$lib/data/siteProfile";
+    import { buildWhatsAppUrl, schemaIds } from "$lib/data/siteProfile";
+    import { entityNodes } from "$lib/seo/entities";
     import type { PageData } from "./$types";
 
     let { data }: { data: PageData } = $props();
@@ -13,16 +14,21 @@
 
     const blogSchema = {
         "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        name: "Artigos - Psicólogo Bernardo",
-        description:
-            "Reflexões, dicas e conteúdos sobre saúde mental e psicologia",
-        url: "https://psicologobernardo.com.br/artigos/",
-        author: {
-            "@type": "Person",
-            name: "Bernardo Carielo",
-            jobTitle: "Psicólogo",
-        },
+        "@graph": [
+            ...entityNodes(),
+            {
+                "@type": "CollectionPage",
+                "@id": "https://psicologobernardo.com.br/artigos/#webpage",
+                name: "Artigos - Psicólogo Bernardo",
+                description:
+                    "Reflexões, dicas e conteúdos sobre saúde mental e psicologia",
+                url: "https://psicologobernardo.com.br/artigos/",
+                inLanguage: "pt-BR",
+                isPartOf: { "@id": schemaIds.website },
+                about: { "@id": schemaIds.organization },
+                author: { "@id": schemaIds.person },
+            },
+        ],
     };
 </script>
 

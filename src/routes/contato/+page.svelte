@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { entityNodes } from "$lib/seo/entities";
     import { Section, Button, Breadcrumb, SEO, TrustPanel } from "$lib";
     import {
         CalendarDays,
@@ -19,6 +20,7 @@
     const contactSchema = {
         "@context": "https://schema.org",
         "@graph": [
+            ...entityNodes(),
             {
                 "@type": "ContactPage",
                 "@id": "https://psicologobernardo.com.br/contato/#webpage",

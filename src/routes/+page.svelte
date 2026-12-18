@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { organizationFullNode, personFullNode } from "$lib/seo/entities";
 	import {
 		Button,
 		Section,
@@ -11,7 +12,6 @@
 		getFullStreetAddress,
 		schemaIds,
 		siteProfile,
-		siteSameAs,
 		primaryServiceItems,
 		experienceNavItems,
 	} from "$lib";
@@ -208,6 +208,7 @@
 				url: `${siteProfile.siteUrl}/`,
 				name: siteProfile.clinicalBrandName,
 				description: siteProfile.description,
+				inLanguage: "pt-BR",
 				isPartOf: {
 					"@id": schemaIds.website,
 				},
@@ -219,91 +220,8 @@
 					url: siteProfile.ogImageUrl,
 				},
 			},
-			{
-				"@type": "Person",
-				"@id": schemaIds.person,
-				name: siteProfile.personName,
-				alternateName: siteProfile.fullName,
-				jobTitle: "Psicólogo",
-				worksFor: {
-					"@id": schemaIds.organization,
-				},
-			},
-			{
-				"@type": ["ProfessionalService", "LocalBusiness"],
-				"@id": schemaIds.organization,
-				name: siteProfile.clinicalBrandName,
-				description: siteProfile.description,
-				url: `${siteProfile.siteUrl}/`,
-				image: [
-					siteProfile.ogImageUrl,
-					`${siteProfile.siteUrl}/images/hero/hero-600x800.webp`,
-				],
-				logo: {
-					"@type": "ImageObject",
-					url: siteProfile.logoUrl,
-				},
-				telephone: siteProfile.phoneHref.replace("tel:", ""),
-				email: siteProfile.officialEmail,
-				priceRange: "$$",
-				currenciesAccepted: "BRL",
-				paymentAccepted: "Dinheiro, Transferência Bancária, PIX",
-				hasMap: siteProfile.externalLinks.googleMapsPlace,
-				geo: {
-					"@type": "GeoCoordinates",
-					latitude: siteProfile.coordinates.latitude,
-					longitude: siteProfile.coordinates.longitude,
-				},
-				address: {
-					"@type": "PostalAddress",
-					streetAddress: `${siteProfile.address.streetAddress}, ${siteProfile.address.extendedAddress}`,
-					addressLocality: siteProfile.address.city,
-					addressRegion: siteProfile.address.state,
-					postalCode: siteProfile.address.postalCode,
-					addressCountry: siteProfile.address.country,
-				},
-				areaServed: [
-					{
-						"@type": "City",
-						name: siteProfile.address.city,
-						containedInPlace: {
-							"@type": "State",
-							name: "Espírito Santo",
-						},
-					},
-					{
-						"@type": "Country",
-						name: "Brasil",
-					},
-				],
-				openingHoursSpecification: [
-					{
-						"@type": "OpeningHoursSpecification",
-						dayOfWeek: [
-							"https://schema.org/Monday",
-							"https://schema.org/Tuesday",
-							"https://schema.org/Wednesday",
-							"https://schema.org/Thursday",
-							"https://schema.org/Friday",
-						],
-						opens: siteProfile.hours.opens,
-						closes: siteProfile.hours.closes,
-					},
-				],
-				contactPoint: [
-					{
-						"@type": "ContactPoint",
-						contactType: "appointments",
-						telephone: siteProfile.phoneHref.replace("tel:", ""),
-						email: siteProfile.officialEmail,
-						availableLanguage: ["pt-BR"],
-					},
-				],
-				sameAs: siteSameAs,
-				founder: {
-					"@id": schemaIds.person,
-				},
-			},
+			personFullNode(),
+			organizationFullNode(),
 			{
 				"@type": "FAQPage",
 				"@id": `${siteProfile.siteUrl}/#faq`,

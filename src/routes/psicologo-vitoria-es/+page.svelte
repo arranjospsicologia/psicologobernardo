@@ -2,7 +2,13 @@
     import "$lib/styles/location.css";
     import { Section, Button, Breadcrumb, SEO, TrustPanel } from "$lib";
     import { ChevronDown, MapPin, Phone } from "lucide-svelte";
-    import { buildWhatsAppUrl, siteProfile } from "$lib/data/siteProfile";
+    import { buildWhatsAppUrl, schemaIds, siteProfile } from "$lib/data/siteProfile";
+    import {
+        organizationFullNode,
+        personNode,
+        vitoriaCity,
+        websiteNode,
+    } from "$lib/seo/entities";
 
     const whatsappUrl = buildWhatsAppUrl(
         "Olá, vi a página de psicólogo em Vitória e gostaria de conversar.",
@@ -45,33 +51,23 @@
     const jsonLd = {
         "@context": "https://schema.org",
         "@graph": [
+            websiteNode(),
+            organizationFullNode(),
+            personNode(),
             {
                 "@type": "WebPage",
-                "@id": `${siteProfile.siteUrl}/psicologo-vitoria-es/#webpage`,
+                "@id": `${pageUrl}#webpage`,
                 url: pageUrl,
                 name: "Psicólogo em Vitória ES | Consultório em Jardim da Penha",
                 description:
                     "Psicólogo em Vitória ES com consultório em Jardim da Penha, em frente à UFES. Psicoterapia individual e terapia de casal com escuta ética e humana.",
-                breadcrumb: {
-                    "@type": "BreadcrumbList",
-                    itemListElement: [
-                        {
-                            "@type": "ListItem",
-                            position: 1,
-                            name: "Início",
-                            item: siteProfile.siteUrl + "/",
-                        },
-                        {
-                            "@type": "ListItem",
-                            position: 2,
-                            name: "Psicólogo em Vitória ES",
-                            item: pageUrl,
-                        },
-                    ],
-                },
+                inLanguage: "pt-BR",
+                isPartOf: { "@id": schemaIds.website },
+                about: { "@id": schemaIds.organization },
             },
             {
                 "@type": "FAQPage",
+                "@id": `${pageUrl}#faq`,
                 mainEntity: faqContent.map((item) => ({
                     "@type": "Question",
                     name: item.question,
@@ -82,36 +78,12 @@
                 })),
             },
             {
-                "@type": "ProfessionalService",
-                "@id": `${siteProfile.siteUrl}/psicologo-vitoria-es/#professionalservice`,
-                name: siteProfile.clinicalBrandName,
-                url: pageUrl,
-                telephone: siteProfile.phoneHref.replace("tel:", ""),
-                areaServed: [
-                    {
-                        "@type": "City",
-                        name: "Vitória",
-                        containedInPlace: {
-                            "@type": "State",
-                            name: "Espírito Santo",
-                            alternateName: "ES",
-                        },
-                    },
-                ],
-                address: {
-                    "@type": "PostalAddress",
-                    streetAddress: `${siteProfile.address.streetAddress}, ${siteProfile.address.extendedAddress}`,
-                    addressLocality: siteProfile.address.city,
-                    addressRegion: siteProfile.address.state,
-                    postalCode: siteProfile.address.postalCode,
-                    addressCountry: siteProfile.address.country,
-                },
-                geo: {
-                    "@type": "GeoCoordinates",
-                    latitude: siteProfile.coordinates.latitude,
-                    longitude: siteProfile.coordinates.longitude,
-                },
-                openingHours: "Mo-Fr 13:30-21:00",
+                "@type": "Service",
+                "@id": `${pageUrl}#service`,
+                name: "Atendimento psicológico em Vitória ES",
+                serviceType: "Psicoterapia",
+                provider: { "@id": schemaIds.organization },
+                areaServed: vitoriaCity,
             },
         ],
     };

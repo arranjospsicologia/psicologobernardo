@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { entityNodes, vitoriaCity } from "$lib/seo/entities";
     import { Section, Button, Breadcrumb, SEO, TrustPanel, buildWhatsAppUrl, schemaIds, siteProfile } from "$lib";
     import {
         Phone,
@@ -47,6 +48,7 @@
     const serviceSchema = $derived({
         "@context": "https://schema.org",
         "@graph": [
+            ...entityNodes(),
             {
                 "@type": "WebPage",
                 "@id": "https://psicologobernardo.com.br/servicos/terapia-online/#webpage",
@@ -77,16 +79,11 @@
                 ],
                 availableChannel: {
                     "@type": "ServiceChannel",
-                    serviceUrl: "https://meet.google.com",
+                    serviceUrl: "https://psicologobernardo.com.br/agendar/",
                     serviceLocation: {
                         "@type": "Place",
                         name: "Consultório Virtual",
                     },
-                },
-                offers: {
-                    "@type": "Offer",
-                    url: "https://psicologobernardo.com.br/agendar/",
-                    priceCurrency: "BRL",
                 },
             },
             {

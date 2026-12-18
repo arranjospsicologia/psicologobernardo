@@ -10,6 +10,11 @@
         siteProfile,
     } from "$lib";
     import {
+        organizationNode,
+        personNode,
+        websiteNode,
+    } from "$lib/seo/entities";
+    import {
         Phone,
         Calendar,
         Clock,
@@ -41,12 +46,15 @@
             ),
     );
 
-    // Helper for about items
-    const aboutItems = $derived([
-        {
-            "@type": "Thing",
-            name: category.label,
-        },
+    const tagLabel = (t: string) =>
+        t.toLowerCase() === "acp"
+            ? "Abordagem Centrada na Pessoa"
+            : t.charAt(0).toUpperCase() + t.slice(1);
+
+    // Helper for about items (sem repetições)
+    const aboutItems = $derived(
+        [
+        category.label,
         ...(post.tags
             ? post.tags
                   .filter(
@@ -56,20 +64,36 @@
                           !t.toLowerCase().includes("saúde mental") &&
                           t !== post.categorySlug,
                   )
-                  .map((t) => ({
-                      "@type": "Thing",
-                      name:
-                          t.toLowerCase() === "acp"
-                              ? "Abordagem Centrada na Pessoa"
-                              : t.charAt(0).toUpperCase() + t.slice(1),
-                  }))
+                  .map(tagLabel)
             : []),
-    ]);
+        ]
+            .filter(
+                (name, i, arr) =>
+                    arr.findIndex(
+                        (n) => n.toLowerCase() === name.toLowerCase(),
+                    ) === i,
+            )
+            .map((name) => ({ "@type": "Thing", name })),
+    );
+
+    const keywordList = $derived(
+        (post.tags ?? [])
+            .map(tagLabel)
+            .filter(
+                (name, i, arr) =>
+                    arr.findIndex(
+                        (n) => n.toLowerCase() === name.toLowerCase(),
+                    ) === i,
+            ),
+    );
 
     // Schema Generator
     const postSchema = $derived({
         "@context": "https://schema.org",
         "@graph": [
+            websiteNode(),
+            organizationNode(),
+            personNode(),
             {
                 "@type": "BreadcrumbList",
                 itemListElement: [
@@ -98,6 +122,7 @@
                 "@id": `https://psicologobernardo.com.br/${post.categorySlug}/${post.slug}/#webpage`,
                 url: `https://psicologobernardo.com.br/${post.categorySlug}/${post.slug}/`,
                 name: `${post.title} - Psicólogo Bernardo`,
+                inLanguage: "pt-BR",
                 isPartOf: {
                     "@id": schemaIds.website,
                 },
@@ -106,17 +131,12 @@
                 },
             },
             {
-                "@type": post.schemaType || "BlogPosting",
+                "@type": "BlogPosting",
                 "@id": `https://psicologobernardo.com.br/${post.categorySlug}/${post.slug}/#article`,
                 headline: post.title,
                 name: post.title,
                 description: post.description,
-                image: {
-                    "@type": "ImageObject",
-                    url: `https://psicologobernardo.com.br${post.image}`,
-                    width: 800,
-                    height: 450,
-                },
+                image: `https://psicologobernardo.com.br${post.image}`,
                 datePublished: convertToISO(post.date),
                 dateModified: post.lastReviewed
                     ? convertToISO(post.lastReviewed)
@@ -130,7 +150,7 @@
                 inLanguage: "pt-BR",
                 isAccessibleForFree: true,
                 articleSection: post.categoryLabel,
-                keywords: post.tags,
+                keywords: keywordList,
                 audience: {
                     "@type": "Audience",
                     audienceType: "General public",

@@ -8,7 +8,13 @@
         Trees,
         Users,
     } from "lucide-svelte";
-    import { buildWhatsAppUrl, siteProfile } from "$lib/data/siteProfile";
+    import { buildWhatsAppUrl, schemaIds, siteProfile } from "$lib/data/siteProfile";
+    import {
+        organizationFullNode,
+        personNode,
+        vitoriaCity,
+        websiteNode,
+    } from "$lib/seo/entities";
 
     const whatsappUrl = buildWhatsAppUrl(
         "Olá, vi a página do consultório em Jardim da Penha e gostaria de conversar.",
@@ -51,39 +57,23 @@
     const jsonLd = {
         "@context": "https://schema.org",
         "@graph": [
+            websiteNode(),
+            organizationFullNode(),
+            personNode(),
             {
                 "@type": "WebPage",
-                "@id": `${siteProfile.siteUrl}/psicologo-vitoria-es/psicologo-jardim-da-penha/#webpage`,
+                "@id": `${pageUrl}#webpage`,
                 url: pageUrl,
                 name: "Psicólogo em Jardim da Penha | Consultório perto da UFES",
                 description:
                     "Psicólogo em Jardim da Penha, Vitória ES, com consultório perto da UFES. Atendimento presencial em psicoterapia individual e terapia de casal.",
-                breadcrumb: {
-                    "@type": "BreadcrumbList",
-                    itemListElement: [
-                        {
-                            "@type": "ListItem",
-                            position: 1,
-                            name: "Início",
-                            item: siteProfile.siteUrl + "/",
-                        },
-                        {
-                            "@type": "ListItem",
-                            position: 2,
-                            name: "Psicólogo em Vitória ES",
-                            item: `${siteProfile.siteUrl}/psicologo-vitoria-es/`,
-                        },
-                        {
-                            "@type": "ListItem",
-                            position: 3,
-                            name: "Psicólogo em Jardim da Penha",
-                            item: pageUrl,
-                        },
-                    ],
-                },
+                inLanguage: "pt-BR",
+                isPartOf: { "@id": schemaIds.website },
+                about: { "@id": schemaIds.organization },
             },
             {
                 "@type": "FAQPage",
+                "@id": `${pageUrl}#faq`,
                 mainEntity: faqContent.map((item) => ({
                     "@type": "Question",
                     name: item.question,
@@ -94,35 +84,15 @@
                 })),
             },
             {
-                "@type": ["LocalBusiness", "ProfessionalService"],
-                "@id": `${siteProfile.siteUrl}/psicologo-vitoria-es/psicologo-jardim-da-penha/#localbusiness`,
-                name: `${siteProfile.clinicalBrandName} — Jardim da Penha`,
-                url: pageUrl,
-                telephone: siteProfile.phoneHref.replace("tel:", ""),
-                address: {
-                    "@type": "PostalAddress",
-                    streetAddress: `${siteProfile.address.streetAddress}, ${siteProfile.address.extendedAddress}`,
-                    addressLocality: siteProfile.address.city,
-                    addressRegion: siteProfile.address.state,
-                    postalCode: siteProfile.address.postalCode,
-                    addressCountry: siteProfile.address.country,
-                },
-                geo: {
-                    "@type": "GeoCoordinates",
-                    latitude: siteProfile.coordinates.latitude,
-                    longitude: siteProfile.coordinates.longitude,
-                },
-                openingHours: "Mo-Fr 13:30-21:00",
-                openingHoursSpecification: {
-                    "@type": "OpeningHoursSpecification",
-                    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-                    opens: siteProfile.hours.opens,
-                    closes: siteProfile.hours.closes,
-                },
-                hasMap: siteProfile.externalLinks.googleMapsPlace,
+                "@type": "Service",
+                "@id": `${pageUrl}#service`,
+                name: "Atendimento psicológico em Jardim da Penha, Vitória ES",
+                serviceType: "Psicoterapia",
+                provider: { "@id": schemaIds.organization },
                 areaServed: {
                     "@type": "Place",
-                    name: "Jardim da Penha, Vitória, ES",
+                    name: "Jardim da Penha",
+                    containedInPlace: vitoriaCity,
                 },
             },
         ],

@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { entityNodes, vitoriaCity } from "$lib/seo/entities";
     import { Section, Button, Breadcrumb, SEO, TrustPanel, buildWhatsAppUrl, schemaIds, siteProfile } from "$lib";
     import { Phone, ChevronDown } from "lucide-svelte";
 
@@ -40,6 +41,7 @@
     const serviceSchema = $derived({
         "@context": "https://schema.org",
         "@graph": [
+            ...entityNodes(),
             {
                 "@type": "WebPage",
                 "@id": "https://psicologobernardo.com.br/servicos/terapia-de-casal/#webpage",
@@ -63,24 +65,12 @@
                     "@id": schemaIds.organization,
                 },
                 areaServed: [
-                    {
-                        "@type": "City",
-                        name: "Vitória",
-                        containedInPlace: {
-                            "@type": "State",
-                            name: "ES",
-                        },
-                    },
+                    vitoriaCity,
                     {
                         "@type": "Country",
                         name: "Brasil",
                     },
                 ],
-                offers: {
-                    "@type": "Offer",
-                    url: "https://psicologobernardo.com.br/agendar/",
-                    priceCurrency: "BRL",
-                },
             },
             {
                 "@type": "FAQPage",

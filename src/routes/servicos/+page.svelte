@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { entityNodes } from "$lib/seo/entities";
     import { Breadcrumb, Button, Card, SEO, Section } from "$lib";
     import { Heart, Monitor, Phone, Users } from "lucide-svelte";
     import {
@@ -20,6 +21,7 @@
     const jsonLd = {
         "@context": "https://schema.org",
         "@graph": [
+            ...entityNodes(),
             {
                 "@type": "WebPage",
                 "@id": "https://psicologobernardo.com.br/servicos/#webpage",

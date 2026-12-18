@@ -1,6 +1,7 @@
 <script lang="ts">
     import "$lib/styles/blog.css";
-    import { Section, Button, Breadcrumb, SEO, Pagination, buildWhatsAppUrl } from "$lib";
+    import { Section, Button, Breadcrumb, SEO, Pagination, buildWhatsAppUrl, schemaIds } from "$lib";
+    import { entityNodes } from "$lib/seo/entities";
     import { Phone, Calendar, Clock, ArrowRight } from "lucide-svelte";
     import type { PageData } from "./$types";
 
@@ -12,15 +13,20 @@
 
     const pageSchema = $derived({
         "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        name: `${category.label} - Psicólogo Bernardo`,
-        description: category.description,
-        url: `https://psicologobernardo.com.br/${category.slug}/`,
-        author: {
-            "@type": "Person",
-            name: "Bernardo Carielo",
-            jobTitle: "Psicólogo",
-        },
+        "@graph": [
+            ...entityNodes(),
+            {
+                "@type": "CollectionPage",
+                "@id": `https://psicologobernardo.com.br/${category.slug}/#webpage`,
+                name: `${category.label} - Psicólogo Bernardo`,
+                description: category.description,
+                url: `https://psicologobernardo.com.br/${category.slug}/`,
+                inLanguage: "pt-BR",
+                isPartOf: { "@id": schemaIds.website },
+                about: { "@id": schemaIds.organization },
+                author: { "@id": schemaIds.person },
+            },
+        ],
     });
 </script>
 

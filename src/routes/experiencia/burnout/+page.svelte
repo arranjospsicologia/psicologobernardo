@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { entityNodes } from "$lib/seo/entities";
     import { Section, Button, Breadcrumb, SEO, buildWhatsAppUrl, schemaIds } from "$lib";
     import { Phone, ChevronDown } from "lucide-svelte";
 
@@ -36,11 +37,13 @@
     let experienceSchema = $derived({
         "@context": "https://schema.org",
         "@graph": [
+            ...entityNodes(),
             {
                 "@type": "WebPage",
                 "@id": "https://psicologobernardo.com.br/experiencia/burnout/#webpage",
                 url: "https://psicologobernardo.com.br/experiencia/burnout/",
                 name: "Psicólogo para Burnout em Vitória ES – Síndrome de Esgotamento Profissional",
+                inLanguage: "pt-BR",
                 isPartOf: {
                     "@id": schemaIds.website,
                 },
@@ -51,9 +54,10 @@
             {
                 "@type": "Article",
                 "@id": "https://psicologobernardo.com.br/experiencia/burnout/#article",
-                headline:
-                    "Psicólogo para Burnout em Vitória ES – Síndrome de Esgotamento Profissional",
-                name: "Burnout: Como a Psicoterapia pode ajudar?",
+                headline: "Psicólogo para Burnout em Vitória ES – Síndrome de Esgotamento Profissional",
+                name: "Psicólogo para Burnout em Vitória ES – Síndrome de Esgotamento Profissional",
+                datePublished: "2025-12-16",
+                dateModified: "2026-04-21",
                 description:
                     "Psicólogo para burnout em Vitória ES. Acompanhamento para esgotamento profissional com a Abordagem Centrada na Pessoa. Atendimento presencial em Jardim da Penha e online.",
                 author: {
@@ -77,6 +81,7 @@
             },
             {
                 "@type": "FAQPage",
+                "@id": "https://psicologobernardo.com.br/experiencia/burnout/#faq",
                 mainEntity: faqItems.map((item) => ({
                     "@type": "Question",
                     name: item.question,

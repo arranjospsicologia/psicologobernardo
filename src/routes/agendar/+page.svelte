@@ -1,5 +1,6 @@
 <script lang="ts">
-    import { Section, Button, Breadcrumb, SEO, TrustPanel, buildWhatsAppUrl, getFullStreetAddress, siteProfile } from "$lib";
+    import { Section, Button, Breadcrumb, SEO, TrustPanel, buildWhatsAppUrl, getFullStreetAddress, schemaIds, siteProfile } from "$lib";
+    import { entityNodes } from "$lib/seo/entities";
     import {
         Calendar,
         ChevronDown,
@@ -45,55 +46,33 @@
         }));
     }
 
-    const agendarSchema = [
-        {
-            "@context": "https://schema.org",
-            "@type": "MedicalBusiness",
-            name: siteProfile.clinicalBrandName,
-            image: "https://psicologobernardo.com.br/images/bernardo-avatar.jpg",
-            telephone: siteProfile.phoneHref.replace("tel:", ""),
-            priceRange: "$$",
-            address: {
-                "@type": "PostalAddress",
-                streetAddress: getFullStreetAddress(),
-                addressLocality: siteProfile.address.city,
-                addressRegion: siteProfile.address.state,
-                postalCode: siteProfile.address.postalCode,
-                addressCountry: "BR",
+    const agendarSchema = {
+        "@context": "https://schema.org",
+        "@graph": [
+            ...entityNodes(),
+            {
+                "@type": "WebPage",
+                "@id": "https://psicologobernardo.com.br/agendar/#webpage",
+                url: "https://psicologobernardo.com.br/agendar/",
+                name: "Agendar consulta | Psicólogo Bernardo Carielo em Vitória ES",
+                inLanguage: "pt-BR",
+                isPartOf: { "@id": schemaIds.website },
+                about: { "@id": schemaIds.organization },
             },
-            openingHoursSpecification: [
-                {
-                    "@type": "OpeningHoursSpecification",
-                    dayOfWeek: [
-                        "Monday",
-                        "Tuesday",
-                        "Wednesday",
-                        "Thursday",
-                        "Friday",
-                    ],
-                    opens: siteProfile.hours.opens,
-                    closes: siteProfile.hours.closes,
-                },
-            ],
-            aggregateRating: {
-                "@type": "AggregateRating",
-                ratingValue: siteProfile.reviews.ratingValue,
-                reviewCount: siteProfile.reviews.reviewCount,
+            {
+                "@type": "FAQPage",
+                "@id": "https://psicologobernardo.com.br/agendar/#faq",
+                mainEntity: faqItems.map((item) => ({
+                    "@type": "Question",
+                    name: item.question,
+                    acceptedAnswer: {
+                        "@type": "Answer",
+                        text: item.answer,
+                    },
+                })),
             },
-        },
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: faqItems.map((item) => ({
-                "@type": "Question",
-                name: item.question,
-                acceptedAnswer: {
-                    "@type": "Answer",
-                    text: item.answer,
-                },
-            })),
-        },
-    ];
+        ],
+    };
 </script>
 
 <SEO

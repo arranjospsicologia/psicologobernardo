@@ -87,7 +87,7 @@ O caminho que conheço passa por aceitar as próprias sensações e ter consider
 
 Na teoria de Rogers, a consideração por si se desenvolve a partir da consideração que recebemos de outras pessoas. Quando somos aceitos só em certas condições, aprendemos a nos aceitar só nessas condições. Entender ajuda, mas dá para saber explicar de onde vem a própria cobrança e [continuar se cobrando do mesmo jeito](/saude-mental/intelectualizar-nao-sentir/).
 
-A IA pode causar mudanças cognitivas, no modo de pensar. Já a mudança na relação comigo mesmo também nasce de uma relação. Essa consideração humana genuína é justamente o que a IA não entrega, e não acredito que venha a entregar. As pesquisas sobre os efeitos da IA na saúde mental ainda estão em andamento.
+A IA pode causar mudanças cognitivas, no modo de pensar. Já a mudança na relação consigo mesmo também nasce de uma relação. Essa consideração humana genuína é justamente o que a IA não entrega, e não acredito que venha a entregar. As pesquisas sobre os efeitos da IA na saúde mental ainda estão em andamento.
 
 ## Então preciso parar de desabafar com a IA?
 

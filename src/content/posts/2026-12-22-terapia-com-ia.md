@@ -58,7 +58,7 @@ São palavras que você conhece, que ressoam com você, e isso também permite q
 
 Em [um estudo de 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10998586/), as pessoas descreviam uma situação que estavam vivendo e recebiam uma única resposta curta. As respostas escritas por IA fizeram com que elas se sentissem mais ouvidas do que as escritas por desconhecidos sem treinamento, pela internet. O estudo não comparou a IA com amigos nem com psicólogos. E, quando as pessoas ficavam sabendo que a mensagem tinha vindo de uma IA, sentiam-se menos ouvidas.
 
-Isso mostra que faz diferença saber quem está falando com a gente. A IA não se emociona com o que você conta, nem fica pensando em você durante a semana.
+Isso mostra que faz diferença saber quem está falando com a gente. A IA não se emociona com o que você conta.
 
 A IA também tem limitações que vêm do material com que foi treinada. O mesmo artigo de 2021 aponta que os textos da internet usados para treinar esses modelos trazem mais a voz de pessoas jovens e de países ricos, em espaços onde os homens costumam ser maioria. Visões racistas e machistas também aparecem ali em excesso. Se a sua vida não se parece com a de quem mais escreveu na internet, a resposta pode parecer boa e não ter muito a ver com você. Há grupos trabalhando para mudar isso. No Brasil, um deles é o [AqualtuneLab](https://catracalivre.com.br/causando/por-uma-inteligencia-artificial-antirracista-conheca-o-trabalho-do-aqualtune-lab/), que discute os efeitos da IA na vida da população negra e propõe caminhos para as leis.
 

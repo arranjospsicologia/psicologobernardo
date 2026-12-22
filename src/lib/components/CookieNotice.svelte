@@ -8,6 +8,17 @@
 	const COOKIE_NOTICE_DAYS = 365;
 
 	let visible = $state(false);
+	let height = $state(0);
+
+	// Avisa o botão flutuante do WhatsApp quanto espaço este aviso ocupa.
+	$effect(() => {
+		const root = document.documentElement;
+		root.style.setProperty(
+			"--cookie-notice-space",
+			visible && height ? `${height + 12}px` : "0px",
+		);
+		return () => root.style.removeProperty("--cookie-notice-space");
+	});
 
 	onMount(() => {
 		try {
@@ -30,7 +41,7 @@
 </script>
 
 {#if visible}
-	<div class="cookie-notice" role="region" aria-label="Aviso de cookies">
+	<div class="cookie-notice" bind:offsetHeight={height} role="region" aria-label="Aviso de cookies">
 		<p>
 			<span class="cookie-emoji" aria-hidden="true">🍪</span>
 			Este site utiliza cookies para análise de tráfego.

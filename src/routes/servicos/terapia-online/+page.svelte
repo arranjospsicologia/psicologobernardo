@@ -22,8 +22,8 @@
             open: false,
         },
         {
-            question: "É tão eficaz quanto o atendimento presencial?",
-            answer: "Sim. Estudos científicos e o próprio Conselho Federal de Psicologia reconhecem que o vínculo terapêutico — que é o motor da mudança — pode ser plenamente estabelecido via vídeo, sem perda de qualidade clínica.",
+            question: "O atendimento online é diferente do presencial?",
+            answer: "O formato muda, e o cuidado ético é o mesmo. A modalidade é regulamentada pelo Conselho Federal de Psicologia. Algumas pessoas se sentem à vontade por vídeo, outras preferem o consultório. Podemos conversar sobre o que faz mais sentido para você.",
             open: false,
         },
         {
@@ -162,7 +162,7 @@
 <Section variant="white">
     <TrustPanel
         title="O que esperar do seu consultório online"
-        intro="As sessões online são reconhecidas pelo CFP e oferecem a mesma eficácia clínica do presencial, com o diferencial da praticidade."
+        intro="A modalidade é regulamentada pelo Conselho Federal de Psicologia. As sessões acontecem por vídeo, com o mesmo cuidado ético do atendimento presencial."
         primaryHref={buildWhatsAppUrl("Olá, gostaria de entender como funciona a terapia online para mim.")}
         primaryLabel="Agendar primeira conversa"
         secondaryHref="/agendar/"
@@ -203,7 +203,7 @@
         <p>
             A terapia online oferece o mesmo acolhimento e ética do atendimento
             presencial, com a flexibilidade de se conectar de onde estiver.
-            Autorizada pelo Conselho Federal de Psicologia (Resolução 11/2018),
+            Regulamentada pelo Conselho Federal de Psicologia (Resolução 9/2024),
             a modalidade permite encontros por videochamadas seguras e criptografadas.
         </p>
         <p>

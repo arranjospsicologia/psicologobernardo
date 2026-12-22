@@ -139,6 +139,7 @@
 <!-- TrustPanel -->
 <Section variant="white">
     <TrustPanel
+        refundable={false}
         title="O suporte que sua clínica precisa"
         intro="Como facilitador na rede Arranjos Psicologia, auxilio outros profissionais a encontrarem sua própria voz dentro da ACP, com ética e segurança."
         primaryHref={buildWhatsAppUrl("Olá, gostaria de saber sobre valores e horários para supervisão.")}

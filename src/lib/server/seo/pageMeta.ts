@@ -39,32 +39,32 @@ export const NOINDEX_ROUTES: readonly string[] = [
 // Observação: as rotas devem bater exatamente com a pasta em src/routes.
 // Ex.: `terapia-de-casal` (com "de"), não `terapia-casal`.
 export const STATIC_PAGE_LASTMOD: Record<string, string> = {
-    "/": "2026-04-05",
-    "/sobre": "2026-04-05",
-    "/contato": "2026-03-29",
-    "/agendar": "2026-03-29",
+    "/": "2026-12-22",
+    "/sobre": "2026-12-22",
+    "/contato": "2026-12-22",
+    "/agendar": "2026-12-22",
 
     "/servicos": "2026-03-29",
-    "/servicos/psicoterapia-individual": "2026-03-29",
-    "/servicos/terapia-de-casal": "2026-03-29",
-    "/servicos/terapia-online": "2026-03-29",
-    "/servicos/grupos-e-rodas": "2026-03-29",
-    "/servicos/laudos-psicologicos": "2026-03-29",
-    "/servicos/supervisao-profissional": "2026-03-29",
+    "/servicos/psicoterapia-individual": "2026-12-22",
+    "/servicos/terapia-de-casal": "2026-12-22",
+    "/servicos/terapia-online": "2026-12-22",
+    "/servicos/grupos-e-rodas": "2026-12-22",
+    "/servicos/laudos-psicologicos": "2026-12-22",
+    "/servicos/supervisao-profissional": "2026-12-22",
 
     "/experiencia": "2026-03-29",
     "/experiencia/ansiedade": "2026-04-05",
-    "/experiencia/depressao": "2026-04-05",
-    "/experiencia/burnout": "2026-04-05",
+    "/experiencia/depressao": "2026-12-22",
+    "/experiencia/burnout": "2026-12-22",
     "/experiencia/relacionamento": "2026-04-05",
-    "/experiencia/autoestima": "2026-04-05",
+    "/experiencia/autoestima": "2026-12-22",
 
-    "/psicologo-vitoria-es": "2026-04-14",
-    "/psicologo-vitoria-es/psicologo-jardim-da-penha": "2026-04-14",
+    "/psicologo-vitoria-es": "2026-12-22",
+    "/psicologo-vitoria-es/psicologo-jardim-da-penha": "2026-12-22",
 
     "/artigos": "2026-12-15",
 
-    "/politica-editorial": "2026-04-14",
+    "/politica-editorial": "2026-12-22",
 };
 
 export function isNoIndexRoute(route: string): boolean {

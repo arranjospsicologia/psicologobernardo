@@ -33,7 +33,7 @@
                 },
                 {
                     label: "Perfil no Doctoralia",
-                    sublabel: "Avaliações e agendamento online",
+                    sublabel: "Perfil e agendamento online",
                     href: siteProfile.externalLinks.doctoralia,
                     external: true,
                 },

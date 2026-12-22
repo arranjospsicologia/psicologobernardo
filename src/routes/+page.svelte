@@ -4,7 +4,6 @@
 		Button,
 		Section,
 		Card,
-		ReviewCarousel,
 		ImageCarousel,
 		JourneyShortcuts,
 		SEO,
@@ -28,10 +27,8 @@
 		HeartPulse,
 		UsersRound,
 		SmilePlus,
-		Star,
 	} from "lucide-svelte";
 	import { onMount } from "svelte";
-	import type { HomeReview } from "$lib/data/homeReviewsFallback";
 
 	// Service icon mapping
 	const serviceIcons = {
@@ -82,61 +79,18 @@
 		}));
 	}
 
-	// Reviews — carregamento sob intenção.
-	// O conteúdo completo das avaliações só é baixado quando a seção se aproxima
-	// da viewport. Até lá, mostramos apenas o badge agregado (rating + contagem)
-	// e um estado mínimo, evitando custo de HTML/JS/requests abaixo da dobra.
-	let googleReviews = $state<HomeReview[]>([]);
-	let reviewsSection: HTMLElement | undefined = $state();
-	let reviewsLoaded = false;
+	// O mapa só é carregado quando a seção se aproxima da viewport.
 	let mapSection: HTMLElement | undefined = $state();
 	let mapVisible = $state(false);
-
-	async function loadHomeReviews() {
-		if (reviewsLoaded) return;
-		reviewsLoaded = true;
-		try {
-			const response = await fetch("/data/reviews.json");
-			if (response.ok) {
-				const payload = (await response.json()) as unknown;
-				if (Array.isArray(payload) && payload.length) {
-					googleReviews = (payload as HomeReview[]).slice(0, 6);
-					return;
-				}
-			}
-		} catch {
-			/* silencioso: usamos fallback abaixo */
-		}
-		const { homeReviewsFallback } = await import("$lib/data/homeReviewsFallback");
-		googleReviews = homeReviewsFallback.slice(0, 6);
-	}
 
 	onMount(() => {
 		const supportsIO = typeof IntersectionObserver !== "undefined";
 		if (!supportsIO) {
-			loadHomeReviews();
 			mapVisible = true;
 			return;
 		}
 
 		const observers: IntersectionObserver[] = [];
-
-		if (reviewsSection) {
-			const io = new IntersectionObserver(
-				(entries) => {
-					for (const entry of entries) {
-						if (entry.isIntersecting) {
-							loadHomeReviews();
-							io.disconnect();
-							break;
-						}
-					}
-				},
-				{ rootMargin: "400px 0px" },
-			);
-			io.observe(reviewsSection);
-			observers.push(io);
-		}
 
 		if (mapSection) {
 			const io = new IntersectionObserver(
@@ -355,12 +309,12 @@
 <div class="trust-line">
 	<div class="container">
 		<p>
-			<Star size={15} fill="currentColor" strokeWidth={0} aria-hidden="true" />
-			<strong>5.0</strong> no Google e Doctoralia
-			<span class="trust-line__sep" aria-hidden="true">·</span>
-			{siteProfile.reviews.reviewCount} avaliações
-			<span class="trust-line__sep" aria-hidden="true">·</span>
+			<Clock size={15} strokeWidth={2} aria-hidden="true" />
 			{siteProfile.hours.displayDays}, {siteProfile.hours.displayTime}
+			<span class="trust-line__sep" aria-hidden="true">·</span>
+			Sessões de {siteProfile.sessionMinutes.individual} minutos
+			<span class="trust-line__sep" aria-hidden="true">·</span>
+			Nota fiscal para reembolso
 		</p>
 	</div>
 </div>
@@ -518,46 +472,6 @@
 	</div>
 </Section>
 
-<!-- Avaliações Section — Google Reviews -->
-<Section variant="white" class="home-reviews-section" id="avaliacoes">
-	<div bind:this={reviewsSection} class="reviews-section-anchor"></div>
-	<div class="reviews-intro">
-		<div class="reviews-intro__text">
-			<span class="section-kicker">Avaliações</span>
-			<h2>Quem já passou pelo consultório</h2>
-			<p>Depoimentos reais publicados no Google por pessoas que passaram pelo processo terapêutico.</p>
-		</div>
-		<div class="reviews-intro__badge">
-			<div class="reviews-badge">
-				<Star size={22} fill="currentColor" />
-				<span class="reviews-badge__rating">{siteProfile.reviews.ratingValue}</span>
-				<span class="reviews-badge__count">{siteProfile.reviews.reviewCount} avaliações</span>
-			</div>
-		</div>
-	</div>
-	{#if googleReviews.length}
-		<ReviewCarousel reviews={googleReviews} reviewCount={siteProfile.reviews.reviewCount} />
-	{:else}
-		<div class="reviews-placeholder" aria-hidden="true">
-			<p>Carregando avaliações reais publicadas no Google…</p>
-		</div>
-	{/if}
-	<div class="section-link-row section-link-row--left">
-		<a
-			href={siteProfile.externalLinks.googleReviews}
-			target="_blank"
-			rel="noopener"
-			class="section-link"
-		>Ver todas no Google →</a>
-		<a
-			href={siteProfile.externalLinks.doctoralia}
-			target="_blank"
-			rel="noopener"
-			class="section-link section-link--secondary"
-		>Ver no Doctoralia →</a>
-	</div>
-</Section>
-
 <!-- Artigos em destaque -->
 <Section variant="white" class="home-articles-section" id="artigos">
 	<div class="section-header section-header--left">
@@ -653,6 +567,12 @@
 						href={buildWhatsAppUrl("Olá, vi seu site e gostaria de agendar uma primeira conversa.")}
 						class="map-footer-whatsapp"
 					>Falar pelo WhatsApp →</a>
+					<a
+						href={siteProfile.externalLinks.googleMapsPlace}
+						target="_blank"
+						rel="noopener"
+						class="map-footer-profile"
+					>Ver perfil no Google →</a>
 				</div>
 			</div>
 		</div>
@@ -773,13 +693,8 @@
 	}
 
 	.trust-line p :global(svg) {
-		color: #f5a623;
-		margin-right: 0.1rem;
-	}
-
-	.trust-line strong {
 		color: var(--primary-dark);
-		font-weight: 700;
+		margin-right: 0.1rem;
 	}
 
 	.trust-line__sep {
@@ -845,23 +760,9 @@
 		text-align: center;
 	}
 
-	.section-link-row--left {
-		text-align: left;
-		display: flex;
-		flex-direction: column;
-		gap: 0.5rem;
-		align-items: flex-start;
-	}
-
 	.section-link {
 		color: var(--primary-color);
 		font-weight: 600;
-	}
-
-	.section-link--secondary {
-		color: var(--text-light, #666);
-		font-weight: 500;
-		font-size: 0.92rem;
 	}
 
 	/* ── Experience list ── */
@@ -1170,55 +1071,6 @@
 		color: var(--text-light, #667);
 	}
 
-	/* ── Reviews section ── */
-	:global(.home-reviews-section) {
-		background: linear-gradient(180deg, #fff, rgba(249, 252, 251, 0.98));
-	}
-
-	.reviews-intro {
-		display: flex;
-		align-items: flex-end;
-		justify-content: space-between;
-		gap: 2rem;
-		margin-bottom: 2rem;
-	}
-
-	.reviews-intro__text {
-		flex: 1;
-	}
-
-	.reviews-intro__text h2 {
-		margin-bottom: 0.5rem;
-	}
-
-	.reviews-intro__text p {
-		color: var(--text-light);
-		line-height: 1.6;
-	}
-
-	.reviews-badge {
-		display: flex;
-		align-items: center;
-		gap: 0.5rem;
-		background: rgba(8, 186, 156, 0.08);
-		border: 1px solid rgba(8, 186, 156, 0.15);
-		border-radius: var(--radius-md);
-		padding: 0.75rem 1.25rem;
-		color: var(--primary-dark);
-		white-space: nowrap;
-	}
-
-	.reviews-badge__rating {
-		font-size: 1.5rem;
-		font-weight: 700;
-		line-height: 1;
-	}
-
-	.reviews-badge__count {
-		font-size: 0.85rem;
-		color: var(--text-light);
-	}
-
 	/* ── Map footer section ── */
 	:global(.home-map-section) {
 		background:
@@ -1265,6 +1117,13 @@
 		font-size: 0.93rem;
 	}
 
+	.map-footer-profile {
+		display: block;
+		margin-top: 0.35rem;
+		color: var(--primary-dark);
+		font-size: 0.93rem;
+	}
+
 	.map-footer-embed {
 		min-height: 280px;
 		border-radius: var(--radius-md);
@@ -1298,19 +1157,6 @@
 			#f3f9f8;
 	}
 
-	.reviews-section-anchor {
-		height: 0;
-	}
-
-	.reviews-placeholder {
-		min-height: 220px;
-		display: flex;
-		align-items: center;
-		justify-content: center;
-		color: var(--text-light);
-		font-size: 0.95rem;
-	}
-
 	/* ── Responsive ── */
 	@media (max-width: 900px) {
 		.featured-articles-grid {
@@ -1338,11 +1184,6 @@
 
 		.map-footer-embed {
 			min-height: 260px;
-		}
-
-		.reviews-intro {
-			flex-direction: column;
-			align-items: flex-start;
 		}
 	}
 

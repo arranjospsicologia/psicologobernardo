@@ -5,7 +5,7 @@
         MapPin,
         MessageCircleMore,
         Monitor,
-        Star,
+        ReceiptText,
     } from "lucide-svelte";
     import Button from "./Button.svelte";
     import { siteProfile } from "$lib/data/siteProfile";
@@ -22,7 +22,8 @@
         secondaryLabel?: string;
         secondaryVariant?: ButtonVariant;
         sessionLabel?: string;
-        reviewLabel?: string;
+        /** false em serviços sem reembolso pelo plano (supervisão, grupos, laudos) */
+        refundable?: boolean;
         class?: string;
     }
 
@@ -36,7 +37,7 @@
         secondaryLabel,
         secondaryVariant = "outline",
         sessionLabel = `Sessões de ${siteProfile.sessionMinutes.individual} minutos no atendimento individual`,
-        reviewLabel = `${siteProfile.reviews.ratingValue} de avaliação média`,
+        refundable = true,
         class: className = "",
     }: Props = $props();
 
@@ -67,9 +68,11 @@
             description: "Um resumo breve do que você está vivendo já é suficiente para começar a conversa.",
         },
         {
-            icon: Star,
-            title: reviewLabel,
-            description: `${siteProfile.reviews.reviewCount} avaliações públicas usadas como referência visual do site.`,
+            icon: ReceiptText,
+            title: refundable ? "Nota fiscal para reembolso" : "Nota fiscal",
+            description: refundable
+                ? "Atendimento particular, com nota fiscal para você pedir reembolso ao plano, se ele oferecer."
+                : "Serviço particular, com emissão de nota fiscal.",
         },
     ]);
 </script>

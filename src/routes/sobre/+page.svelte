@@ -102,7 +102,7 @@
 
 <SEO
     title="Sobre Bernardo Carielo – Psicólogo em Vitória ES | Abordagem Centrada na Pessoa"
-    description="Conheça Bernardo Carielo (CRP 16/5527), psicólogo clínico em Vitória ES, especialista em Abordagem Centrada na Pessoa. Atendimento presencial em Jardim da Penha e online para todo o Brasil."
+    description="Conheça Bernardo Carielo (CRP 16/5527), psicólogo clínico em Vitória ES, com formação em Abordagem Centrada na Pessoa. Atendimento presencial em Jardim da Penha e online para todo o Brasil."
     canonical="https://psicologobernardo.com.br/sobre/"
     type="profile"
     image="https://psicologobernardo.com.br/images/bernardo-avatar.jpg"

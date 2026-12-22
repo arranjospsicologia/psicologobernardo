@@ -142,12 +142,12 @@
                     Código de Ética <ExternalLink size={11} />
                 </a>
                 <a
-                    href="https://site.cfp.org.br/wp-content/uploads/2018/05/RESOLU%C3%87%C3%83O-N%C2%BA-11-DE-11-DE-MAIO-DE-2018.pdf"
+                    href="https://www.legisweb.com.br/legislacao/?id=462577"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="reg-link"
                 >
-                    Resolução 11/2018 <ExternalLink size={11} />
+                    Resolução 9/2024 <ExternalLink size={11} />
                 </a>
             </div>
         </div>

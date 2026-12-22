@@ -236,7 +236,7 @@
         </ul>
 
         <h2>Por que escolher a Abordagem Centrada na Pessoa?</h2>
-        <p>A ACP é especialmente eficaz para questões de autoestima porque:</p>
+        <p>A ACP pode fazer sentido para questões de autoestima porque:</p>
         <ul>
             <li>
                 Oferece aceitação incondicional, ajudando você a se aceitar como

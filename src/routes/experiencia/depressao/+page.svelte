@@ -21,7 +21,7 @@
         },
         {
             question: "Posso fazer o atendimento online?",
-            answer: "Sim! O atendimento online é regulamentado pelo Conselho Federal de Psicologia e é uma opção eficaz para quem tem dificuldade de deslocamento ou prefere o conforto de casa.",
+            answer: "Sim! O atendimento online é regulamentado pelo Conselho Federal de Psicologia e é uma opção para quem tem dificuldade de deslocamento ou prefere ser atendido em casa.",
             open: false,
         },
     ]);

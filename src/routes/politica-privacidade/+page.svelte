@@ -30,7 +30,7 @@
 <section class="legal-hero">
     <div class="container">
         <h1>Política de Privacidade</h1>
-        <p>Última atualização: 16 de dezembro de 2026</p>
+        <p>Última atualização: 22 de dezembro de 2026</p>
     </div>
 </section>
 
@@ -146,16 +146,16 @@
             <p>
                 Este site utiliza o <strong>Google Analytics</strong> para entender, de forma
                 agregada, como as pessoas chegam e navegam pelas páginas (por exemplo: páginas
-                visitadas, tempo de permanência, tipo de dispositivo, cidade aproximada e origem
-                do acesso). Essas informações servem apenas para melhorar o conteúdo e a
+                visitadas, tempo de permanência, cliques nos botões de contato e agendamento, tipo
+                de dispositivo, cidade aproximada e origem do acesso). O conteúdo das mensagens que
+                você escreve no WhatsApp não é registrado pelo site. Essas informações servem apenas para melhorar o conteúdo e a
                 navegação do site. O endereço IP é tratado de forma anonimizada pelo Google
                 Analytics, não há perfil publicitário nem remarketing, e esses dados nunca são
                 cruzados com informações de contato ou dados clínicos.
             </p>
             <p>
                 Algumas páginas incorporam recursos externos sob demanda: mapas do Google Maps
-                (páginas de localização), widget de agendamento do Doctoralia e avaliações do
-                Trustindex. Esses serviços podem receber dados técnicos de conexão (como
+                (páginas de localização) e widget de agendamento do Doctoralia. Esses serviços podem receber dados técnicos de conexão (como
                 endereço IP) conforme suas próprias políticas de privacidade, fora do controle
                 deste site.
             </p>
@@ -262,7 +262,7 @@
                 12 meses, para que o aviso não apareça a cada visita.
             </p>
             <p>
-                Recursos incorporados de terceiros (Google Maps, Doctoralia, Trustindex) podem
+                Recursos incorporados de terceiros (Google Maps e Doctoralia) podem
                 utilizar cookies próprios quando carregados, conforme as políticas de privacidade
                 de cada plataforma. O próprio navegador pode armazenar dados técnicos essenciais
                 para o funcionamento do site, sem coleta ou envio de dados de navegação por

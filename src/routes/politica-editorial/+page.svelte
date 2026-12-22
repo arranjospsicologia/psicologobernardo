@@ -28,7 +28,7 @@
         </p>
         <p class="editorial-meta">
             Responsável editorial: <strong>{siteProfile.personName}</strong> — CRP 16/5527<br />
-            Última revisão desta política: <time datetime="2026-04-14">14 de abril de 2026</time>
+            Última revisão desta política: <time datetime="2026-12-22">22 de dezembro de 2026</time>
         </p>
     </div>
 </section>
@@ -153,10 +153,10 @@
                     >Código de Ética Profissional do Psicólogo</a>
                     (CFP, 2005) e a
                     <a
-                        href="https://e-psi.cfp.org.br/resolucao-cfp-no-11-2018/"
+                        href="https://www.legisweb.com.br/legislacao/?id=462577"
                         target="_blank"
                         rel="noopener noreferrer"
-                    >Resolução CFP nº 11/2018</a>
+                    >Resolução CFP nº 9/2024</a>
                     (regulamentação do atendimento psicológico mediado por tecnologia).
                 </p>
                 <p>

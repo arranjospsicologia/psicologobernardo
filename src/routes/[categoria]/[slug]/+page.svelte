@@ -405,7 +405,7 @@
                 <span class="author-crp">CRP 16/5527</span>
             </div>
             <p class="author-description">
-                Psicólogo Clínico pela UFES desde 2017 e especialista na
+                Psicólogo clínico formado pela UFES em 2017, com formação na
                 Abordagem Centrada na Pessoa pelo <a
                     href="https://encontroacp.com.br"
                     target="_blank"

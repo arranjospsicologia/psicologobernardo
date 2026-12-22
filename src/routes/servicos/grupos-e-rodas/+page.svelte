@@ -142,6 +142,7 @@
 <!-- TrustPanel -->
 <Section variant="white">
     <TrustPanel
+        refundable={false}
         title="O poder de não estar sozinho"
         intro="Participar de um grupo é descobrir que suas dores e desafios encontram eco em outras pessoas. Um espaço seguro para ser quem você é."
         primaryHref={buildWhatsAppUrl("Olá, gostaria de saber quando será o próximo encontro de grupo.")}
@@ -194,33 +195,32 @@
             <strong>Desafios da Profissão</strong>.
         </p>
 
-        <h2>Benefícios da experiência grupal</h2>
+        <h2>O que o encontro em grupo pode abrir</h2>
         <p>
-            A ciência e a prática clínica mostram que o grupo acelera certos processos de compreensão 
-            que a terapia individual, às vezes, leva mais tempo para acessar:
+            No grupo, a relação com os outros participantes também faz parte da experiência.
+            Cada pessoa vive isso de um jeito, e estas são algumas possibilidades:
         </p>
         <ul>
             <li>
-                <strong>Fim do isolamento</strong> — perceber que seus dilemas não são exclusivos seus
+                <strong>Reconhecimento:</strong> perceber que outras pessoas vivem dilemas parecidos com os seus
             </li>
             <li>
-                <strong>Pertencimento</strong> — sentir-se parte de uma comunidade que acolhe sem julgar
+                <strong>Pertencimento:</strong> fazer parte de uma conversa em que há lugar para você
             </li>
             <li>
-                <strong>Troca de perspectivas</strong> — ouvir como outras pessoas lidam com desafios similares aos seus
+                <strong>Troca de perspectivas:</strong> ouvir como outras pessoas lidam com o que vivem
             </li>
             <li>
-                <strong>Desenvolvimento de empatia</strong> — treinar a escuta profunda em um ambiente protegido
+                <strong>Relação:</strong> experimentar outras formas de se aproximar, falar de si e escutar
             </li>
-            <li><strong>Custo acessível</strong> — uma forma potente de cuidado com investimento reduzido</li>
         </ul>
 
         <!-- Mid-CTA -->
         <div class="mid-cta-box">
             <h3>"Dá um pouco de vergonha de falar em grupo..."</h3>
             <p>
-                Isso é perfeitamente normal. Nas rodas, ninguém é obrigado a falar. Muitas vezes, 
-                apenas ouvir o que os outros trazem já gera um impacto terapêutico profundo.
+                Isso é perfeitamente normal. Nas rodas, ninguém é obrigado a falar. Você pode
+                ficar em silêncio e acompanhar a conversa até se sentir à vontade.
             </p>
             <div class="mid-cta-actions">
                 <Button

@@ -1732,7 +1732,8 @@ button {
 
 .footer-bottom {
   margin-top: 3rem;
-  padding: 1.5rem 0;
+  /* espaço extra para o botão flutuante do WhatsApp não cobrir os links */
+  padding: 1.5rem 0 6rem;
   border-top: 1px solid var(--secondary-dark);
 }
 

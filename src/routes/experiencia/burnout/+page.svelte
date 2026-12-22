@@ -116,7 +116,7 @@
     <div class="container">
         <h1>Psicólogo para Burnout em Vitória ES</h1>
         <p class="hero-subtitle">
-            Apoio especializado para quem enfrenta esgotamento profissional e
+            Um espaço de escuta para quem enfrenta esgotamento profissional e
             emocional
         </p>
         <div class="hero-buttons">

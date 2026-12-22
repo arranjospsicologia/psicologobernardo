@@ -3,9 +3,14 @@
 	import "$lib/styles/animations.css";
 	import { Header, Footer } from "$lib";
 	import CookieNotice from "$lib/components/CookieNotice.svelte";
+	import WhatsAppFloat from "$lib/components/WhatsAppFloat.svelte";
+	import { trackContactClicks } from "$lib/analytics";
+	import { onMount } from "svelte";
 	import { page } from "$app/state";
 
 	let { children } = $props();
+
+	onMount(trackContactClicks);
 
 	// Rotas "bare" (hubs estilo LinkTree): renderizam isoladas, sem a moldura
 	// pesada do site (header/menu/footer). A página gerencia o próprio layout.
@@ -38,6 +43,8 @@
 	</main>
 
 	<Footer />
+
+	<WhatsAppFloat />
 {/if}
 
 <CookieNotice />

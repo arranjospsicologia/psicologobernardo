@@ -1,20 +1,14 @@
 <script lang="ts">
-    import { Section, Button, Breadcrumb, SEO, TrustPanel, buildWhatsAppUrl, getFullStreetAddress, schemaIds, siteProfile } from "$lib";
+    import LazyDoctoraliaWidget from "$lib/components/LazyDoctoraliaWidget.svelte";
+    import { Section, Button, Breadcrumb, SEO, buildWhatsAppUrl, whatsappMessages, getFullStreetAddress, schemaIds, siteProfile } from "$lib";
     import { entityNodes } from "$lib/seo/entities";
     import {
         Calendar,
         ChevronDown,
-        Clock,
         Mail,
-        Monitor,
         Phone,
-        Shield,
     } from "lucide-svelte";
 
-    // Dynamic import to prevent CSS from being bundled in shared chunks
-    const LazyDoctoraliaWidgetPromise = import(
-        "$lib/components/LazyDoctoraliaWidget.svelte"
-    );
 
     let faqItems = [
         {
@@ -93,102 +87,30 @@
 <!-- Hero -->
 <section class="agendar-hero">
     <div class="container agendar-hero__content">
-        <span class="agendar-hero__eyebrow">Agenda e primeiro passo</span>
-        <h1>Escolha o horário com mais clareza</h1>
+        <span class="agendar-hero__eyebrow">Agendar</span>
+        <h1>Marque sua sessão</h1>
         <p class="hero-subtitle">
-            Atendimento presencial em Jardim da Penha, Vitória, e modalidade online.
-            Se já quiser marcar, os horários estão na agenda abaixo. Se tiver alguma dúvida, me escreva pelo WhatsApp.
+            O jeito mais rápido é me escrever pelo WhatsApp. Se preferir, escolha um horário na
+            agenda abaixo. Atendo em Jardim da Penha, Vitória, e online.
         </p>
         <div class="agendar-hero__actions">
-            <Button
-                href="#agendar"
-                variant="primary"
-                size="lg"
-            >
-                <Calendar size={20} />
-                Ver horários
-            </Button>
-            <Button
-                href={buildWhatsAppUrl("Olá, gostaria de tirar uma dúvida antes de agendar.")}
-                variant="outline"
-                size="lg"
-            >
+            <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="secondary" size="lg">
                 <Phone size={20} />
-                Tirar dúvidas
+                Combinar pelo WhatsApp
+            </Button>
+            <Button href="#agendar" variant="outline" size="lg">
+                <Calendar size={20} />
+                Ver agenda online
             </Button>
         </div>
     </div>
 </section>
 
-<!-- TrustPanel -->
-<Section variant="white">
-    <TrustPanel
-        title="Antes de abrir a agenda"
-        intro="A agenda mostra os horários disponíveis. Se a dúvida for sobre formato, valor ou localização, é só me chamar no WhatsApp."
-        primaryHref="#agendar"
-        primaryLabel="Abrir agenda nesta página"
-        primaryVariant="primary"
-        secondaryHref={buildWhatsAppUrl("Olá, gostaria de tirar uma dúvida antes de agendar.")}
-        secondaryLabel="Falar no WhatsApp"
-        secondaryVariant="outline"
-    />
-</Section>
-
-<!-- Info Cards -->
-<Section variant="beige">
-    <div class="info-grid">
-        <article class="info-card">
-            <Calendar size={42} />
-            <h3>Escolha o horário</h3>
-            <p>
-                A agenda mostra os horários disponíveis para a primeira sessão.
-            </p>
-        </article>
-
-        <article class="info-card">
-            <Clock size={42} />
-            <h3>Horários consistentes</h3>
-            <p>
-                Atendimento de {siteProfile.hours.displayDays.toLowerCase()}, {siteProfile.hours.displayTime}, com sessões individuais de {siteProfile.sessionMinutes.individual} minutos.
-            </p>
-        </article>
-
-        <article class="info-card">
-            <Monitor size={42} />
-            <h3>Presencial ou online</h3>
-            <p>
-                Escolha entre atendimento presencial no consultório em Jardim da Penha ou online, conforme a sua rotina.
-            </p>
-        </article>
-
-        <article class="info-card">
-            <Shield size={42} />
-            <h3>Sigilo e organização</h3>
-            <p>
-                Dados protegidos e processo simples, com possibilidade de tirar dúvidas antes de concluir o agendamento.
-            </p>
-        </article>
-    </div>
-</Section>
-
-<!-- Widget Calendário -->
+<!-- Agenda -->
 <Section variant="white" id="agendar">
-    <div class="widget-shell">
-        <div class="widget-shell__content">
-            <h2>Agenda online</h2>
-            <p>
-                Se preferir, use o calendário abaixo para visualizar horários disponíveis e seguir com o agendamento.
-            </p>
-        </div>
-        <div class="widget-container">
-            {#await LazyDoctoraliaWidgetPromise then module}
-                <module.default />
-            {:catch}
-                <a href={siteProfile.externalLinks.doctoralia} rel="nofollow">
-                    Agendar consulta via Doctoralia
-                </a>
-            {/await}
-        </div>
+    <div class="agenda-shell">
+        <h2>Agenda online</h2>
+        <LazyDoctoraliaWidget />
     </div>
 </Section>
 
@@ -226,10 +148,9 @@
 <!-- Contato Alternativo -->
 <Section variant="white">
     <div class="contact-support">
-        <h2>Prefere alinhar antes de escolher um horário?</h2>
+        <h2>Ficou com alguma dúvida?</h2>
         <p>
-            Isso é comum. Você pode me chamar no WhatsApp para entender se o formato presencial
-            ou online faz mais sentido e como o processo começa.
+            Me escreva antes de marcar. Conversamos sobre formato, valor e horário.
         </p>
         <div class="contact-support__actions">
             <Button
@@ -250,9 +171,9 @@
             </Button>
         </div>
         <div class="support-summary">
-            <p><strong>Endereço:</strong> {getFullStreetAddress()} — {siteProfile.address.neighborhood}, {siteProfile.address.city}/{siteProfile.address.state}</p>
+            <p><strong>Endereço:</strong> {getFullStreetAddress()}, {siteProfile.address.neighborhood}, {siteProfile.address.city}/{siteProfile.address.state}</p>
             <p><strong>Horário:</strong> {siteProfile.hours.displayDays}, {siteProfile.hours.displayTime}</p>
-            <p><strong>{siteProfile.crp}</strong> | Atendimento regulamentado pelo CFP</p>
+            <p><strong>{siteProfile.crp}</strong></p>
         </div>
     </div>
 </Section>
@@ -260,13 +181,11 @@
 <!-- CTA Final -->
 <Section variant="gradient" id="cta">
     <div class="cta-content">
-        <h2>Quando fizer sentido, escolha um horário</h2>
-        <p>
-            Se preferir combinar por mensagem, me escreva pelo WhatsApp.
-        </p>
-        <Button href="#agendar" variant="secondary" size="lg">
-            <Calendar size={20} />
-            Escolher horário
+        <h2>Basta me escrever</h2>
+        <p>Combinamos o horário e conversamos com calma no nosso encontro.</p>
+        <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="secondary" size="lg">
+            <Phone size={20} />
+            Falar pelo WhatsApp
         </Button>
     </div>
 </Section>
@@ -335,37 +254,6 @@
         border-color: var(--white) !important;
     }
 
-    /* Info Grid */
-    .info-grid {
-        display: grid;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 1rem;
-        max-width: 1100px;
-        margin: 0 auto;
-    }
-
-    .info-card {
-        background: var(--white);
-        padding: 1.6rem;
-        border-radius: var(--radius-lg);
-        box-shadow: var(--shadow-sm);
-        text-align: left;
-    }
-
-    .info-card :global(svg) {
-        color: var(--primary-color);
-        margin-bottom: 0.9rem;
-    }
-
-    .info-card h3 {
-        margin-bottom: 0.75rem;
-    }
-
-    .info-card p {
-        color: var(--text-light);
-        line-height: 1.7;
-    }
-
     /* FAQ */
     .faq-container {
         max-width: 800px;
@@ -423,27 +311,11 @@
         margin: 0;
     }
 
-    /* Widget Shell */
-    .widget-shell {
-        max-width: 980px;
-        margin: 0 auto;
-    }
-
-    .widget-shell__content {
-        text-align: center;
-        max-width: 680px;
-        margin: 0 auto 1.5rem;
-    }
-
-    .widget-shell__content p {
-        color: var(--text-light);
-        margin-top: 0.8rem;
-    }
-
-    .widget-container {
+    /* Agenda */
+    .agenda-shell {
         max-width: 900px;
         margin: 0 auto;
-        min-height: 500px;
+        text-align: center;
     }
 
     /* Contact Support */
@@ -499,20 +371,10 @@
     }
 
     /* Responsive */
-    @media (max-width: 900px) {
-        .info-grid {
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-    }
-
     @media (max-width: 640px) {
         .agendar-hero__actions,
         .contact-support__actions {
             flex-direction: column;
-        }
-
-        .info-grid {
-            grid-template-columns: 1fr;
         }
     }
 </style>

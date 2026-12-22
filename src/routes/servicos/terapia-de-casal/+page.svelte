@@ -3,11 +3,6 @@
     import { Section, Button, Breadcrumb, SEO, TrustPanel, buildWhatsAppUrl, whatsappMessages, schemaIds, siteProfile } from "$lib";
     import { Phone, ChevronDown } from "lucide-svelte";
 
-    // Dynamic import to prevent CSS from being bundled in shared chunks
-    const LazyDoctoraliaWidgetPromise = import(
-        "$lib/components/LazyDoctoraliaWidget.svelte"
-    );
-
     let faqItems = $state([
         {
             question: "Quando a terapia de casal costuma fazer sentido?",
@@ -283,19 +278,6 @@
         <p>
             Basta me escreverem. Combinamos o horário e conversamos com calma no nosso encontro.
         </p>
-        <div class="widget-container">
-            {#await LazyDoctoraliaWidgetPromise then module}
-                <module.default />
-            {:catch}
-                <a
-                    href={siteProfile.externalLinks.doctoralia}
-                    rel="nofollow"
-                >
-                    Agendar consulta via Doctoralia
-                </a>
-            {/await}
-        </div>
-        <p>Ou falem comigo diretamente pelo WhatsApp:</p>
         <Button
             href={buildWhatsAppUrl(whatsappMessages.couple)}
             variant="primary"
@@ -303,6 +285,9 @@
             <Phone size={20} />
             Falar no WhatsApp
         </Button>
+        <p class="cta-box__alt">
+            Preferem escolher um horário? <a href="/agendar/">Veja a agenda online</a>.
+        </p>
     </div>
 </Section>
 

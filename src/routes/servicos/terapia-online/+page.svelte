@@ -10,11 +10,6 @@
         Globe,
     } from "lucide-svelte";
 
-    // Dynamic import to prevent CSS from being bundled in shared chunks
-    const LazyDoctoraliaWidgetPromise = import(
-        "$lib/components/LazyDoctoraliaWidget.svelte"
-    );
-
     let faqItems = $state([
         {
             question: "Como funciona a terapia online?",
@@ -313,22 +308,9 @@
     <div class="cta-box">
         <h3>Agende sua terapia online</h3>
         <p>
-            Escolha um horário na agenda online ou, se preferir, me envie uma mensagem pelo WhatsApp para 
-            combinarmos o melhor momento.
+            Me escreva pelo WhatsApp e combinamos o melhor horário, considerando o seu fuso se você
+            estiver fora do Brasil.
         </p>
-        <div class="widget-container">
-            {#await LazyDoctoraliaWidgetPromise then module}
-                <module.default />
-            {:catch}
-                <a
-                    href={siteProfile.externalLinks.doctoralia}
-                    rel="nofollow"
-                >
-                    Agendar via Doctoralia
-                </a>
-            {/await}
-        </div>
-        <p>Ou fale comigo diretamente agora:</p>
         <Button
             href={buildWhatsAppUrl(whatsappMessages.online)}
             variant="primary"
@@ -336,6 +318,9 @@
             <Phone size={20} />
             Falar no WhatsApp
         </Button>
+        <p class="cta-box__alt">
+            Prefere escolher um horário? <a href="/agendar/">Veja a agenda online</a>.
+        </p>
     </div>
 </Section>
 

@@ -89,7 +89,7 @@ export const siteProfile: SiteProfile = {
     },
     hours: {
         displayDays: "Segunda a sexta",
-        displayTime: "13:30 às 21:00",
+        displayTime: "13h30 às 21h",
         opens: "13:30",
         closes: "21:00",
     },

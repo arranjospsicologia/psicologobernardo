@@ -23,6 +23,7 @@
 
 - [Todos os serviços](https://psicologobernardo.com.br/servicos/)
 - [Psicoterapia individual](https://psicologobernardo.com.br/servicos/psicoterapia-individual/)
+- [Psicoterapia para homens](https://psicologobernardo.com.br/servicos/psicoterapia-para-homens/)
 - [Terapia de casal](https://psicologobernardo.com.br/servicos/terapia-de-casal/)
 - [Terapia online](https://psicologobernardo.com.br/servicos/terapia-online/)
 - [Grupos e rodas](https://psicologobernardo.com.br/servicos/grupos-e-rodas/)

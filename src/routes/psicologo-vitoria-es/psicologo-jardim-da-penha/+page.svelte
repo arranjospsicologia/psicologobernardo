@@ -194,7 +194,7 @@
         </p>
         <p>
             Atendo psicoterapia individual e terapia de casal presencialmente, de segunda
-            a sexta, entre 13h30 e 21h. Use o mapa abaixo para abrir a rota.
+            a sexta, das 13h30 às 21h. Use o mapa abaixo para abrir a rota.
         </p>
         <div class="map-container map-container-full">
             <iframe

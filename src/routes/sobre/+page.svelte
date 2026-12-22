@@ -1,27 +1,7 @@
 ﻿<script lang="ts">
     import { organizationNode, personFullNode, websiteNode } from "$lib/seo/entities";
-    import { Section, Button, Card, Breadcrumb, SEO, buildWhatsAppUrl, whatsappMessages, getFullStreetAddress, schemaIds, siteProfile } from "$lib";
-    import {
-        Heart,
-        Clock,
-        Users,
-        User,
-        Award,
-        MapPin,
-        Video,
-        GraduationCap,
-        Briefcase,
-        ExternalLink,
-        FileText,
-        MessageCircle,
-        Languages,
-        ShieldCheck,
-        Globe,
-        Brain,
-        Handshake,
-        BadgeCheck,
-        CheckCircle2,
-    } from "lucide-svelte";
+    import { Section, Button, Breadcrumb, SEO, buildWhatsAppUrl, whatsappMessages, schemaIds, siteProfile } from "$lib";
+    import { Phone } from "lucide-svelte";
 
     const aboutSchema = {
         "@context": "https://schema.org",
@@ -58,6 +38,7 @@
                     "Terapia de Casal",
                     "Supervisão Clínica",
                     "Saúde Mental",
+                    "Masculinidades",
                     "Ansiedade",
                     "Depressão",
                 ],
@@ -70,33 +51,42 @@
 
     const approachItems = [
         {
-            title: "Relação em primeiro lugar",
-            desc: "Vínculo, presença e autenticidade como bases do cuidado.",
+            title: "A relação vem primeiro",
+            desc: "O que mais importa é como nos encontramos: que você se sinta escutado, e que eu esteja presente de verdade.",
         },
         {
-            title: "Não-diretividade responsável",
-            desc: 'Não prescrevo "quem você deve ser"; apoio você a reconhecer necessidades, valores e limites.',
+            title: "Você decide a direção",
+            desc: "Não digo quem você deve ser nem o que deve fazer. Ajudo você a reconhecer o que sente, o que precisa e quais são os seus limites.",
         },
         {
-            title: "Respeito ao ritmo",
-            desc: "Acolho o que está vivo agora — inclusive a vontade de não sentir certas coisas.",
+            title: "No seu ritmo",
+            desc: "Acolho o que está vivo agora, inclusive a vontade de não falar de certas coisas.",
         },
         {
-            title: "Atenção ao corpo e à experiência",
-            desc: "Emoções, sensações e contexto importam.",
+            title: "Conversa simples",
+            desc: "Sem jargão, sem roteiro pronto e sem promessa fácil.",
         },
-        {
-            title: "Autonomia com apoio",
-            desc: "Decisões práticas coerentes com o que faz sentido para você.",
-        },
-        {
-            title: "Linguagem simples",
-            desc: "Sem jargões técnicos desnecessários.",
-        },
-        {
-            title: "Ética e realismo",
-            desc: "Sem promessas fáceis; confiança no seu potencial de mudança.",
-        },
+    ];
+
+    const talks = [
+        { when: "2026", what: 'Palestra "O Interlocutor Sem Organismo: Rastros da IA sobre Formatividade na ACP"', where: "1º Congresso On-line do Conexão Formativa" },
+        { what: "Conversa sobre masculinidade", where: "Bolo, Café e ACP, do EncontroACP" },
+        { what: "Grupo de Aprofundamento Teórico, como facilitador", where: "Arranjos Psicologia" },
+    ];
+
+    const history = [
+        { when: "2018 até hoje", what: "Psicoterapeuta e responsável técnico", where: "Arranjos Psicologia" },
+        { when: "2023 até hoje", what: "Formação continuada em clínica na ACP", where: "EncontroACP" },
+        { when: "2022", what: "Formação em prática da psicologia clínica na ACP", where: "EncontroACP" },
+        { when: "2021", what: "Formação na ACP", where: "EncontroACP" },
+        { when: "2017 a 2018", what: "Formação em psicologia clínica na ACP (interrompida)", where: "Areté" },
+        { when: "2017", what: "Graduação em Psicologia", where: "Universidade Federal do Espírito Santo (UFES)" },
+        { when: "2017", what: "Curso de introdução à ludoterapia", where: "Areté" },
+        { when: "2016 a 2017", what: "Coordenação de grupo e atendimento clínico", where: "Serviço de Atenção Psicológica ao Graduando, UFES" },
+        { when: "2016 a 2017", what: "Estágios em clínica humanista e clínica psicanalítica", where: "Núcleo de Psicologia Aplicada, UFES" },
+        { when: "2016", what: "Extensão: habilidades psicológicas em atletas e prática esportiva entre estudantes", where: "UFES" },
+        { when: "2015", what: "Formação em terapia por contingências de reforçamento", where: "Instituto Interage" },
+        { when: "2013", what: "Oficina sobre sexualidade e prevenção às DST/Aids", where: "UFES" },
     ];
 </script>
 
@@ -113,7 +103,7 @@
 <!-- Breadcrumb -->
 <Breadcrumb items={[{ name: "Início", href: "/" }, { name: "Sobre" }]} />
 
-<!-- Page Hero - Upgraded with gradient and shapes -->
+<!-- Topo -->
 <section class="sobre-hero gradient-hero">
     <div class="sobre-hero-shapes">
         <div class="sobre-shape sobre-shape--1"></div>
@@ -122,16 +112,16 @@
     </div>
     <div class="container hero-grid">
         <div class="hero-content">
-            <span class="sobre-eyebrow">Psicólogo em Vitória - ES</span>
+            <span class="sobre-eyebrow">Psicólogo em Vitória ES</span>
             <h1>Sobre Bernardo Carielo</h1>
             <p class="hero-subtitle">
-                {siteProfile.fullName} ({siteProfile.crp}) é psicólogo clínico em Vitória ES, formado pela UFES, com consultório em
-                Jardim da Penha. Trabalha com a <strong>Abordagem Centrada na Pessoa</strong>
-                — escuta empática, genuína e sem julgamento. Atende presencialmente e online.
+                Sou psicólogo clínico, formado pela UFES, e trabalho com a
+                <strong>Abordagem Centrada na Pessoa</strong>. Atendo adultos em Jardim da Penha, em
+                frente à UFES, e online.
             </p>
             <div class="hero-badges">
-                <span class="badge badge--primary">CRP 16/5527</span>
-                <span class="badge">8+ anos de experiência</span>
+                <span class="badge badge--primary">{siteProfile.crp}</span>
+                <span class="badge">Na clínica desde 2016</span>
             </div>
         </div>
         <div class="hero-image">
@@ -160,447 +150,144 @@
     </div>
 </section>
 
-<!-- Quem Sou -->
-<Section variant="white" id="quem-sou">
-    <div class="section-header">
-        <h2>Quem sou</h2>
+<!-- Trajetória -->
+<Section variant="white" id="trajetoria">
+    <div class="sobre-text">
+        <h2>Minha trajetória</h2>
         <p>
-            Sou <strong>Bernardo Carielo Macedo de Oliveira Pinto</strong> (CRP
-            16/5527), psicólogo clínico orientado pela
-            <strong>Abordagem Centrada na Pessoa (ACP)</strong> — escuta genuína,
-            empatia e respeito à experiência singular de cada pessoa.
+            Comecei na Física, como professor. Depois, quis me aprofundar nas questões que nos tornam
+            pessoas, e fui estudar Psicologia na UFES.
         </p>
-    </div>
-
-    <div class="cards-grid cards-grid--3">
-        <Card icon={MapPin} title="Presencial">
-            <p>Jardim da Penha<br />Vitória-ES</p>
-        </Card>
-        <Card icon={Video} title="Online">
-            <p>Todo o Brasil e<br />brasileiros no exterior</p>
-        </Card>
-        <Card icon={GraduationCap} title="Formação Continuada">
-            <p>Aprofundamento constante<br />na prática e presença</p>
-        </Card>
+        <p>
+            Atendi pela primeira vez em 2016, ainda como estudante, no serviço de atenção psicológica
+            aos alunos da universidade. Me formei em 2017. Desde 2018 atendo pela
+            <a href={siteProfile.externalLinks.arranjos} target="_blank" rel="noopener">Arranjos Psicologia</a>,
+            onde sou responsável técnico.
+        </p>
+        <p>
+            Foi na Abordagem Centrada na Pessoa, criada por Carl Rogers, que encontrei o meu jeito de
+            trabalhar. Sigo em formação continuada em clínica no
+            <a href="https://encontroacp.com.br" target="_blank" rel="noopener">EncontroACP</a>.
+        </p>
     </div>
 </Section>
 
-<!-- Minha Maneira de Trabalhar - Consolidated list format -->
+<!-- Como trabalho -->
 <Section variant="beige" id="abordagem">
-    <div class="section-header">
-        <h2>Minha maneira de trabalhar (ACP)</h2>
-    </div>
-
-    <div class="approach-container">
-        <ul class="approach-list">
-            {#each approachItems as item}
-                <li class="approach-item">
-                    <CheckCircle2 size={20} />
-                    <div>
-                        <strong>{item.title}</strong>
-                        <span>{item.desc}</span>
-                    </div>
-                </li>
-            {/each}
-        </ul>
-    </div>
-</Section>
-
-<!-- Para Quem -->
-<Section variant="white" id="para-quem">
-    <div class="section-header">
-        <h2>Para quem</h2>
+    <div class="sobre-text">
+        <h2>Como trabalho</h2>
         <p>
-            Acompanho pessoas que buscam acolhimento, reflexão e desenvolvimento
-            em diferentes fases da vida e contextos — individuais, relacionais,
-            familiares, profissionais ou existenciais.
+            Acredito que cada pessoa pode encontrar caminhos próprios quando é escutada com presença e
+            consideração genuínas.
         </p>
     </div>
-
-    <ul class="para-quem-list">
-        <li>
-            <User size={22} />
-            <div>
-                <strong>Indivíduos</strong>
-                <span>Atendimento individual para adultos</span>
-            </div>
-        </li>
-        <li>
-            <Heart size={22} />
-            <div>
-                <strong>Casais</strong>
-                <span>Terapia de casal e relacionamentos</span>
-            </div>
-        </li>
-        <li>
-            <Users size={22} />
-            <div>
-                <strong>Famílias</strong>
-                <span>Acompanhamento familiar</span>
-            </div>
-        </li>
+    <ul class="approach-list">
+        {#each approachItems as item}
+            <li class="approach-item">
+                <strong>{item.title}</strong>
+                <span>{item.desc}</span>
+            </li>
+        {/each}
     </ul>
+</Section>
 
-    <div class="note-box">
+<!-- Quem atendo -->
+<Section variant="white" id="para-quem">
+    <div class="sobre-text">
+        <h2>Quem atendo</h2>
         <p>
-            <strong
-                >Se o que você precisa não estiver exemplificado abaixo,
-                seguimos conversando:</strong
-            >
-            há espaço para outros temas e histórias.
+            Meu trabalho principal é a
+            <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a> com adultos e
+            idosos. As pessoas chegam sobretudo para falar de
+            <a href="/experiencia/relacionamento/">relacionamentos</a>, de
+            <a href="/experiencia/ansiedade/">ansiedade</a> e de
+            <a href="/servicos/psicoterapia-individual/#decisoes">decisões</a> que trazem incerteza e
+            medo.
         </p>
+        <p>
+            Também acompanho quem vive um luto, uma <a href="/experiencia/depressao/">tristeza que não passa</a>,
+            o <a href="/experiencia/burnout/">esgotamento no trabalho</a> ou questões de sexualidade e
+            gênero. Atendo ainda <a href="/servicos/terapia-de-casal/">casais</a> e famílias. Se o que
+            você vive não está aqui, me escreva mesmo assim.
+        </p>
+        <p>As sessões podem ser em português ou em inglês.</p>
     </div>
 </Section>
 
-<!-- O Que Posso Acompanhar -->
-<Section variant="beige" id="o-que-acompanho">
-    <div class="section-header">
-        <h2>O que posso acompanhar</h2>
+<!-- Grupos -->
+<Section variant="beige" id="grupos">
+    <div class="sobre-text">
+        <h2>O que vivo nos grupos</h2>
         <p>
-            Abaixo, um panorama abrangente inspirado nos meus serviços e frentes
-            de atuação. Não é lista limitadora; serve como mapa para o primeiro
-            passo.
-        </p>
-    </div>
-
-    <div class="cards-grid cards-grid--3">
-        <Card icon={Brain} title="Saúde mental e emocional">
-            <p>
-                Ansiedade (inclui pânico e ansiedade social), depressão e
-                tristeza prolongada, estresse/burnout, insônia, angústia
-                existencial, processos de luto (inclusive por pet),
-                sintomas/transtornos psicossomáticos, insegurança,
-                procrastinação, crenças limitantes, TDA/TDAH, entre outros.
-            </p>
-        </Card>
-        <Card icon={Heart} title="Relações, casais e família">
-            <p>
-                Dificuldades de relacionamento, comunicação não violenta,
-                habilidades sociais, terapia de casal, terapia familiar,
-                conflitos e acordos, decisões compartilhadas e reconstrução de
-                vínculos.
-            </p>
-        </Card>
-        <Card icon={Users} title="Sexualidade e gênero">
-            <p>
-                Terapia sexual, vaginismo, anorgasmia, impotência, questões de
-                identidade/expressão de gênero e incongruência de gênero,
-                diálogo sobre desejo, limites e consentimento.
-            </p>
-        </Card>
-        <Card icon={Briefcase} title="Vida, trabalho e desempenho">
-            <p>
-                Transição de carreira, análise de escolhas profissionais,
-                organização/planejamento, ansiedade em provas de concurso,
-                insatisfação no trabalho, autenticidade profissional e
-                redefinição de critérios de "resultado".
-            </p>
-        </Card>
-        <Card icon={FileText} title="Avaliações e documentos">
-            <p>
-                Avaliação psicológica e laudo para cirurgia bariátrica
-                (acompanhamento pré e pós), laudo para vasectomia e outras
-                demandas documentais conforme critérios técnicos.
-            </p>
-        </Card>
-        <Card icon={GraduationCap} title="Supervisão profissional">
-            <p>
-                Supervisão clínica (individual e em grupo) para psicólogos em
-                início de carreira ou em desenvolvimento, discussão de casos e
-                cuidado com a prática.
-            </p>
-        </Card>
-    </div>
-
-    <div class="note-box">
-        <p>
-            <strong>Importante:</strong> conteúdos do site/blog são informativos
-            e não substituem atendimento. Em situações de risco, procure serviços
-            de urgência e sua rede local de cuidado.
-        </p>
-    </div>
-</Section>
-
-<!-- Experiência Profissional -->
-<Section variant="white" id="experiencia">
-    <div class="section-header">
-        <h2>Experiência profissional</h2>
-    </div>
-
-    <div class="timeline">
-        <div class="timeline-item timeline-item--current">
-            <span class="timeline-badge">2018 – atual</span>
-            <h3>Psicoterapeuta e Responsável Técnico</h3>
-            <p class="timeline-org">Arranjos Psicologia</p>
-            <p>
-                Atendimentos individuais, casais e famílias; grupos
-                terapêuticos; supervisão clínica.
-            </p>
-            <ul>
-                <li>
-                    Roda de Conversa Terapêutica Entre Homens (coordenação —
-                    2022 – atual)
-                </li>
-                <li>
-                    Roda de Conversa "Desafios da Profissão" (Psi/ACP)
-                    (coordenação — 2025 – atual)
-                </li>
-            </ul>
-        </div>
-
-        <div class="timeline-item">
-            <span class="timeline-badge timeline-badge--past">2016 – 2017</span>
-            <h3>Coordenação de grupo e atendimento clínico</h3>
-            <p class="timeline-org">
-                Serviço de Atenção Psicológica ao Graduando (UFES)
-            </p>
-        </div>
-
-        <div class="timeline-item">
-            <span class="timeline-badge timeline-badge--past">2016 – 2017</span>
-            <h3>Estágios específicos</h3>
-            <p class="timeline-org">Núcleo de Psicologia Aplicada (UFES)</p>
-            <p>Clínica Humanista e Clínica Psicanalítica.</p>
-        </div>
-
-        <div class="timeline-item">
-            <span class="timeline-badge timeline-badge--past">2016</span>
-            <h3>Projetos de extensão</h3>
-            <p class="timeline-org">UFES</p>
-            <p>
-                Treinamento de Habilidades Psicológicas em Atletas de Alto
-                Desempenho; Promoção de Prática Esportiva em Estudantes.
-            </p>
-        </div>
-
-        <div class="timeline-item">
-            <span class="timeline-badge timeline-badge--past">2013</span>
-            <h3>Oficina — Sexualidade e Prevenção às DST-Aids</h3>
-            <p class="timeline-org">UFES</p>
-        </div>
-    </div>
-
-    <div class="ia-note" id="inteligencia-artificial">
-        <h3>Inteligência artificial</h3>
-        <p>
-            Em 2026, fui palestrante no 1º Congresso On-line do Conexão Formativa, com o tema
-            "O Interlocutor Sem Organismo: Rastros da IA sobre Formatividade na ACP". Também
-            ensino profissionais a usar inteligência artificial na gestão do trabalho e na
-            tomada de decisões.
+            Desde 2022 coordeno a Roda de Conversa Terapêutica Entre Homens, em parceria com o
+            EncontroACP. Na Arranjos, facilito a Roda de Conversa sobre Masculinidades.
         </p>
         <p>
-            A inteligência artificial não participa das sessões. Quando a uso para organizar
-            registros, é com a sua autorização, sem dados que identifiquem você e com a minha
-            revisão. <a
-                href="https://arranjospsicologia.com.br/ia-nos-registros"
-                target="_blank"
-                rel="noopener">Ler o termo sobre IA nos registros</a
+            No grupo, a relação com os outros também faz parte da experiência. Alguém conta algo seu, e
+            outra pessoa se reconhece ali. Essa vivência acompanha a minha escuta no consultório,
+            inclusive na <a href="/servicos/psicoterapia-para-homens/">psicoterapia para homens</a>.
+        </p>
+        <p>
+            Os grupos acontecem pela Arranjos.
+            <a href={siteProfile.externalLinks.arranjosProjects} target="_blank" rel="noopener"
+                >Ver os grupos e projetos</a
             >.
         </p>
     </div>
 </Section>
 
-<!-- Formação -->
-<Section variant="beige" id="formacao">
-    <div class="section-header">
-        <span class="section-kicker">Formação</span>
-        <h2>Formação</h2>
-    </div>
-
-    <div class="timeline">
-        <div class="timeline-item timeline-item--current">
-            <span class="timeline-badge">2023 – atual</span>
-            <h3>Formação Continuada em Clínica na ACP</h3>
-            <p class="timeline-org">EncontroACP</p>
-        </div>
-
-        <div class="timeline-item">
-            <span class="timeline-badge timeline-badge--past">2022</span>
-            <h3>Formação em Prática da Psicologia Clínica na ACP</h3>
-            <p class="timeline-org">EncontroACP</p>
-        </div>
-
-        <div class="timeline-item">
-            <span class="timeline-badge timeline-badge--past">2021</span>
-            <h3>Formação na ACP</h3>
-            <p class="timeline-org">EncontroACP</p>
-        </div>
-
-        <div class="timeline-item">
-            <span class="timeline-badge timeline-badge--past"
-                >2017 – 2018 (descontinuado)</span
-            >
-            <h3>Formação em Psicologia Clínica na ACP</h3>
-            <p class="timeline-org">Areté</p>
-        </div>
-
-        <div class="timeline-item">
-            <span class="timeline-badge timeline-badge--past">2017</span>
-            <h3>Curso: Introdução em Ludoterapia</h3>
-            <p class="timeline-org">Areté</p>
-        </div>
-
-        <div class="timeline-item timeline-item--highlight">
-            <span class="timeline-badge">2017</span>
-            <h3>Bacharelado em Psicologia</h3>
-            <p class="timeline-org">
-                Universidade Federal do Espírito Santo (UFES)
-            </p>
-        </div>
-
-        <div class="timeline-item">
-            <span class="timeline-badge timeline-badge--past">2015</span>
-            <h3>Formação em Terapia por Contingência de Reforçamento</h3>
-            <p class="timeline-org">Instituto Interage</p>
-        </div>
-    </div>
-</Section>
-
-<!-- Como Funcionam os Atendimentos - Compact layout -->
-<Section variant="white" id="como-funcionam">
-    <div class="section-header">
-        <span class="section-kicker">Atendimento</span>
-        <h2>Como funcionam os atendimentos</h2>
-        <p>
-            Informações práticas sobre formatos de atendimento, público-alvo e
-            detalhes operacionais.
+<!-- Formação e experiência -->
+<Section variant="white" id="formacao">
+    <div class="sobre-text">
+        <h2>Formação e experiência</h2>
+        <dl class="history">
+            {#each history as item}
+                <div>
+                    <dt>{item.when}</dt>
+                    <dd>
+                        <strong>{item.what}</strong>
+                        <span>{item.where}</span>
+                    </dd>
+                </div>
+            {/each}
+        </dl>
+        <p class="registro">
+            {siteProfile.fullName}, {siteProfile.crp}. Trabalho sob o Código de Ética do psicólogo, com
+            sigilo e respeito à sua autonomia. Quando outro cuidado for necessário, converso com você
+            sobre um encaminhamento.
         </p>
     </div>
-
-    <div class="ambiente-image">
-        <img
-            src="/images/sobre/ambiente-trabalho.webp"
-            alt="Consultório de psicologia em Jardim da Penha, Vitória ES - Ambiente acolhedor para atendimentos presenciais e online"
-            width="800"
-            height="533"
-            loading="lazy"
-        />
-    </div>
-
-    <div class="info-list-container">
-        <ul class="info-list">
-            <li class="info-list-item">
-                <MapPin size={22} />
-                <div>
-                    <strong>Formatos</strong>
-                    <span
-                        >Presencial (Jardim da Penha, Vitória-ES) e online
-                        (Brasil e exterior).</span
-                    >
-                </div>
-            </li>
-            <li class="info-list-item">
-                <Users size={22} />
-                <div>
-                    <strong>Públicos atendidos</strong>
-                    <span>Adultos, idosos, casais e famílias.</span>
-                </div>
-            </li>
-            <li class="info-list-item">
-                <FileText size={22} />
-                <div>
-                    <strong>Documentos e reembolso</strong>
-                    <span
-                        >Emito nota fiscal; confirme com seu plano o que é
-                        necessário (geralmente encaminhamento médico).</span
-                    >
-                </div>
-            </li>
-            <li class="info-list-item">
-                <MessageCircle size={22} />
-                <div>
-                    <strong>Contato</strong>
-                    <span
-                        >Preferencialmente WhatsApp. Por sigilo e organização,
-                        não retorno ligações de números desconhecidos.</span
-                    >
-                </div>
-            </li>
-            <li class="info-list-item">
-                <Languages size={22} />
-                <div>
-                    <strong>Idiomas</strong>
-                    <span>Português e Inglês.</span>
-                </div>
-            </li>
-        </ul>
-    </div>
 </Section>
 
-<!-- Compromissos Éticos - Consolidated container -->
-<Section variant="beige" id="compromissos-eticos">
-    <div class="section-header">
-        <h2>Compromissos éticos</h2>
-    </div>
-
-    <div class="commitment-container">
-        <ul class="commitment-list">
-            <li>
-                <ShieldCheck size={22} />
-                <span
-                    >Sigilo, respeito à autonomia e consentimento informado.</span
-                >
-            </li>
-            <li>
-                <Handshake size={22} />
-                <span
-                    >Comunicação clara sobre limites do trabalho e
-                    encaminhamentos quando necessário.</span
-                >
-            </li>
-            <li>
-                <Globe size={22} />
-                <span
-                    >Integração com outras redes/profissionais de saúde quando
-                    fizer sentido.</span
-                >
-            </li>
-            <li>
-                <BadgeCheck size={22} />
-                <span
-                    >Conteúdos do site com finalidade educativa/informativa.</span
-                >
-            </li>
+<!-- Palestras, estudo e IA -->
+<Section variant="beige" id="palestras">
+    <div class="sobre-text">
+        <h2>Palestras e estudo</h2>
+        <ul class="talks">
+            {#each talks as talk}
+                <li>
+                    <strong>{talk.what}</strong>
+                    <span>{talk.where}{#if talk.when}, {talk.when}{/if}</span>
+                </li>
+            {/each}
         </ul>
-    </div>
-</Section>
 
-<!-- Projetos e Parcerias -->
-<Section variant="white" id="redes-projetos">
-    <div class="section-header">
-        <h2>Projetos e parcerias</h2>
-    </div>
-
-    <div class="redes-grid">
-        <a
-            href={siteProfile.externalLinks.arranjos}
-            target="_blank"
-            rel="noopener"
-            class="rede-card"
-        >
-            <h3>Arranjos Psicologia</h3>
+        <div class="ia-note" id="inteligencia-artificial">
+            <h3>Inteligência artificial</h3>
             <p>
-                Clínica, grupos (Roda de Conversa de Masculinidades; Desafios
-                da Profissão) e supervisão.
+                Também ensino profissionais a usar inteligência artificial na gestão do trabalho e na
+                tomada de decisões.
             </p>
-            <span class="rede-link">
-                Visitar site
-                <ExternalLink size={16} />
-            </span>
-        </a>
-        <a
-            href="https://encontroacp.com.br"
-            target="_blank"
-            rel="noopener"
-            class="rede-card"
-        >
-            <h3>EncontroACP</h3>
-            <p>Parceria na facilitação do grupo: Roda de Conversa Terapêutica Entre Homens.</p>
-            <span class="rede-link">
-                Visitar site
-                <ExternalLink size={16} />
-            </span>
-        </a>
+            <p>
+                A inteligência artificial não participa das sessões. Quando a uso para organizar
+                registros, é com a sua autorização, sem dados que identifiquem você e com a minha
+                revisão. <a
+                    href="https://arranjospsicologia.com.br/ia-nos-registros"
+                    target="_blank"
+                    rel="noopener">Ler o termo sobre IA nos registros</a
+                >.
+            </p>
+        </div>
     </div>
 </Section>
 
@@ -608,46 +295,49 @@
 <Section variant="gradient" id="cta">
     <div class="cta-content">
         <h2>Vamos conversar?</h2>
-        <p>
-            Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.
-        </p>
-        <Button
-            href={buildWhatsAppUrl(whatsappMessages.default)}
-            variant="secondary"
-            size="lg"
-        >
+        <p>Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.</p>
+        <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="secondary" size="lg">
+            <Phone size={20} />
             Falar pelo WhatsApp
         </Button>
     </div>
 </Section>
 
 <style>
+    .sobre-text {
+        max-width: 760px;
+        margin: 0 auto;
+    }
+
+    .sobre-text h2 {
+        margin-bottom: 1rem;
+    }
+
+    .sobre-text p {
+        margin: 0 0 1rem;
+        line-height: 1.75;
+    }
+
+    .sobre-text p:last-child {
+        margin-bottom: 0;
+    }
+
+    .sobre-text p a {
+        color: var(--primary-dark);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+
     .ia-note {
-        max-width: 800px;
-        margin: 2.5rem auto 0;
+        margin-top: 2rem;
         padding: 1.5rem 1.75rem;
         border-radius: var(--radius-md);
         border: 1px solid rgba(8, 186, 156, 0.16);
-        background: rgba(8, 186, 156, 0.05);
+        background: var(--white);
     }
 
     .ia-note h3 {
         margin-bottom: 0.75rem;
-    }
-
-    .ia-note p {
-        margin: 0 0 0.9rem;
-        line-height: 1.7;
-    }
-
-    .ia-note p:last-child {
-        margin-bottom: 0;
-    }
-
-    .ia-note a {
-        color: var(--primary-dark);
-        text-decoration: underline;
-        text-underline-offset: 3px;
     }
 
     /* ================================
@@ -709,6 +399,7 @@
 
     .sobre-eyebrow {
         display: inline-block;
+        width: fit-content;
         background: linear-gradient(
             135deg,
             var(--primary-color),
@@ -755,26 +446,21 @@
         box-shadow: 0 2px 8px rgba(8, 186, 156, 0.25);
     }
 
-    /* ================================
-       APPROACH - Consolidated List
-       ================================ */
-    .approach-container {
-        max-width: 900px;
-        margin: 0 auto;
-    }
-
+    /* Como trabalho */
     .approach-list {
         display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 1rem;
         list-style: none;
+        max-width: 900px;
+        margin: 1.75rem auto 0;
         padding: 0;
-        margin: 0;
     }
 
     .approach-item {
         display: flex;
-        gap: 1rem;
-        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.35rem;
         background: var(--white);
         padding: 1.25rem 1.5rem;
         border-radius: var(--radius-md);
@@ -782,20 +468,7 @@
         box-shadow: var(--shadow-sm);
     }
 
-    .approach-item :global(svg) {
-        color: var(--primary-color);
-        flex-shrink: 0;
-        margin-top: 0.125rem;
-    }
-
-    .approach-item div {
-        display: flex;
-        flex-direction: column;
-        gap: 0.25rem;
-    }
-
     .approach-item strong {
-        color: var(--text-color);
         font-size: 1.0625rem;
     }
 
@@ -804,197 +477,73 @@
         line-height: 1.6;
     }
 
-    /* ================================
-       INFO LIST - Compact Layout
-       ================================ */
-    .info-list-container {
-        max-width: 800px;
-        margin: 0 auto;
-    }
-
-    .info-list {
-        display: grid;
-        gap: 0.75rem;
+    /* Palestras */
+    .talks {
         list-style: none;
-        padding: 0;
         margin: 0;
+        padding: 0;
     }
 
-    .info-list-item {
-        display: flex;
-        gap: 1rem;
-        align-items: flex-start;
-        padding: 1rem 1.25rem;
-        background: var(--secondary-color);
-        border-radius: var(--radius-sm);
-    }
-
-    .info-list-item :global(svg) {
-        color: var(--primary-color);
-        flex-shrink: 0;
-        margin-top: 0.125rem;
-    }
-
-    .info-list-item div {
-        display: flex;
-        flex-direction: column;
-        gap: 0.125rem;
-    }
-
-    .info-list-item strong {
-        color: var(--text-color);
-        font-size: 0.9375rem;
-    }
-
-    .info-list-item span {
-        color: var(--text-light);
-        font-size: 0.9375rem;
+    .talks li {
+        padding: 0.8rem 0;
+        border-top: 1px solid rgba(0, 0, 0, 0.08);
         line-height: 1.5;
     }
 
-    /* ================================
-       COMMITMENT - Consolidated
-       ================================ */
-    .commitment-container {
-        max-width: 800px;
-        margin: 0 auto;
-        background: var(--white);
-        padding: 2rem 2.5rem;
-        border-radius: var(--radius-lg);
-        border-left: 5px solid var(--primary-color);
-        box-shadow: var(--shadow-sm);
-    }
-
-    .commitment-list {
-        display: flex;
-        flex-direction: column;
-        gap: 1.25rem;
-        list-style: none;
-        padding: 0;
-        margin: 0;
-    }
-
-    .commitment-list li {
-        display: flex;
-        gap: 1rem;
-        align-items: flex-start;
-    }
-
-    .commitment-list li :global(svg) {
-        color: var(--primary-color);
-        flex-shrink: 0;
-        margin-top: 0.125rem;
-    }
-
-    .commitment-list li span {
-        color: var(--text-color);
-        line-height: 1.7;
-    }
-
-    /* ================================
-       PARA QUEM - Vertical List
-       ================================ */
-    .para-quem-list {
-        display: flex;
-        flex-direction: column;
-        gap: 0.75rem;
-        list-style: none;
-        padding: 0;
-        margin: 0 auto 2rem auto;
-        max-width: 600px;
-    }
-
-    .para-quem-list li {
-        display: flex;
-        gap: 1rem;
-        align-items: flex-start;
-        padding: 1rem 1.25rem;
-        background: var(--secondary-color);
-        border-radius: var(--radius-sm);
-    }
-
-    .para-quem-list li :global(svg) {
-        color: var(--primary-color);
-        flex-shrink: 0;
-        margin-top: 0.125rem;
-    }
-
-    .para-quem-list li div {
-        display: flex;
-        flex-direction: column;
-        gap: 0.125rem;
-    }
-
-    .para-quem-list li strong {
-        color: var(--text-color);
-        font-size: 0.9375rem;
-    }
-
-    .para-quem-list li span {
-        color: var(--text-light);
-        font-size: 0.9375rem;
-        line-height: 1.5;
-    }
-
-    /* Ambiente de trabalho image */
-    .ambiente-image {
-        text-align: center;
-        margin-bottom: 2.5rem;
-    }
-
-    .ambiente-image img {
-        max-width: 800px;
-        width: 100%;
-        border-radius: var(--radius-lg);
-        box-shadow: var(--shadow-lg);
-    }
-
-    /* Redes grid */
-    .redes-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-        gap: 2rem;
-    }
-
-    .rede-card {
+    .talks strong {
         display: block;
-        background: var(--secondary-color);
-        padding: 2rem;
-        border-radius: var(--radius-md);
-        box-shadow: var(--shadow-sm);
-        border-top: 3px solid var(--primary-color);
-        text-decoration: none;
-        transition: all 0.3s ease;
+        font-weight: 600;
     }
 
-    .rede-card:hover {
-        transform: translateY(-2px);
-        box-shadow: var(--shadow-md);
-    }
-
-    .rede-card h3 {
-        margin: 0 0 1rem 0;
-        color: var(--text-color);
-        font-size: 1.125rem;
-    }
-
-    .rede-card p {
-        margin: 0 0 1rem 0;
-        line-height: 1.7;
+    .talks span {
         color: var(--text-light);
+        font-size: 0.95rem;
     }
 
-    .rede-link {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.5rem;
-        color: var(--primary-color);
-        font-weight: 500;
+    /* Formação e experiência */
+    .history {
+        margin: 0;
+    }
+
+    .history > div {
+        display: grid;
+        grid-template-columns: 8.5rem 1fr;
+        gap: 1rem;
+        padding: 0.8rem 0;
+        border-top: 1px solid rgba(0, 0, 0, 0.08);
+    }
+
+    .history dt {
+        color: var(--primary-dark);
+        font-weight: 600;
+        font-size: 0.95rem;
+    }
+
+    .history dd {
+        margin: 0;
+        line-height: 1.5;
+    }
+
+    .history dd strong {
+        display: block;
+        font-weight: 600;
+    }
+
+    .history dd span {
+        color: var(--text-light);
+        font-size: 0.95rem;
+    }
+
+    .registro {
+        padding-top: 1.25rem;
+        border-top: 1px solid rgba(0, 0, 0, 0.08);
+        color: var(--text-light);
+        font-size: 0.95rem;
     }
 
     @media (max-width: 768px) {
         .sobre-hero {
-            padding: calc(var(--header-height) + 2rem) 0 3rem;
+            padding: calc(var(--header-height) + 1.5rem) 0 2.5rem;
         }
 
         .sobre-hero h1 {
@@ -1005,16 +554,18 @@
             display: none;
         }
 
-        .approach-item {
-            padding: 1rem 1.25rem;
+        .sobre-hero .hero-image {
+            width: fit-content;
+            margin: 0 auto;
         }
 
-        .commitment-container {
-            padding: 1.5rem;
-        }
-
-        .redes-grid {
+        .approach-list {
             grid-template-columns: 1fr;
+        }
+
+        .history > div {
+            grid-template-columns: 1fr;
+            gap: 0.15rem;
         }
     }
 </style>

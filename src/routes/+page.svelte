@@ -271,7 +271,7 @@
 			</div>
 			<p class="hero-hours animate-fade-in-up" style="--delay: 0.5s">
 				<Clock size={16} strokeWidth={2} aria-hidden="true" />
-				Atendo no consultório de segunda a sexta, a partir das 13h30.
+				Atendo de segunda a sexta, das 13h30 às 21h.
 			</p>
 		</div>
 		<div class="hero-image">
@@ -382,7 +382,7 @@
 				A sala é silenciosa e reservada, com luz suave e poltronas confortáveis. Fica em frente à UFES, no Ed. Madison Office Tower.
 			</p>
 			<p>
-				Atendo de segunda a sexta, das 13h30 às 21h. Para quem estuda ou trabalha por perto, uma sessão à tarde pode caber entre um compromisso e outro.
+				Atendo de segunda a sexta, das 13h30 às 21h.
 			</p>
 			<div class="local-links">
 				<a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">

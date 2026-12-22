@@ -24,6 +24,12 @@ export const serviceNavItems: NavigationItem[] = [
             "Modalidade por videochamada para quem busca cuidado com mais flexibilidade.",
     },
     {
+        name: "Psicoterapia para Homens",
+        href: "/servicos/psicoterapia-para-homens/",
+        description:
+            "Um lugar para homens falarem do que vivem, no próprio ritmo, em Vitória ou online.",
+    },
+    {
         name: "Grupos e Rodas",
         href: "/servicos/grupos-e-rodas/",
         description:

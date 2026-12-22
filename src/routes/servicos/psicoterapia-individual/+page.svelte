@@ -3,11 +3,6 @@
     import { Section, Button, Breadcrumb, SEO, TrustPanel, buildWhatsAppUrl, whatsappMessages, schemaIds, siteProfile } from "$lib";
     import { Phone, ChevronDown } from "lucide-svelte";
 
-    // Dynamic import to prevent CSS from being bundled in shared chunks
-    const LazyDoctoraliaWidgetPromise = import(
-        "$lib/components/LazyDoctoraliaWidget.svelte"
-    );
-
     let faqItems = $state([
         {
             question: "Como funciona a psicoterapia individual?",
@@ -26,7 +21,7 @@
         },
         {
             question: "Quais são os horários de atendimento?",
-            answer: "Atendo de segunda a sexta, das 13h30 às 21h. No consultório, há sessões à tarde e à noite. O horário é combinado pelo WhatsApp.",
+            answer: "Atendo de segunda a sexta, das 13h30 às 21h. O horário é combinado pelo WhatsApp.",
             open: false,
         },
         {
@@ -100,7 +95,7 @@
 
 <SEO
     title="Psicoterapia individual em Vitória ES | Bernardo Carielo"
-    description="Psicoterapia individual para adultos em Jardim da Penha, Vitória, em frente à UFES, e online. Relacionamentos, ansiedade e decisões difíceis. Sessões a partir das 13h30."
+    description="Psicoterapia individual para adultos em Jardim da Penha, Vitória, em frente à UFES, e online. Relacionamentos, ansiedade e decisões difíceis. Segunda a sexta, das 13h30 às 21h."
     canonical="https://psicologobernardo.com.br/servicos/psicoterapia-individual/"
     jsonLd={serviceSchema}
     preloadImage="/images/servicos/psicoterapia-individual-sala-800w.webp"
@@ -129,7 +124,7 @@
                 <Phone size={20} />
                 Falar pelo WhatsApp
             </Button>
-            <Button href="#agenda" variant="outline">Ver horários na agenda</Button>
+            <Button href="/agendar/" variant="outline">Ver agenda online</Button>
         </div>
         <p class="service-hero-note">
             Consultório em Jardim da Penha, em frente à UFES. Segunda a sexta, das 13h30 às 21h.
@@ -154,7 +149,7 @@
 
 <!-- Content -->
 <Section variant="white">
-    <article class="service-content">
+    <article class="service-content service-content--links">
         <h2 id="temas">O que costuma trazer as pessoas até aqui</h2>
         <p>
             Atendo adultos. Cada pessoa chega com a sua história, e alguns assuntos aparecem
@@ -224,11 +219,10 @@
             e sobre <a href="/sobre/">a minha trajetória</a>.
         </p>
 
-        <h2>No consultório à tarde e à noite, ou online</h2>
+        <h2>No consultório ou online</h2>
         <p>
             Atendo em <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">Jardim da Penha</a>,
-            em frente à UFES, de segunda a sexta, a partir das 13h30. Para quem estuda ou trabalha
-            por perto, uma sessão à tarde pode caber entre um compromisso e outro.
+            em frente à UFES, de segunda a sexta, das 13h30 às 21h.
         </p>
         <p>
             Se vier ao consultório for difícil na sua rotina, também atendo
@@ -242,29 +236,20 @@
     <TrustPanel title="O que vale saber antes de marcar" intro="Local, horário, formato e nota fiscal." />
 </Section>
 
-<!-- Agenda -->
-<Section variant="white" id="agenda">
+<!-- Marcar -->
+<Section variant="white" id="marcar">
     <div class="cta-box">
         <h2>Marque sua primeira sessão</h2>
         <p>
-            Escolha um horário na agenda ou me escreva pelo WhatsApp para combinarmos.
+            Me escreva pelo WhatsApp e combinamos o horário.
         </p>
-        <div class="widget-container">
-            {#await LazyDoctoraliaWidgetPromise then module}
-                <module.default />
-            {:catch}
-                <a
-                    href={siteProfile.externalLinks.doctoralia}
-                    rel="nofollow"
-                >
-                    Agendar consulta via Doctoralia
-                </a>
-            {/await}
-        </div>
         <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
             <Phone size={20} />
             Falar pelo WhatsApp
         </Button>
+        <p class="cta-box__alt">
+            Prefere escolher um horário? <a href="/agendar/">Veja a agenda online</a>.
+        </p>
     </div>
 </Section>
 
@@ -283,6 +268,9 @@
                 <a href="/servicos/terapia-online/"
                     >→ Terapia Online para todo o Brasil</a
                 >
+            </li>
+            <li>
+                <a href="/servicos/psicoterapia-para-homens/">→ Psicoterapia para homens</a>
             </li>
             <li>
                 <a href="/servicos/terapia-de-casal/">→ Terapia de Casal</a>
@@ -343,52 +331,6 @@
         justify-content: center;
         flex-wrap: wrap;
         margin-bottom: 1rem;
-    }
-
-    .service-hero-note {
-        margin: 0 auto 2rem;
-        max-width: 620px;
-        color: var(--text-light);
-        font-size: 0.95rem;
-    }
-
-    /* links do texto visíveis sem depender só da cor */
-    .service-content p a,
-    .theme-card a {
-        color: var(--primary-dark);
-        text-decoration: underline;
-        text-underline-offset: 3px;
-    }
-
-    .theme-list {
-        display: grid;
-        gap: 1rem;
-        margin: 1.5rem 0;
-    }
-
-    .theme-card {
-        padding: 1.4rem 1.6rem;
-        border-radius: var(--radius-md);
-        background: #fff;
-        border: 1px solid rgba(8, 186, 156, 0.16);
-        border-left: 4px solid var(--primary-color);
-        box-shadow: var(--shadow-sm);
-        /* espaço para o cabeçalho fixo ao chegar pela âncora */
-        scroll-margin-top: calc(var(--header-height) + 1rem);
-    }
-
-    .theme-card h3 {
-        margin: 0 0 0.5rem;
-    }
-
-    .theme-card p {
-        margin: 0;
-    }
-
-    .theme-card a {
-        display: inline-block;
-        margin-top: 0.75rem;
-        font-weight: 600;
     }
 
     @media (max-width: 640px) {

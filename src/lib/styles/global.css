@@ -435,9 +435,61 @@ button {
   margin-bottom: 1.5rem;
 }
 
-.widget-container {
-  margin: 2rem 0;
-  min-height: 400px;
+.cta-box__alt {
+  margin: 1.25rem 0 0 !important;
+  color: var(--text-light);
+}
+
+.cta-box__alt a {
+  color: var(--primary-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Páginas de psicoterapia (individual e para homens) */
+.service-hero-note {
+  margin: 0 auto 2rem;
+  max-width: 620px;
+  color: var(--text-light);
+  font-size: 0.95rem;
+}
+
+.service-content--links p a,
+.theme-card a {
+  color: var(--primary-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.theme-list {
+  display: grid;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.theme-card {
+  padding: 1.4rem 1.6rem;
+  border-radius: var(--radius-md);
+  background: var(--white);
+  border: 1px solid rgba(8, 186, 156, 0.16);
+  border-left: 4px solid var(--primary-color);
+  box-shadow: var(--shadow-sm);
+  /* espaço para o cabeçalho fixo ao chegar pela âncora */
+  scroll-margin-top: calc(var(--header-height) + 1rem);
+}
+
+.theme-card h3 {
+  margin: 0 0 0.5rem;
+}
+
+.theme-card p {
+  margin: 0;
+}
+
+.theme-card a {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-weight: 600;
 }
 
 .cta-content {
@@ -728,20 +780,6 @@ button {
 /* =========================
    LAZY DOCTORALIA WIDGET
    ========================= */
-.widget-wrapper {
-  min-height: 400px;
-  position: relative;
-}
-
-.widget-loading {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 3rem;
-  color: var(--text-light);
-}
-
 .loading-spinner {
   width: 40px;
   height: 40px;

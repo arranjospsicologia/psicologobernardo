@@ -8,6 +8,8 @@ export const MERGED_POSTS: Record<string, string> = {
     "psicoterapia/onde-encontrar-psicologo-perto-da-ufes": "/psicoterapia/terapia-para-estudantes-ufes-vitoria/",
     "psicoterapia/terapia-online-funciona": "/psicoterapia/terapia-presencial-ou-online-como-escolher/",
     "acp/terapia-centrada-pessoa-explicacao": "/acp/abordagem-centrada-pessoa/",
+    // Disputava "psicólogo em Jardim da Penha" com a página de atendimento do bairro
+    "psicoterapia/por-que-escolher-um-psicologo-em-jardim-da-penha": "/psicologo-vitoria-es/psicologo-jardim-da-penha/",
 };
 
 export function getMergedPostTarget(categoria: string, slug: string) {

@@ -17,10 +17,10 @@ tags:
   - "Relação Terapêutica"
   - "Abordagem Centrada na Pessoa"
 summaryQuestion: "Dá para fazer terapia com IA?"
-summaryAnswer: "Conversar com uma IA pode ajudar a organizar ideias e até a pensar de outro jeito sobre um problema. Na minha visão, isso ainda não é psicoterapia. Falta uma pessoa ali, que escute você e se importe com o que está ouvindo. Muita gente começa a ter consideração por si mesma quando é considerada por outra pessoa."
+summaryAnswer: "Conversar com uma IA pode ajudar a organizar ideias e até a pensar de outro jeito sobre um problema. Isso ainda não é psicoterapia. Falta uma pessoa ali, que escute você e se importe com o que está ouvindo. Na teoria da personalidade da Abordagem Centrada na Pessoa, essa é uma premissa: a consideração por si se desenvolve a partir da consideração recebida de outras pessoas."
 faq:
   - question: "O ChatGPT pode substituir o psicólogo?"
-    answer: "Na minha visão, não. Ele pode ajudar a organizar pensamentos, mas não é uma pessoa e não tem a responsabilidade ética que um psicólogo tem com quem atende. O Conselho Federal de Psicologia também descreve a psicoterapia como um vínculo entre pessoas."
+    answer: "Não. Ele pode ajudar a organizar pensamentos, mas não é uma pessoa e não tem a responsabilidade ética que um psicólogo tem com quem atende. O Conselho Federal de Psicologia também descreve a psicoterapia como um vínculo entre pessoas."
   - question: "Faz mal desabafar com a IA?"
     answer: "Não necessariamente. Muita gente sente alívio ao escrever. Mas é preciso responsabilidade. Minha recomendação é que alguém mais, um humano adulto e capaz de ser responsável, saiba o que você está passando. Não deixe tudo com a IA. Você merece ser considerado."
   - question: "Posso contar ao meu psicólogo que converso com a IA?"
@@ -32,6 +32,7 @@ references:
   - "Heinz, M. V., et al. (2025). Randomized trial of a generative AI chatbot for mental health treatment. NEJM AI. https://doi.org/10.1056/AIoa2400802"
   - "Yin, Y., Jia, N., & Wakslak, C. J. (2024). AI can help people feel heard, but an AI label diminishes this impact. PNAS, 121(14), e2319112121. https://doi.org/10.1073/pnas.2319112121"
   - "Conselho Federal de Psicologia. (2025). Psicoterapia é feita com pessoas. https://site.cfp.org.br/psicoterapia-e-feita-com-pessoas/"
+  - "Rogers, C. R. (1959). A theory of therapy, personality, and interpersonal relationships, as developed in the client-centered framework. In S. Koch (Ed.), Psychology: A study of a science (Vol. 3, pp. 184-256). McGraw-Hill."
   - "Rogers, C. R. Tornar-se pessoa. Martins Fontes. (Obra original publicada em 1961)"
 ---
 
@@ -57,7 +58,7 @@ São palavras que você conhece, que ressoam com você, e isso também permite q
 
 Em [um estudo de 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10998586/), as pessoas descreviam uma situação que estavam vivendo e recebiam uma única resposta curta. As respostas escritas por IA fizeram com que elas se sentissem mais ouvidas do que as escritas por desconhecidos sem treinamento, pela internet. O estudo não comparou a IA com amigos nem com psicólogos. E, quando as pessoas ficavam sabendo que a mensagem tinha vindo de uma IA, sentiam-se menos ouvidas.
 
-Para mim, isso mostra que faz diferença saber quem está falando com a gente. A IA não se emociona com o que você conta, nem fica pensando em você durante a semana.
+Isso mostra que faz diferença saber quem está falando com a gente. A IA não se emociona com o que você conta, nem fica pensando em você durante a semana.
 
 A IA também tem limitações que vêm do material com que foi treinada. O mesmo artigo de 2021 aponta que os textos da internet usados para treinar esses modelos trazem mais a voz de pessoas jovens e de países ricos, em espaços onde os homens costumam ser maioria. Visões racistas e machistas também aparecem ali em excesso. Se a sua vida não se parece com a de quem mais escreveu na internet, a resposta pode parecer boa e não ter muito a ver com você. Há grupos trabalhando para mudar isso. No Brasil, um deles é o [AqualtuneLab](https://catracalivre.com.br/causando/por-uma-inteligencia-artificial-antirracista-conheca-o-trabalho-do-aqualtune-lab/), que discute os efeitos da IA na vida da população negra e propõe caminhos para as leis.
 
@@ -79,13 +80,13 @@ Quando escuto alguém, posso me surpreender ou me comover. Também posso não en
 
 ## Precisar caber onde não se cabe
 
-Penso que toda terapia passa, de algum modo, por precisar caber onde não se cabe. Pode ser o homem que aprendeu que [não podia depender de ninguém](/homens/preco-psiquico-nunca-depender-ninguem/) e passa a vida cumprindo um papel que nem parece dele. Pode ser a filha que resolve tudo na família e já não sabe dizer quando está cansada. Com o tempo, a pessoa pode deixar de perceber o que sente, ou achar que o que sente está errado.
+Toda terapia passa por precisar caber onde não se cabe. Pode ser o homem que aprendeu que [não podia depender de ninguém](/homens/preco-psiquico-nunca-depender-ninguem/) e passa a vida cumprindo um papel que nem parece dele. Pode ser a filha que resolve tudo na família e já não sabe dizer quando está cansada. Com o tempo, a pessoa pode deixar de perceber o que sente, ou achar que o que sente está errado.
 
 O caminho que conheço passa por aceitar as próprias sensações e ter consideração pela própria pessoa. É isso que me permite sentir e decidir como quero ser, dentro das condições que o ambiente me dá. Posso, inclusive, querer corresponder ao que esperam de mim. Mas aí eu sei que é uma vontade minha.
 
-Muitos de nós aprendemos, na convivência com outras pessoas, que só seríamos aceitos se correspondêssemos ao que esperavam. Por isso penso que a consideração por si mesmo também se aprende na convivência. Entender ajuda, mas dá para saber explicar de onde vem a própria cobrança e [continuar se cobrando do mesmo jeito](/saude-mental/intelectualizar-nao-sentir/).
+Na teoria de Rogers, a consideração por si se desenvolve a partir da consideração que recebemos de outras pessoas. Quando somos aceitos só em certas condições, aprendemos a nos aceitar só nessas condições. Entender ajuda, mas dá para saber explicar de onde vem a própria cobrança e [continuar se cobrando do mesmo jeito](/saude-mental/intelectualizar-nao-sentir/).
 
-A IA pode causar mudanças cognitivas, no modo de pensar. Já a mudança na relação comigo mesmo também nasce de uma relação. Essa consideração humana genuína é justamente o que a IA não entrega, e não acredito que venha a entregar. Essa é a minha visão como psicólogo, e as pesquisas ainda não encerraram essa questão.
+A IA pode causar mudanças cognitivas, no modo de pensar. Já a mudança na relação comigo mesmo também nasce de uma relação. Essa consideração humana genuína é justamente o que a IA não entrega, e não acredito que venha a entregar. As pesquisas sobre os efeitos da IA na saúde mental ainda estão em andamento.
 
 ## Então preciso parar de desabafar com a IA?
 

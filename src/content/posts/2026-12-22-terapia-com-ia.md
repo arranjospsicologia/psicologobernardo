@@ -104,7 +104,7 @@ Em um momento de crise, ou se surgirem pensamentos de tirar a própria vida, pro
 
 ## Como eu uso IA no meu trabalho
 
-A inteligência artificial não participa das sessões. Quando a uso para organizar registros, é com autorização, sem dados que identifiquem a pessoa e com a minha revisão. Está tudo explicado no [termo sobre IA nos registros](https://arranjospsicologia.com.br/ia-nos-registros).
+A inteligência artificial não participa das sessões. Quando a uso para organizar registros, é com autorização, sem dados que identifiquem a pessoa e com a minha revisão. Se quiser saber mais sobre como eu lido com isso, tentei ser bem transparente no meu [termo sobre IA nos registros](https://arranjospsicologia.com.br/ia-nos-registros).
 
 Este texto, como alguns outros do site, foi feito assim: eu debato um tema com a IA e criamos o texto juntos, de um jeito fácil de ler, mas sem deixar de fora o que é fundamental. A criação é conjunta, e eu reviso várias vezes no processo.
 

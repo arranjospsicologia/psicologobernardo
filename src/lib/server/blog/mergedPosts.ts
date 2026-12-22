@@ -8,6 +8,7 @@ export const MERGED_POSTS: Record<string, string> = {
     "psicoterapia/onde-encontrar-psicologo-perto-da-ufes": "/psicoterapia/terapia-para-estudantes-ufes-vitoria/",
     "psicoterapia/terapia-online-funciona": "/psicoterapia/terapia-presencial-ou-online-como-escolher/",
     "acp/terapia-centrada-pessoa-explicacao": "/acp/abordagem-centrada-pessoa/",
+    "saude-mental/estresse-desgaste-emocional": "/saude-mental/burnout-o-que-e-quando-corpo-para/",
 };
 
 export function getMergedPostTarget(categoria: string, slug: string) {

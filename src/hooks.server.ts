@@ -21,7 +21,7 @@ const blogRedirects: Record<string, string> = {
     '/blog/abordagem-centrada-pessoa': '/acp/abordagem-centrada-pessoa',
 
     // Saúde Mental
-    '/blog/estresse-desgaste-emocional': '/saude-mental/estresse-desgaste-emocional',
+    '/blog/estresse-desgaste-emocional': '/saude-mental/burnout-o-que-e-quando-corpo-para',
     '/blog/obrigacao-estar-bem': '/saude-mental/vida-acelerou-demais',
     '/blog/vida-acelerou-demais': '/saude-mental/vida-acelerou-demais',
     '/blog/nao-somos-maquinas': '/saude-mental/vida-acelerou-demais',
@@ -45,7 +45,7 @@ const blogRedirects: Record<string, string> = {
     '/artigos/autenticidade-qualidade-vida': '/acp/autenticidade-qualidade-vida',
     '/artigos/terapia-centrada-pessoa-explicacao': '/acp/abordagem-centrada-pessoa',
     '/artigos/abordagem-centrada-pessoa': '/acp/abordagem-centrada-pessoa',
-    '/artigos/estresse-desgaste-emocional': '/saude-mental/estresse-desgaste-emocional',
+    '/artigos/estresse-desgaste-emocional': '/saude-mental/burnout-o-que-e-quando-corpo-para',
     '/artigos/obrigacao-estar-bem': '/saude-mental/vida-acelerou-demais',
     '/artigos/vida-acelerou-demais': '/saude-mental/vida-acelerou-demais',
     '/artigos/nao-somos-maquinas': '/saude-mental/vida-acelerou-demais',

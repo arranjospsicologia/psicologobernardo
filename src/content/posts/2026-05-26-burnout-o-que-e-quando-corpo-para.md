@@ -5,7 +5,7 @@ description: "Burnout não é só cansaço, mas também não é uma sentença. E
 category: "saude-mental"
 date: "2026-05-26"
 publishedOrder: 0
-readTime: "9 min de leitura"
+readTime: "7 min de leitura"
 image: "/images/blog/burnout-o-que-e-quando-corpo-para.webp"
 published: true
 altText: "Silhueta humana estilizada em bege apoiada em uma estrutura geométrica turquesa que começa a se desfazer em traços orgânicos, representando o ponto em que a sustentação interna começa a ceder no burnout."
@@ -26,6 +26,10 @@ faq:
     answer: "Mais útil do que tentar se encaixar em uma lista de sintomas é observar a própria experiência: há quanto tempo você está exausto mesmo dormindo? O domingo à noite pesa mais que a segunda? Coisas pequenas viraram problemas grandes? O corpo começou a falar de formas que antes não falava? Quando essas perguntas têm muitos sins, vale conversar com um profissional, sem precisar de um rótulo fechado para isso."
   - question: "Burnout tem tratamento?"
     answer: "Tem. Mas tratamento de burnout raramente é só descanso. Costuma envolver redistribuir o que vinha sustentando essa pessoa sozinha, revisitar a relação com o trabalho, recolocar o corpo em outras rotinas, e, com frequência, abrir espaço para entender por que a pessoa só percebeu o limite quando ele já tinha sido ultrapassado."
+  - question: "Qual a diferença entre estresse e burnout?"
+    answer: "O estresse é uma resposta natural a desafios. O burnout é o esgotamento que acontece quando o estresse se prolonga demais sem pausas. No burnout, você não está apenas cansado: está exaurido, distante, sem energia mesmo para coisas que antes importavam."
+  - question: "Como saber se meu estresse é 'normal' ou excessivo?"
+    answer: "Se o estresse desliga quando a situação passa, é natural. Se você vive em estado de alerta constante, mesmo sem ameaça real, pode ser excessivo. Sintomas persistentes, como insônia e irritabilidade, são sinais de que algo precisa de atenção."
 references:
   - "World Health Organization. (2019). Burn-out an occupational phenomenon: International Classification of Diseases. https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases"
   - "Maslach, C., & Leiter, M. P. (2016). Understanding the burnout experience: Recent research and its implications for psychiatry. World Psychiatry, 15(2), 103-111."
@@ -55,6 +59,21 @@ Cansaço normal melhora com descanso. Você dorme bem uma noite, tira um fim de 
 Há, dentro do burnout, uma desconexão crescente. As coisas perdem sabor. O entusiasmo que sustentava aquela atividade se aplaina. Você passa a observar o próprio dia de longe, como quem assiste a um filme que já viu várias vezes. E vem junto, com frequência, uma irritabilidade nova: pequenas demandas viram problemas grandes, e nem sempre você entende por quê.
 
 O corpo costuma chegar antes da consciência. Dores difusas que aparecem sem motivo claro, sono que deixou de descansar, tensão na mandíbula que não vai embora, gripes que se repetem. Por meses, ele tenta avisar. Quando a consciência finalmente capta, geralmente é porque algo já não está dando para sustentar.
+
+## Antes do burnout: quando o estresse vira desgaste
+
+O estresse, em si, é uma resposta natural do corpo a desafios. Em doses pequenas, protege e mantém a atenção alerta para resolver um problema importante. O problema não é o estresse. É quando ele nunca desliga.
+
+Quando a resposta de alerta não desliga, o corpo fica em tensão constante, como quem acorda no modo corrida todos os dias. Esse desgaste costuma vir antes do burnout, e o corpo costuma avisar primeiro:
+
+- **Sono irregular:** dificuldade para dormir, ou acordar cansado mesmo depois de dormir.
+- **Tensão muscular constante:** ombros rígidos, maxilar travado, dores nas costas.
+- **Dor de cabeça frequente**, principalmente a tensional.
+- **Falta de paciência:** irritação desproporcional com pequenos contratempos.
+- **Sensação de que nada é suficiente:** por mais que você faça, parece que sempre falta algo.
+
+Se o estresse desliga quando a situação passa, ele cumpriu o seu papel. Quando você vive em alerta mesmo sem nada urgente acontecendo, vale olhar para isso com mais cuidado, antes que o cansaço deixe de responder ao descanso.
+
 
 ## Por que o burnout é tão difícil de perceber a tempo?
 

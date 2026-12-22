@@ -40,7 +40,7 @@ references:
   - "American Psychological Association. (2020). Online therapy: Mental health professionals provide tips for working from home and staying mentally healthy."
   - "Conselho Federal de Psicologia. Regulamentação vigente sobre serviços psicológicos mediados por tecnologias da informação e da comunicação."
   - "Rogers, C. R. (2019). Tornar-se pessoa (6a ed.). Martins Fontes. (Obra original publicada em 1961)"
-  - "Conselho Federal de Psicologia. (2018). Resolução CFP nº 11/2018: regulamenta a prestação de serviços psicológicos realizados por meios de tecnologias da informação e da comunicação."
+  - "Conselho Federal de Psicologia. (2024). Resolução CFP nº 9/2024: regulamenta o exercício profissional da psicologia mediado por tecnologias digitais da informação e da comunicação."
 legacySlug: "terapia-presencial-ou-online-como-escolher"
 ---
 
@@ -135,7 +135,7 @@ Nesses casos, entender o enquadre da <a href="/servicos/terapia-online/">terapia
 
 <p>Estudos mostram que a psicoterapia online apresenta taxas de eficácia comparáveis à terapia presencial, especialmente no tratamento de transtornos como ansiedade, depressão e estresse. Em alguns casos, pessoas que tinham dificuldade de se abrir presencialmente encontraram na tela um espaço de maior segurança inicial.</p>
 
-<p>O <a href="https://site.cfp.org.br/" target="_blank" rel="noopener">Conselho Federal de Psicologia (CFP)</a> regulamenta a prática da psicoterapia online no Brasil desde 2018, estabelecendo critérios éticos e técnicos para esse tipo de atendimento. Isso não é pouca coisa — significa que há respaldo profissional, cuidado e responsabilidade.</p>
+<p>O <a href="https://site.cfp.org.br/" target="_blank" rel="noopener">Conselho Federal de Psicologia (CFP)</a> regulamenta a psicoterapia online no Brasil desde 2018. Hoje a norma em vigor é a Resolução CFP nº 9/2024, que estabelece critérios éticos e técnicos para esse tipo de atendimento. Isso não é pouca coisa — significa que há respaldo profissional, cuidado e responsabilidade.</p>
 
 <p>Na Abordagem Centrada na Pessoa, o que sustenta a relação terapêutica não é o espaço físico — é a qualidade da presença, da escuta e da empatia. E isso atravessa a tela sem perder potência.</p>
 

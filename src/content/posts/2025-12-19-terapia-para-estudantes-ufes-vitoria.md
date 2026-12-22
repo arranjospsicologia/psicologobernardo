@@ -121,7 +121,7 @@ Um dos maiores obstáculos para iniciar (e manter) a terapia durante a faculdade
 
 <p>
 Se você estuda na <strong>UFES</strong>, fazer terapia em um consultório localizado em
-<strong>Jardim da Penha, em frente à universidade</strong>, pode reduzir barreiras práticas como:
+<strong><a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">Jardim da Penha</a>, em frente à universidade</strong>, pode reduzir barreiras práticas como:
 </p>
 
 <ul>

@@ -89,7 +89,8 @@
         <div class="category-intro">
             <h2>Sobre esta seção</h2>
             {#each category.intro as paragraph}
-                <p>{paragraph}</p>
+                <!-- texto fixo do próprio site (constants.ts), com links internos -->
+                <p>{@html paragraph}</p>
             {/each}
         </div>
     </Section>

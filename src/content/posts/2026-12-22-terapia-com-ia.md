@@ -29,6 +29,7 @@ faq:
     answer: "Não existe ali o sigilo profissional que um psicólogo deve a quem atende. O que acontece com as suas mensagens depende das regras e das configurações de cada aplicativo."
 references:
   - "Bender, E. M., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021). On the dangers of stochastic parrots: Can language models be too big? FAccT '21. https://doi.org/10.1145/3442188.3445922"
+  - "Buolamwini, J., & Gebru, T. (2018). Gender shades: Intersectional accuracy disparities in commercial gender classification. Proceedings of Machine Learning Research, 81, 77-91. https://proceedings.mlr.press/v81/buolamwini18a.html"
   - "Heinz, M. V., et al. (2025). Randomized trial of a generative AI chatbot for mental health treatment. NEJM AI. https://doi.org/10.1056/AIoa2400802"
   - "Yin, Y., Jia, N., & Wakslak, C. J. (2024). AI can help people feel heard, but an AI label diminishes this impact. PNAS, 121(14), e2319112121. https://doi.org/10.1073/pnas.2319112121"
   - "Conselho Federal de Psicologia. (2025). Psicoterapia é feita com pessoas. https://site.cfp.org.br/psicoterapia-e-feita-com-pessoas/"
@@ -60,7 +61,7 @@ Em [um estudo de 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10998586/), as p
 
 Isso mostra que faz diferença saber quem está falando com a gente. A IA não se emociona com o que você conta.
 
-A IA também tem limitações que vêm do material com que foi treinada. O mesmo artigo de 2021 aponta que os textos da internet usados para treinar esses modelos trazem mais a voz de pessoas jovens e de países ricos, em espaços onde os homens costumam ser maioria. Visões racistas e machistas também aparecem ali em excesso. Se a sua vida não se parece com a de quem mais escreveu na internet, a resposta pode parecer boa e não ter muito a ver com você. Há grupos trabalhando para mudar isso. No Brasil, um deles é o [AqualtuneLab](https://catracalivre.com.br/causando/por-uma-inteligencia-artificial-antirracista-conheca-o-trabalho-do-aqualtune-lab/), que discute os efeitos da IA na vida da população negra e propõe caminhos para as leis.
+A IA também tem limitações que vêm do material com que foi treinada. O mesmo artigo de 2021 aponta que os textos da internet usados para treinar esses modelos trazem mais a voz de pessoas jovens e de países ricos, em espaços onde os homens costumam ser maioria. Visões racistas e machistas também aparecem ali em excesso. Se a sua vida não se parece com a de quem mais escreveu na internet, a resposta pode parecer boa e não ter muito a ver com você. Há pessoas trabalhando para mudar isso. Uma delas é Timnit Gebru, uma das autoras desse artigo. Em 2018, ela e Joy Buolamwini [mostraram](https://proceedings.mlr.press/v81/buolamwini18a.html) que programas que classificam o gênero de uma pessoa pela foto do rosto erravam mais com mulheres de pele mais escura. Em 2021, ela fundou o [DAIR](https://www.dair-institute.org/about/), um instituto independente de pesquisa sobre IA.
 
 ## A terapia serve para resolver problemas?
 

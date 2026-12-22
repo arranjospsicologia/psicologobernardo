@@ -84,6 +84,17 @@
     <Pagination {pagination} />
 </Section>
 
+{#if category.intro?.length}
+    <Section variant="light">
+        <div class="category-intro">
+            <h2>Sobre esta seção</h2>
+            {#each category.intro as paragraph}
+                <p>{paragraph}</p>
+            {/each}
+        </div>
+    </Section>
+{/if}
+
 <Section variant="gradient">
     <div class="cta-content">
         <h2>Se algo fez sentido, o próximo passo pode ser uma conversa</h2>
@@ -102,4 +113,15 @@
 </Section>
 
 <style>
+    .category-intro {
+        max-width: 760px;
+        margin: 0 auto;
+    }
+    .category-intro h2 {
+        margin-bottom: 1rem;
+    }
+    .category-intro p {
+        margin-bottom: 1rem;
+        line-height: 1.7;
+    }
 </style>

@@ -118,7 +118,7 @@ E não é que essas pessoas estejam "erradas". É que o ambiente em que crescera
 <h2>A relação terapêutica como experiência corretiva</h2>
 
 <p>
-Na <a href="/acp/terapia-centrada-pessoa-explicacao">Abordagem Centrada na Pessoa</a>, a terapia não é sobre ensinar o cliente a "pensar diferente" ou "se comportar melhor". É sobre oferecer uma relação que muitas vezes ele nunca teve.
+Na <a href="/acp/abordagem-centrada-pessoa/">Abordagem Centrada na Pessoa</a>, a terapia não é sobre ensinar o cliente a "pensar diferente" ou "se comportar melhor". É sobre oferecer uma relação que muitas vezes ele nunca teve.
 </p>
 
 <p>Uma relação onde:</p>

@@ -17,14 +17,14 @@ const blogRedirects: Record<string, string> = {
 
     // ACP
     '/blog/autenticidade-qualidade-vida': '/acp/autenticidade-qualidade-vida',
-    '/blog/terapia-centrada-pessoa-explicacao': '/acp/terapia-centrada-pessoa-explicacao',
+    '/blog/terapia-centrada-pessoa-explicacao': '/acp/abordagem-centrada-pessoa',
     '/blog/abordagem-centrada-pessoa': '/acp/abordagem-centrada-pessoa',
 
     // Saúde Mental
     '/blog/estresse-desgaste-emocional': '/saude-mental/estresse-desgaste-emocional',
-    '/blog/obrigacao-estar-bem': '/saude-mental/obrigacao-estar-bem',
+    '/blog/obrigacao-estar-bem': '/saude-mental/vida-acelerou-demais',
     '/blog/vida-acelerou-demais': '/saude-mental/vida-acelerou-demais',
-    '/blog/nao-somos-maquinas': '/saude-mental/nao-somos-maquinas',
+    '/blog/nao-somos-maquinas': '/saude-mental/vida-acelerou-demais',
     '/blog/trabalho-interno-vs-performance': '/psicoterapia/trabalho-interno-vs-performance',
     '/saude-mental/trabalho-interno-vs-performance': '/psicoterapia/trabalho-interno-vs-performance',
     '/blog/quando-automatico-vira-modo-de-vida': '/saude-mental/quando-automatico-vira-modo-de-vida',
@@ -33,7 +33,7 @@ const blogRedirects: Record<string, string> = {
     '/blog/crises-existenciais': '/saude-mental/crises-existenciais',
 
     // Psicoterapia
-    '/blog/terapia-online-funciona': '/psicoterapia/terapia-online-funciona',
+    '/blog/terapia-online-funciona': '/psicoterapia/terapia-presencial-ou-online-como-escolher',
 
     // Homens
     '/blog/terapia-para-homens': '/homens/terapia-para-homens',
@@ -43,18 +43,18 @@ const blogRedirects: Record<string, string> = {
     '/artigos/onde-cuidar-saude-mental-jardim-da-penha': '/saude-mental/onde-cuidar-saude-mental-jardim-da-penha',
     '/artigos/como-escolher-psicologo-em-vitoria-es': '/psicoterapia/como-escolher-psicologo-em-vitoria-es',
     '/artigos/autenticidade-qualidade-vida': '/acp/autenticidade-qualidade-vida',
-    '/artigos/terapia-centrada-pessoa-explicacao': '/acp/terapia-centrada-pessoa-explicacao',
+    '/artigos/terapia-centrada-pessoa-explicacao': '/acp/abordagem-centrada-pessoa',
     '/artigos/abordagem-centrada-pessoa': '/acp/abordagem-centrada-pessoa',
     '/artigos/estresse-desgaste-emocional': '/saude-mental/estresse-desgaste-emocional',
-    '/artigos/obrigacao-estar-bem': '/saude-mental/obrigacao-estar-bem',
+    '/artigos/obrigacao-estar-bem': '/saude-mental/vida-acelerou-demais',
     '/artigos/vida-acelerou-demais': '/saude-mental/vida-acelerou-demais',
-    '/artigos/nao-somos-maquinas': '/saude-mental/nao-somos-maquinas',
+    '/artigos/nao-somos-maquinas': '/saude-mental/vida-acelerou-demais',
     '/artigos/trabalho-interno-vs-performance': '/psicoterapia/trabalho-interno-vs-performance',
     '/artigos/quando-automatico-vira-modo-de-vida': '/saude-mental/quando-automatico-vira-modo-de-vida',
     '/artigos/ansiedade-sinais-desacelerar': '/saude-mental/ansiedade-sinais-desacelerar',
     '/artigos/corpo-e-emocoes': '/saude-mental/corpo-e-emocoes',
     '/artigos/crises-existenciais': '/saude-mental/crises-existenciais',
-    '/artigos/terapia-online-funciona': '/psicoterapia/terapia-online-funciona',
+    '/artigos/terapia-online-funciona': '/psicoterapia/terapia-presencial-ou-online-como-escolher',
     '/artigos/terapia-para-homens': '/homens/terapia-para-homens',
 };
 

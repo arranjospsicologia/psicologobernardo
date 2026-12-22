@@ -76,7 +76,7 @@ Isso não significa que técnica não importa. Significa que ela importa menos d
 
 ## Como a ansiedade é vista na Abordagem Centrada na Pessoa?
 
-Na <a href="/acp/terapia-centrada-pessoa-explicacao/">Abordagem Centrada na Pessoa</a>, a ansiedade não é encarada como um defeito a ser corrigido nem como um comportamento a ser extinto. Ela é compreendida como um sinal.
+Na <a href="/acp/abordagem-centrada-pessoa/">Abordagem Centrada na Pessoa</a>, a ansiedade não é encarada como um defeito a ser corrigido nem como um comportamento a ser extinto. Ela é compreendida como um sinal.
 
 Rogers descreveu a ansiedade como o estado que surge quando a pessoa percebe, ainda que vagamente, uma discrepância entre o que está vivendo e a imagem que construiu de si mesma. É uma tensão entre a experiência real e o autoconceito. O organismo sente algo que a consciência ainda não consegue acolher. E é nesse descompasso que a ansiedade aparece.
 

@@ -6,6 +6,7 @@ export { default as Header } from './components/Header.svelte';
 export { default as Footer } from './components/Footer.svelte';
 export { default as ImageCarousel } from './components/ImageCarousel.svelte';
 export { default as Breadcrumb } from './components/Breadcrumb.svelte';
+export { default as Citacao } from './components/Citacao.svelte';
 export { default as SEO } from './components/SEO.svelte';
 export { default as TrustPanel } from './components/TrustPanel.svelte';
 export { default as JourneyShortcuts } from './components/JourneyShortcuts.svelte';

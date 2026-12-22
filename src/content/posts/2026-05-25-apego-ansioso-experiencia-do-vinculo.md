@@ -75,7 +75,7 @@ Pior: quando o foco vai para "consertar o apego ansioso", o que está sendo vivi
 
 ## O que muda quando a experiência tem espaço para ser vivida
 
-Na <a href="/acp/terapia-centrada-pessoa-explicacao/">Abordagem Centrada na Pessoa</a>, o trabalho não é encaixar o cliente em uma categoria e aplicar técnicas para corrigi-la. É oferecer uma relação na qual a pessoa possa, devagar, entrar em contato com o que está vivendo sem precisar consertar antes de entender.
+Na <a href="/acp/abordagem-centrada-pessoa/">Abordagem Centrada na Pessoa</a>, o trabalho não é encaixar o cliente em uma categoria e aplicar técnicas para corrigi-la. É oferecer uma relação na qual a pessoa possa, devagar, entrar em contato com o que está vivendo sem precisar consertar antes de entender.
 
 Isso parece pouco, mas não é. Para quem aprendeu cedo que precisava performar segurança para ser aceito, ter um espaço onde pode estar inseguro, ansioso, com medo do abandono, e nada de catastrófico acontecer, é uma experiência nova. O próprio vínculo terapêutico, sustentado ao longo do tempo, vai mostrando ao corpo que existe outra forma de estar perto de alguém.
 

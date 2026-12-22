@@ -48,7 +48,7 @@ Em algum momento, a cultura começou a tratar tristeza como algo a ser eliminado
 
 Você fica triste, sente que não deveria estar tão triste, tenta não estar, não consegue, e descobre que agora, além da tristeza original, tem também o cansaço de tentar não senti-la.
 
-Quando se diz "tudo bem não estar bem" (e essa frase virou clichê), geralmente o que se quer dizer é exatamente isso: você tem o direito de sentir o que está sentindo, sem que isso vire mais uma cobrança. <a href="/saude-mental/obrigacao-estar-bem/">Essa obrigação de estar bem</a>, paradoxalmente, costuma adoecer mais do que a própria tristeza.
+Quando se diz "tudo bem não estar bem" (e essa frase virou clichê), geralmente o que se quer dizer é exatamente isso: você tem o direito de sentir o que está sentindo, sem que isso vire mais uma cobrança. <a href="/saude-mental/vida-acelerou-demais/">Essa obrigação de estar bem</a>, paradoxalmente, costuma adoecer mais do que a própria tristeza.
 
 ## O que pode estar sendo dito pela tristeza
 

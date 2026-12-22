@@ -107,7 +107,7 @@ Porque a síndrome do impostor cresce no isolamento. Quando parece que todo mund
 </p>
 
 <p>
-Nomear o que está acontecendo já reduz um pouco o encanto da perfeição alheia. Se você ainda está tentando entender como buscar acompanhamento perto da universidade, vale ver também <a href="/psicoterapia/onde-encontrar-psicologo-perto-da-ufes/">onde encontrar psicólogo perto da UFES</a> e por que a rotina influencia tanto em <a href="/psicoterapia/por-que-escolher-um-psicologo-em-jardim-da-penha/">escolher um psicólogo em Jardim da Penha</a>.
+Nomear o que está acontecendo já reduz um pouco o encanto da perfeição alheia. Se você ainda está tentando entender como buscar acompanhamento perto da universidade, vale ver também <a href="/psicoterapia/terapia-para-estudantes-ufes-vitoria/">onde encontrar psicólogo perto da UFES</a> e por que a rotina influencia tanto em <a href="/psicoterapia/por-que-escolher-um-psicologo-em-jardim-da-penha/">escolher um psicólogo em Jardim da Penha</a>.
 </p>
 </section>
 

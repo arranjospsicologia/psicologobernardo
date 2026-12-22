@@ -6,8 +6,18 @@ import {
     getPostsByCategory,
     getAllBlogRouteEntries,
 } from "$lib/server/blog/loader";
+import {
+    getMergedPostTarget,
+    getMergedPostEntries,
+} from "$lib/server/blog/mergedPosts";
 
 export const load: PageServerLoad = ({ params }) => {
+    // Artigos juntados a outro: o endereço antigo leva ao artigo que ficou
+    const mergedTarget = getMergedPostTarget(params.categoria, params.slug);
+    if (mergedTarget) {
+        throw redirect(301, mergedTarget);
+    }
+
     // Handle legacy /blog/slug or /artigos/slug redirects
     if (params.categoria === "blog" || params.categoria === "artigos") {
         const post = getPostBySlug(params.slug);
@@ -57,5 +67,5 @@ export const load: PageServerLoad = ({ params }) => {
 };
 
 export function entries() {
-    return getAllBlogRouteEntries();
+    return [...getAllBlogRouteEntries(), ...getMergedPostEntries()];
 }

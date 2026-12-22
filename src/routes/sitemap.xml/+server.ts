@@ -7,6 +7,7 @@ import {
 } from "$lib/server/blog/loader";
 import { BLOG_CATEGORIES, BLOG_BASE_URL } from "$lib/server/blog/constants";
 import {
+    CATEGORY_PAGE_LASTMOD,
     STATIC_PAGE_LASTMOD,
     NOINDEX_ROUTES,
 } from "$lib/server/seo/pageMeta";
@@ -103,9 +104,12 @@ function getLastmod(
     const staticDate = STATIC_PAGE_LASTMOD[route];
     if (staticDate) return staticDate;
 
-    // 3) Índice de categoria `/<slug>`: maior data entre os posts da categoria.
+    // 3) Índice de categoria `/<slug>`: maior data entre os posts da categoria e o
+    //    texto fixo da própria página.
     const categoryRootDate = categoryLastmod.get(route);
-    if (categoryRootDate) return categoryRootDate;
+    if (categoryRootDate) {
+        return maxDate(categoryRootDate, CATEGORY_PAGE_LASTMOD[route] ?? "");
+    }
 
     // 4) Paginações `/<slug>/pagina/N` e `/artigos/pagina/N`: derivam da maior
     //    data real do conjunto (categoria ou blog inteiro).

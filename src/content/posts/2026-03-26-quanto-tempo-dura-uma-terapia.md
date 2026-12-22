@@ -101,7 +101,7 @@ Pode mudar o ritmo, mas não existe uma hierarquia simples do tipo "presencial �
 </p>
 
 <p>
-Se a rotina for apertada, a <a href="/servicos/terapia-online/">terapia online</a> pode facilitar a continuidade. Se você ainda estiver pesando formatos, vale comparar com calma em <a href="/psicoterapia/terapia-online-funciona">o que a prática e a ciência mostram sobre terapia online</a>. Em muitos casos, a melhor escolha é a que cabe na sua vida real sem fragilizar o compromisso com o processo.
+Se a rotina for apertada, a <a href="/servicos/terapia-online/">terapia online</a> pode facilitar a continuidade. Se você ainda estiver pesando formatos, vale comparar com calma em <a href="/psicoterapia/terapia-presencial-ou-online-como-escolher/">o que a prática e a ciência mostram sobre terapia online</a>. Em muitos casos, a melhor escolha é a que cabe na sua vida real sem fragilizar o compromisso com o processo.
 </p>
 </section>
 
@@ -109,7 +109,7 @@ Se a rotina for apertada, a <a href="/servicos/terapia-online/">terapia online</
 <h2>Em Vitória, o que ajuda a sustentar a terapia por tempo suficiente?</h2>
 
 <p>
-Quando a terapia faz parte da rotina real, ela tende a se manter com menos atrito. Como regulamentado pelo <a href="https://site.cfp.org.br/" target="_blank" rel="noopener">Conselho Federal de Psicologia</a>, tanto o formato presencial quanto o online são válidos para o acompanhamento psicoterápico. Em Vitória, isso passa por fatores concretos: deslocamento, horário, proximidade do consultório e facilidade para encaixar a sessão entre trabalho, estudo e vida pessoal. Para muita gente, escolher um atendimento acessível em <a href="/psicologo-vitoria-es/">Vitória</a> ou na região de <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">Jardim da Penha</a> já reduz bastante o risco de abandono por cansaço logístico.
+Quando a terapia faz parte da rotina real, ela tende a se manter com menos atrito. Como regulamentado pelo <a href="https://site.cfp.org.br/" target="_blank" rel="noopener">Conselho Federal de Psicologia</a>, tanto o formato presencial quanto o online são válidos para o acompanhamento psicoterápico. Em Vitória, isso passa por fatores concretos: deslocamento, horário, proximidade do consultório e facilidade para encaixar a sessão entre trabalho, estudo e vida pessoal. Para muita gente, escolher um atendimento acessível em <a href="/">Vitória</a> ou na região de <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">Jardim da Penha</a> já reduz bastante o risco de abandono por cansaço logístico.
 </p>
 
 <p>

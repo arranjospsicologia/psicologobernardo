@@ -1,6 +1,6 @@
 <script lang="ts">
     import { entityNodes, vitoriaCity } from "$lib/seo/entities";
-    import { Section, Button, Breadcrumb, SEO, TrustPanel, buildWhatsAppUrl, whatsappMessages, schemaIds, siteProfile } from "$lib";
+    import { Citacao, Section, Button, Breadcrumb, SEO, TrustPanel, buildWhatsAppUrl, whatsappMessages, schemaIds, siteProfile } from "$lib";
     import { Phone, ChevronDown } from "lucide-svelte";
 
     let faqItems = $state([
@@ -213,6 +213,12 @@
             escutado com empatia, aceito sem julgamento, e que eu esteja ali de verdade, sem
             personagem.
         </p>
+        <Citacao
+            texto="Mas quando alguém compreende o que ocorre e parece identificar-se comigo, sem querer me analisar ou me julgar, posso crescer nesse clima."
+            autor="Carl Rogers"
+            obra="De pessoa para pessoa"
+            detalhe="2ª ed., 1978, p. 108"
+        />
         <p>
             Se quiser saber mais, escrevi sobre
             <a href="/acp/relacao-principal-ferramenta-terapia/">por que a relação é a principal ferramenta da terapia</a>

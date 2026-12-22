@@ -78,7 +78,7 @@ Jardim da Penha funciona, para muita gente, como uma extensão natural da rotina
 </p>
 
 <p>
-Isso faz diferença especialmente para quem circula entre UFES, Mata da Praia, Goiabeiras, Praia do Canto e outras áreas de Vitória. Se a sua busca está mais direta, este conteúdo sobre <a href="/psicoterapia/onde-encontrar-psicologo-perto-da-ufes/">onde encontrar psicólogo perto da UFES</a> aprofunda justamente essa lógica de proximidade e viabilidade.
+Isso faz diferença especialmente para quem circula entre UFES, Mata da Praia, Goiabeiras, Praia do Canto e outras áreas de Vitória. Se a sua busca está mais direta, este conteúdo sobre <a href="/psicoterapia/terapia-para-estudantes-ufes-vitoria/">onde encontrar psicólogo perto da UFES</a> aprofunda justamente essa lógica de proximidade e viabilidade.
 </p>
 </section>
 
@@ -109,7 +109,7 @@ A opção por Jardim da Penha costuma ser especialmente útil quando:
 </ul>
 
 <p>
-Nesses casos, o atendimento presencial em <a href="/psicologo-vitoria-es/">Vitória</a>, com base em Jardim da Penha, pode ser mais fácil de sustentar do que uma escolha tecnicamente boa, mas logisticamente pesada.
+Nesses casos, o atendimento presencial em <a href="/">Vitória</a>, com base em Jardim da Penha, pode ser mais fácil de sustentar do que uma escolha tecnicamente boa, mas logisticamente pesada.
 </p>
 </section>
 

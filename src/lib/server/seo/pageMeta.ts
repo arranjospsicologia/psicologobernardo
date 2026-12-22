@@ -67,6 +67,16 @@ export const STATIC_PAGE_LASTMOD: Record<string, string> = {
     "/politica-editorial": "2026-12-22",
 };
 
+// Data da última mudança no texto fixo das páginas de categoria (nome, descrição ou
+// introdução em blog/constants.ts). O sitemap usa a maior entre esta data e a do
+// artigo mais recente da categoria.
+export const CATEGORY_PAGE_LASTMOD: Record<string, string> = {
+    "/saude-mental": "2026-12-22",
+    "/acp": "2026-12-22",
+    "/homens": "2026-12-22",
+    "/psicoterapia": "2026-12-22",
+};
+
 export function isNoIndexRoute(route: string): boolean {
     return NOINDEX_ROUTES.includes(route);
 }

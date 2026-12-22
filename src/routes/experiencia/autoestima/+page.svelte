@@ -56,7 +56,7 @@
                 headline: "Psicólogo para Autoestima em Vitória ES – Acolhimento e Autoconhecimento",
                 name: "Psicólogo para Autoestima em Vitória ES – Acolhimento e Autoconhecimento",
                 datePublished: "2025-12-16",
-                dateModified: "2026-04-21",
+                dateModified: "2026-12-22",
                 description:
                     "Psicólogo para autoestima em Vitória ES. Acolhimento humanizado com a Abordagem Centrada na Pessoa. Atendimento presencial em Jardim da Penha e online.",
                 author: {

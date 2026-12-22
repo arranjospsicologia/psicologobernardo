@@ -62,7 +62,7 @@ Porque, na maior parte dos casos, ele se instala dentro de uma vida que está, p
 
 Em uma cultura que confunde valor com produtividade, parar para perceber o próprio cansaço pode parecer fraqueza, ou falta de gratidão. Então a pessoa empurra. Toma mais café, dorme menos, compensa o fim de semana com mais atividade, porque "ficar parado é pior". O corpo continua avisando. Ela continua não ouvindo.
 
-A cultura ao redor insiste em esquecer uma coisa que talvez já tenha sido óbvia em outros tempos: <a href="/saude-mental/nao-somos-maquinas/">não somos máquinas</a>. Nenhum organismo foi feito para operar em regime de alta exigência continuamente, sem espaço para o que não tem função produtiva. Quando o discurso ao redor diz que isso é normal, o problema deixa de parecer individual e passa a parecer ambiental. E é também ambiental, é verdade. Mas o corpo continua sendo seu, e o cansaço também.
+A cultura ao redor insiste em esquecer uma coisa que talvez já tenha sido óbvia em outros tempos: <a href="/saude-mental/vida-acelerou-demais/">não somos máquinas</a>. Nenhum organismo foi feito para operar em regime de alta exigência continuamente, sem espaço para o que não tem função produtiva. Quando o discurso ao redor diz que isso é normal, o problema deixa de parecer individual e passa a parecer ambiental. E é também ambiental, é verdade. Mas o corpo continua sendo seu, e o cansaço também.
 
 ## O que o burnout está tentando dizer?
 

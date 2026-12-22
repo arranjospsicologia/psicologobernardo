@@ -1,6 +1,6 @@
 ﻿<script lang="ts">
     import { organizationNode, personFullNode, websiteNode } from "$lib/seo/entities";
-    import { Section, Button, Breadcrumb, SEO, buildWhatsAppUrl, whatsappMessages, schemaIds, siteProfile } from "$lib";
+    import { Citacao, Section, Button, Breadcrumb, SEO, buildWhatsAppUrl, whatsappMessages, schemaIds, siteProfile } from "$lib";
     import { Phone } from "lucide-svelte";
 
     const aboutSchema = {
@@ -180,6 +180,12 @@
             Acredito que cada pessoa pode encontrar caminhos próprios quando é escutada com presença e
             consideração genuínas.
         </p>
+        <Citacao
+            texto="[...] creio que a compreensão profunda é a dádiva mais preciosa que podemos oferecer ao outro."
+            autor="Carl Rogers"
+            obra="A pessoa como centro"
+            detalhe="1977, p. 87"
+        />
     </div>
     <ul class="approach-list">
         {#each approachItems as item}

@@ -56,7 +56,7 @@
                 headline: "Psicólogo para Relacionamentos em Vitória ES",
                 name: "Psicólogo para Relacionamentos em Vitória ES",
                 datePublished: "2025-12-16",
-                dateModified: "2026-04-21",
+                dateModified: "2026-12-22",
                 description:
                     "Psicólogo para dificuldades de relacionamento em Vitória ES. Terapia para conflitos, comunicação e padrões que se repetem. Atendimento presencial em Jardim da Penha e online.",
                 author: {

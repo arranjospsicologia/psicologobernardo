@@ -45,8 +45,8 @@ export const STATIC_PAGE_LASTMOD: Record<string, string> = {
     "/agendar": "2026-03-29",
 
     "/servicos": "2026-03-29",
-    "/servicos/psicoterapia-individual": "2026-03-29",
-    "/servicos/terapia-de-casal": "2026-03-29",
+    "/servicos/psicoterapia-individual": "2026-12-22",
+    "/servicos/terapia-de-casal": "2026-12-22",
     "/servicos/terapia-online": "2026-03-29",
     "/servicos/grupos-e-rodas": "2026-03-29",
     "/servicos/laudos-psicologicos": "2026-03-29",

@@ -22,7 +22,7 @@ faq:
   - question: "O ChatGPT pode substituir o psicólogo?"
     answer: "Na minha visão, não. Ele pode ajudar a organizar pensamentos, mas não é uma pessoa e não tem a responsabilidade ética que um psicólogo tem com quem atende. O Conselho Federal de Psicologia também descreve a psicoterapia como um vínculo entre pessoas."
   - question: "Faz mal desabafar com a IA?"
-    answer: "Não necessariamente. Muita gente sente alívio ao escrever. Vale observar se você está deixando de falar com outras pessoas por causa disso."
+    answer: "Não necessariamente. Muita gente sente alívio ao escrever. Mas é preciso responsabilidade. Minha recomendação é que alguém mais, um humano adulto e capaz de ser responsável, saiba o que você está passando. Não deixe tudo com a IA. Você merece ser considerado."
   - question: "Posso contar ao meu psicólogo que converso com a IA?"
     answer: "Pode. Você também pode levar trechos dessas conversas, se quiser. Isso pode ajudar a começar a conversa."
   - question: "O que eu escrevo para a IA é sigiloso?"
@@ -94,7 +94,7 @@ Não precisa. Ela pode ajudar você a pensar sobre alguma coisa. Só recomendo a
 - **Lembre que ela só conhece o seu lado.** A IA costuma acompanhar o tom de quem escreve. Se você conta uma briga, ela responde à sua versão da briga.
 - **Cuide do que você expõe.** O psicólogo é obrigado a guardar sigilo, e o aplicativo não tem essa mesma obrigação. Evite nomes e dados que identifiquem você ou outras pessoas.
 - **Não decida sozinho sobre diagnóstico ou remédio** com base numa resposta. Leve a dúvida a um profissional.
-- **Repare se ela virou o único lugar** em que você fala de si. Se virou, talvez seja bom conversar também com alguém de confiança.
+- **Repare se ela virou o único lugar** em que você fala de si. Se virou, conte também para um adulto em quem você confia.
 
 Se você já faz terapia, pode levar essas conversas para a sessão. Pode ser um jeito de começar o assunto.
 

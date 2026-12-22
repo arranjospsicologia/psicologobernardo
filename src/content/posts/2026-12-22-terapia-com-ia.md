@@ -52,7 +52,7 @@ Além disso, era uma ferramenta feita por pesquisadores, com uma equipe acompanh
 
 ## Por que a gente se sente ouvido por uma máquina?
 
-É nisso que a IA mais brilha: ela é uma ferramenta de fazer conexões. Um [artigo de 2021](https://doi.org/10.1145/3442188.3445922) chamou esse tipo de modelo de papagaio estocástico, porque ele junta pedaços de linguagem conforme a probabilidade de aparecerem juntos, sem referência ao que significam. Ainda assim, é uma ferramenta potente. Ela avalia estatisticamente o contexto que você deu e propõe palavras que podem ajudar na reflexão.
+É nisso que a IA mais brilha: ela é uma ferramenta de fazer conexões. Um [artigo de 2021](https://doi.org/10.1145/3442188.3445922) chamou esse tipo de modelo de “papagaio estocástico”, porque ele junta pedaços de linguagem conforme a probabilidade de aparecerem juntos, sem referência ao que significam. Ainda assim, é uma ferramenta potente. Ela avalia estatisticamente o contexto que você deu e propõe palavras que podem ajudar na reflexão.
 
 São palavras que você conhece, que ressoam com você, e isso também permite que a experiência se estabeleça e se acomode. É como ler um horóscopo ou um tarô sem tomar aquilo como algo que você precise ser ou viver. Serve apenas para que você pense sobre algum assunto. Trago a comparação só por esse jeito de usar as palavras: horóscopo e tarô não são técnicas da psicologia, nem uma recomendação minha.
 

@@ -2949,6 +2949,12 @@ button {
   display: block;
 }
 
+/* Fotos quadradas da sala nas páginas de serviço */
+.hero-image.room-photo {
+  max-width: 560px;
+  margin: 2rem auto 0;
+}
+
 /* Location Content */
 .location-content {
   max-width: 900px;

@@ -93,7 +93,7 @@
     description="Terapia de casal em Vitória ES e online. Entenda quando procurar, como funciona e o que esperar das primeiras sessões."
     canonical="https://psicologobernardo.com.br/servicos/terapia-de-casal/"
     jsonLd={serviceSchema}
-    preloadImage="/images/servicos/terapia-casal-hero.webp"
+    preloadImage="/images/servicos/terapia-de-casal-sala-800w.webp"
 />
 
 <!-- Breadcrumb -->
@@ -125,20 +125,18 @@
                 Ver atendimento em Vitória
             </Button>
         </div>
-        <div class="hero-image">
+        <div class="hero-image room-photo">
             <img
-                src="/images/servicos/terapia-casal-hero.webp"
-                srcset="/images/servicos/terapia-casal-hero-400w.webp 400w,
-                        /images/servicos/terapia-casal-hero-800w.webp 800w,
-                        /images/servicos/terapia-casal-hero.webp 1600w"
-                sizes="(max-width: 480px) 400px,
-                       (max-width: 768px) 800px,
-                       900px"
-                alt="Terapia de casal em ambiente acolhedor - Vitória ES"
+                src="/images/servicos/terapia-de-casal-sala-800w.webp"
+                srcset="/images/servicos/terapia-de-casal-sala-400w.webp 400w,
+                        /images/servicos/terapia-de-casal-sala-800w.webp 800w,
+                        /images/servicos/terapia-de-casal-sala-1200w.webp 1200w"
+                sizes="(max-width: 600px) calc(100vw - 2.5rem), 560px"
+                alt="Sala de atendimento do consultório em Jardim da Penha, com sofá de dois lugares, plantas na parede e cortina de macramê"
                 loading="eager"
                 fetchpriority="high"
-                width="900"
-                height="600"
+                width="800"
+                height="800"
             />
         </div>
     </div>

@@ -455,7 +455,7 @@
             <div class="related-grid">
                 {#each relatedPosts as relatedPost}
                     <a
-                        href="/{relatedPost.categorySlug}/{relatedPost.slug}"
+                        href="/{relatedPost.categorySlug}/{relatedPost.slug}/"
                         class="blog-card"
                     >
                         <div class="blog-image">

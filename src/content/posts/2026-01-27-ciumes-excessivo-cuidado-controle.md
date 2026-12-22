@@ -11,7 +11,7 @@ publishedOrder: 4
 readTime: "8 min de leitura"
 image: "/images/blog/ciumes-excessivo-cuidado-controle.webp"
 published: true
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-22"
 tags:
   - "Relacionamentos"
   - "Ciúmes"
@@ -112,7 +112,7 @@ Falar sobre ciúmes não é fácil. Existe vergonha, medo de ser visto como "pos
 </p>
 
 <p>
-No meu consultório em Jardim da Penha, em Vitória, atendo pessoas que vivem esse dilema, de ambos os lados. A terapia não é um tribunal. É um espaço de escuta, onde você pode explorar suas inseguranças sem julgamento e, aos poucos, construir uma relação mais saudável consigo e com quem você ama.
+No meu consultório em Jardim da Penha, em Vitória, atendo pessoas que vivem esse e outros <a href="/experiencia/relacionamento/">conflitos nos relacionamentos</a>, de ambos os lados. A terapia não é um tribunal. É um espaço de escuta, onde você pode explorar suas inseguranças sem julgamento e, aos poucos, construir uma relação mais saudável consigo e com quem você ama.
 </p>
 
 <p>

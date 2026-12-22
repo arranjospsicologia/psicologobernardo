@@ -3,9 +3,10 @@ import type { PageServerLoad } from "./$types";
 import {
     getPostBySlug,
     getCategoryBySlug,
-    getPostsByCategory,
+    getAllPublishedPosts,
     getAllBlogRouteEntries,
 } from "$lib/server/blog/loader";
+import { getRelatedPosts } from "$lib/server/blog/related";
 import {
     getMergedPostTarget,
     getMergedPostEntries,
@@ -53,9 +54,7 @@ export const load: PageServerLoad = ({ params }) => {
         throw redirect(301, `/${post.categorySlug}/${post.slug}/`);
     }
 
-    const relatedPosts = getPostsByCategory(post.categorySlug)
-        .filter((p) => p.slug !== post.slug)
-        .slice(0, 3);
+    const relatedPosts = getRelatedPosts(post, getAllPublishedPosts());
 
     return {
         categoria: params.categoria,

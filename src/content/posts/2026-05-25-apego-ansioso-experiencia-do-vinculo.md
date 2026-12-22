@@ -10,7 +10,7 @@ image: "/images/blog/apego-ansioso-experiencia-do-vinculo.webp"
 published: true
 altText: "Duas silhuetas humanas estilizadas em bege ligadas por uma linha turquesa esticada como um elástico, representando a experiência do vínculo ansioso na terapia centrada na pessoa."
 schemaType: "Article"
-lastReviewed: "2026-05-25"
+lastReviewed: "2026-12-22"
 tags:
   - "Saúde Mental"
   - "Relacionamentos"
@@ -104,7 +104,7 @@ A terapia, quando funciona, é exatamente esse espaço. Não promete que você v
 
 <section class="note">
 <h3>Quando buscar ajuda profissional</h3>
-<p>Se o sofrimento nos vínculos está afetando seu sono, sua rotina ou sua saúde mental, pode ser útil ter um espaço terapêutico para isso. Não é necessário esperar a próxima crise para procurar acompanhamento.</p>
+<p>Se o sofrimento nos vínculos está afetando seu sono, sua rotina ou sua saúde mental, pode ser útil ter um <a href="/experiencia/relacionamento/">espaço terapêutico para falar dos seus relacionamentos</a>. Não é necessário esperar a próxima crise para procurar acompanhamento.</p>
 </section>
 
 <section class="note">

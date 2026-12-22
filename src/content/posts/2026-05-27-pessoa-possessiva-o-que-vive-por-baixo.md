@@ -11,7 +11,7 @@ image: "/images/blog/pessoa-possessiva-o-que-vive-por-baixo.webp"
 published: true
 altText: "Silhueta humana estilizada em bege com as mãos fechadas em torno de uma pequena luz turquesa no peito, que começa a escapar entre os dedos, representando o gesto possessivo como tentativa de proteger algo que se teme perder."
 schemaType: "Article"
-lastReviewed: "2026-05-27"
+lastReviewed: "2026-12-22"
 tags:
   - "Saúde Mental"
   - "Relacionamentos"
@@ -94,7 +94,7 @@ Vale separar algumas coisas para que o argumento não vire moralismo. Sentir ci�
 
 Há um ponto em que o desgaste deixa de ser ocasional e vira clima permanente. Se você está se vigiando para evitar reações, ou se está exausto de tentar conter algo que parece estourar sem aviso, talvez o próximo passo não seja mais um conteúdo na internet sobre como lidar com possessividade. Talvez seja conversar, ao vivo, com alguém treinado para escutar o que está embaixo.
 
-Isso vale tanto para quem reconhece o padrão em si mesmo quanto para quem o vive a partir do outro lado. Os dois lugares merecem ser escutados com calma.
+Isso vale tanto para quem reconhece o padrão em si mesmo quanto para quem o vive a partir do outro lado. Os dois lugares merecem ser escutados com calma. É parte do que acompanho na <a href="/experiencia/relacionamento/">terapia para dificuldades de relacionamento</a>.
 
 <section class="note">
 <h3>Para quem este conteúdo serve</h3>

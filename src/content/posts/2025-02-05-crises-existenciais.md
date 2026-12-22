@@ -10,7 +10,7 @@ publishedOrder: 1
 readTime: "12 min de leitura"
 image: "/images/blog/crises-existenciais.webp"
 published: true
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-22"
 tags:
   - "saude-mental"
   - "autoconhecimento"
@@ -102,7 +102,7 @@ legacySlug: "crises-existenciais"
 
 <p>E é justamente nesse espaço de aceitação e presença que novas possibilidades começam a aparecer. Não de forma mágica, mas de forma real, sustentada por uma compreensão mais profunda de quem você é e do que você quer.</p>
 
-<p>Se você sente que está atravessando uma crise de sentido, talvez seja hora de buscar ajuda. A psicoterapia pode ser o espaço que você precisa para se reencontrar e redescobrir o que realmente importa.</p>
+<p>Se você sente que está atravessando uma crise de sentido, ou diante de uma <a href="/servicos/psicoterapia-individual/#decisoes">decisão difícil</a>, talvez seja hora de buscar ajuda. A psicoterapia pode ser o espaço que você precisa para se reencontrar e redescobrir o que realmente importa.</p>
 
 <p>Estou aqui para acompanhar você nesse processo. Entre em contato se quiser conversar.</p>
 

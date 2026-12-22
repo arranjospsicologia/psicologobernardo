@@ -10,7 +10,7 @@ image: "/images/blog/burnout-o-que-e-quando-corpo-para.webp"
 published: true
 altText: "Silhueta humana estilizada em bege apoiada em uma estrutura geométrica turquesa que começa a se desfazer em traços orgânicos, representando o ponto em que a sustentação interna começa a ceder no burnout."
 schemaType: "Article"
-lastReviewed: "2026-05-26"
+lastReviewed: "2026-12-22"
 tags:
   - "Saúde Mental"
   - "Burnout"
@@ -105,7 +105,7 @@ A resposta nem sempre é grande. Pode ser "preciso de uma noite sem celular". Po
 
 <section class="note">
 <h3>Quando buscar ajuda profissional</h3>
-<p>Se o esgotamento está afetando sua rotina, seu sono, seu humor ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso, e também avaliar com um médico se o corpo precisa de suporte. Não é necessário ter um diagnóstico de burnout para procurar acompanhamento.</p>
+<p>Se o esgotamento está afetando sua rotina, seu sono, seu humor ou sua capacidade de trabalhar, pode ser útil ter um <a href="/experiencia/burnout/">espaço terapêutico para o esgotamento no trabalho</a>, e também avaliar com um médico se o corpo precisa de suporte. Não é necessário ter um diagnóstico de burnout para procurar acompanhamento.</p>
 </section>
 
 <section class="note">

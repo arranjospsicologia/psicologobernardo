@@ -38,7 +38,7 @@ references:
 Tem gente que abre o ChatGPT de madrugada e escreve ali o que ainda não contou para ninguém. Dá para entender. Ele responde na hora, não se cansa do assunto e não faz cara feia. Se você já fez isso, não vejo motivo para vergonha.
 </p>
 
-Eu uso inteligência artificial para estudar e ensino outros profissionais a trabalhar com ela. Em agosto de 2026, dei uma palestra sobre o que esse interlocutor sem corpo faz a gente repensar na [Abordagem Centrada na Pessoa](/acp/abordagem-centrada-pessoa/), que é como eu trabalho. Escrevo, portanto, como alguém que gosta da ferramenta e continua com uma pergunta: o que acontece numa terapia que não acontece ali?
+Eu uso inteligência artificial para pesquisar nas fontes, mas meu estudo não depende dela. Uso também para cuidar da burocracia do consultório, para me lembrar das tarefas da vida e para criar projetos e sistemas que acho que deveriam existir para tornar minha vida mais fácil. E ensino outros profissionais a trabalhar com ela. Em agosto de 2026, dei uma palestra sobre o que esse interlocutor sem corpo faz a gente repensar na [Abordagem Centrada na Pessoa](/acp/abordagem-centrada-pessoa/), que é como eu trabalho. Escrevo, portanto, como alguém que gosta da ferramenta e continua com uma pergunta: o que acontece numa terapia que não acontece ali?
 
 ## O que uma conversa com a IA pode fazer por você
 

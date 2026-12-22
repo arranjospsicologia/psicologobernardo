@@ -1,27 +1,47 @@
 <script lang="ts">
     import { entityNodes } from "$lib/seo/entities";
-    import { Section, Button, Breadcrumb, SEO, buildWhatsAppUrl, whatsappMessages, schemaIds } from "$lib";
+    import {
+        Section,
+        Button,
+        Breadcrumb,
+        SEO,
+        TrustPanel,
+        buildWhatsAppUrl,
+        whatsappMessages,
+        schemaIds,
+        siteProfile,
+    } from "$lib";
     import { Phone, ChevronDown } from "lucide-svelte";
+
+    const pageUrl = `${siteProfile.siteUrl}/experiencia/ansiedade/`;
+    const pageTitle = "Psicólogo para ansiedade em Vitória";
+    const pageDescription =
+        "Psicoterapia para quem convive com ansiedade, em Jardim da Penha, Vitória, em frente à UFES, e online. Um tempo para entender o que você está vivendo, no seu ritmo.";
 
     let faqItems = $state([
         {
-            question: "Como a terapia pode me ajudar com a ansiedade?",
-            answer: "A terapia oferece um espaço seguro para você compreender a raiz da sua ansiedade, desenvolver recursos internos para lidar com ela e fazer escolhas mais conscientes no dia a dia. Na Abordagem Centrada na Pessoa, trabalhamos com escuta empática para ajudar você a se reconectar consigo mesmo.",
+            question: "A terapia ajuda na ansiedade?",
+            answer: "Pode ajudar, sim. Muitas pessoas passam a entender melhor o que dispara a ansiedade e como respondem a ela. Isso não acontece igual para todo mundo, e eu não tenho como prometer um resultado. Ao longo das sessões, vamos percebendo juntos se está fazendo sentido para você.",
             open: false,
         },
         {
-            question: "Quantas sessões são necessárias para tratar ansiedade?",
-            answer: "Não existe um número fixo de sessões, pois cada pessoa é única. O processo terapêutico se desenvolve no seu ritmo. Algumas pessoas percebem mudanças ao longo das primeiras semanas, enquanto outras se beneficiam de um acompanhamento mais longo. O mais importante é respeitar o tempo que o seu processo precisa.",
+            question: "Preciso ter um diagnóstico para começar?",
+            answer: "Não. Você pode vir porque anda preocupado demais, porque dorme mal ou porque sente que algo não vai bem. Se em algum momento uma avaliação médica puder ajudar, conversamos sobre isso.",
             open: false,
         },
         {
-            question: "A terapia pode substituir medicação para ansiedade?",
-            answer: "A psicoterapia e a medicação são recursos complementares. Em alguns casos, a terapia pode ser suficiente; em outros, pode ser necessário o acompanhamento conjunto com um psiquiatra. Isso depende da intensidade do que você vive e da sua história.",
+            question: "Quanto tempo leva?",
+            answer: "Depende de você e do que está vivendo. Não trabalho com um número fechado de sessões. De tempos em tempos, conversamos sobre como está sendo e sobre o que faz sentido dali para a frente.",
             open: false,
         },
         {
-            question: "Posso fazer o atendimento online?",
-            answer: "Sim! O atendimento online é autorizado pelo Conselho Federal de Psicologia e mantém a mesma qualidade e ética do atendimento presencial. É uma ótima opção para quem tem dificuldade de deslocamento ou prefere o conforto de casa.",
+            question: "A terapia substitui o remédio?",
+            answer: "São cuidados diferentes, e podem andar juntos. Quem avalia a necessidade de remédio é o médico. Se você já toma algum, não pare por conta própria: converse com quem receitou.",
+            open: false,
+        },
+        {
+            question: "Dá para fazer online?",
+            answer: "Sim. O atendimento online é regulamentado pelo Conselho Federal de Psicologia. Você só precisa de uma boa conexão e de um lugar onde possa falar com privacidade.",
             open: false,
         },
     ]);
@@ -33,41 +53,32 @@
         }));
     }
 
-    let anxietySchema = $derived({
+    const jsonLd = $derived({
         "@context": "https://schema.org",
         "@graph": [
             ...entityNodes(),
             {
                 "@type": "WebPage",
-                "@id": "https://psicologobernardo.com.br/experiencia/ansiedade/#webpage",
-                url: "https://psicologobernardo.com.br/experiencia/ansiedade/",
-                name: "Psicólogo para Ansiedade em Vitória ES - Acolhimento Humanizado",
+                "@id": `${pageUrl}#webpage`,
+                url: pageUrl,
+                name: pageTitle,
                 inLanguage: "pt-BR",
-                isPartOf: {
-                    "@id": schemaIds.website,
-                },
-                mainEntity: {
-                    "@id": "https://psicologobernardo.com.br/experiencia/ansiedade/#article",
-                },
+                isPartOf: { "@id": schemaIds.website },
+                mainEntity: { "@id": `${pageUrl}#article` },
             },
             {
                 "@type": "Article",
-                "@id": "https://psicologobernardo.com.br/experiencia/ansiedade/#article",
-                headline: "Psicólogo para Ansiedade em Vitória ES – Acolhimento Humanizado",
-                name: "Psicólogo para Ansiedade em Vitória ES – Acolhimento Humanizado",
+                "@id": `${pageUrl}#article`,
+                headline: pageTitle,
+                name: pageTitle,
                 datePublished: "2025-12-16",
                 dateModified: "2026-12-22",
-                description:
-                    "Psicólogo para ansiedade em Vitória ES. Acolhimento humanizado com a Abordagem Centrada na Pessoa. Atendimento presencial em Jardim da Penha e online.",
-                author: {
-                    "@id": schemaIds.person,
-                },
-                publisher: {
-                    "@id": schemaIds.organization,
-                },
+                description: pageDescription,
+                author: { "@id": schemaIds.person },
+                publisher: { "@id": schemaIds.organization },
                 image: {
                     "@type": "ImageObject",
-                    url: "https://psicologobernardo.com.br/images/experiencia/ansiedade-350.avif",
+                    url: `${siteProfile.siteUrl}/images/experiencia/ansiedade-350.avif`,
                     width: 350,
                     height: 350,
                 },
@@ -80,14 +91,11 @@
             },
             {
                 "@type": "FAQPage",
-                "@id": "https://psicologobernardo.com.br/experiencia/ansiedade/#faq",
+                "@id": `${pageUrl}#faq`,
                 mainEntity: faqItems.map((item) => ({
                     "@type": "Question",
                     name: item.question,
-                    acceptedAnswer: {
-                        "@type": "Answer",
-                        text: item.answer,
-                    },
+                    acceptedAnswer: { "@type": "Answer", text: item.answer },
                 })),
             },
         ],
@@ -95,10 +103,10 @@
 </script>
 
 <SEO
-    title="Psicólogo para Ansiedade em Vitória ES – Acolhimento Humanizado"
-    description="Psicólogo para ansiedade em Vitória ES. Acolhimento humanizado com a Abordagem Centrada na Pessoa. Atendimento presencial em Jardim da Penha e online."
-    canonical="https://psicologobernardo.com.br/experiencia/ansiedade/"
-    jsonLd={anxietySchema}
+    title="Psicólogo para ansiedade em Vitória ES | Bernardo Carielo"
+    description={pageDescription}
+    canonical={pageUrl}
+    {jsonLd}
     preloadImage="/images/experiencia/ansiedade-350.avif"
 />
 
@@ -112,25 +120,22 @@
 
 <section class="experience-hero">
     <div class="container">
-        <h1>Psicólogo para Ansiedade em Vitória ES</h1>
+        <h1>Psicólogo para ansiedade em Vitória</h1>
         <p class="hero-subtitle">
-            Acolhimento humanizado em <strong
-                >Jardim da Penha, Vitória ES</strong
-            >, para quem convive com a ansiedade.
+            Quando a cabeça não para e o corpo fica em alerta, até descansar vira esforço. A terapia
+            é um tempo na semana para olhar para isso com calma, com alguém ao lado.
         </p>
         <div class="hero-buttons">
-            <Button
-                href={buildWhatsAppUrl(whatsappMessages.default)}
-                variant="primary"
-                size="lg"
-            >
+            <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
                 <Phone size={20} />
-                Agendar primeira sessão
+                Falar pelo WhatsApp
             </Button>
-            <Button href="/servicos/psicoterapia-individual/" variant="outline" size="lg">
-                Ver psicoterapia individual
-            </Button>
+            <Button href="/agendar/" variant="outline">Ver agenda online</Button>
         </div>
+        <p class="service-hero-note">
+            Consultório em Jardim da Penha, em frente à UFES. Segunda a sexta, das 13h30 às 21h.
+            Também online.
+        </p>
         <div class="hero-image">
             <picture>
                 <source
@@ -147,7 +152,7 @@
                 />
                 <img
                     src="/images/experiencia/ansiedade-350.webp"
-                    alt="Acolhimento para ansiedade - Psicólogo em Vitória ES"
+                    alt="Ilustração da página sobre ansiedade"
                     width="350"
                     height="350"
                     loading="eager"
@@ -159,125 +164,71 @@
 </section>
 
 <Section variant="white">
-    <article class="experience-content">
-        <div class="answer-box">
-            <p>Se você procura um psicólogo para ansiedade em Vitória, o atendimento acontece em consultório em Jardim da Penha, presencial, e também online. A Abordagem Centrada na Pessoa acolhe o que você está vivendo sem rótulos, buscando entender o que a ansiedade está tentando comunicar. O primeiro passo é uma sessão para nos conhecermos.</p>
-        </div>
-        <h2>Você convive com ansiedade?</h2>
+    <article class="experience-content service-content--links">
+        <h2>Como a ansiedade aparece no dia a dia</h2>
         <p>
-            A ansiedade faz parte da vida. Ela nos ajuda a reagir diante de
-            situações importantes, nos prepara para desafios. Porém, quando a
-            ansiedade se torna intensa demais, frequente demais ou aparece sem
-            motivo aparente, ela pode começar a atrapalhar a sua vida, seus
-            relacionamentos e sua saúde.
+            Sentir ansiedade faz parte da vida. Ela vem antes de uma prova, de uma conversa importante
+            ou de uma notícia que demora a chegar. Fica mais difícil quando ela não vai embora, ou
+            quando vem sem que você entenda o motivo.
         </p>
         <p>
-            Se você convive com <strong>pensamentos acelerados</strong>,
-            <strong>preocupação constante</strong>,
-            <strong>dificuldade para relaxar</strong>,
-            <strong>tensão muscular</strong>, <strong>insônia</strong> ou
-            <strong>sensação de que algo ruim vai acontecer</strong>, você não
-            está sozinho.
+            Para algumas pessoas, é a cabeça que repassa a mesma conversa às três da manhã. Para
+            outras, é o corpo que avisa, com o peito apertado ou o coração acelerado. E há quem comece
+            a evitar lugares e encontros aos poucos, e só perceba quando a vida já ficou menor.
+        </p>
+        <p>
+            Se o que você sente no corpo é novo ou forte, vale procurar também um médico. Um cuidado
+            não impede o outro.
         </p>
 
-        <h2>Como a psicoterapia ajuda a ansiedade?</h2>
+        <h2>O que fazemos com a ansiedade na terapia</h2>
         <p>
-            Na <strong>Abordagem Centrada na Pessoa</strong> (ACP), eu trabalho com
-            a escuta empática e genuína. Isso significa que você terá um espaço seguro
-            para falar sobre o que sente, sem julgamentos. O objetivo não é simplesmente
-            "eliminar" a ansiedade, mas compreender o que ela está tentando te dizer.
+            Não tenho uma receita para a ansiedade sumir. O que posso oferecer é tempo e atenção para
+            entendermos o que ela diz sobre a sua vida agora. Ela pode ter a ver com uma cobrança que
+            não dá trégua, ou com algo que você sente e ainda não conseguiu dizer a ninguém.
         </p>
-        <p>No processo terapêutico, você pode desenvolver:</p>
-        <ul class="benefit-list">
-            <li>
-                <strong>Maior consciência</strong> sobre os gatilhos e situações
-                que intensificam sua ansiedade
-            </li>
-            <li>
-                <strong>Autocompreensão</strong> sobre como você reage ao estresse
-                e à pressão
-            </li>
-            <li>
-                <strong>Recursos internos</strong> para lidar com os sinais e sintomas
-                de forma mais saudável
-            </li>
-            <li>
-                <strong>Escolhas mais conscientes</strong> em relação ao seu estilo
-                de vida e relacionamentos
-            </li>
-            <li>
-                <strong>Aceitação</strong> de si mesmo, diminuindo a autocrítica
-                excessiva
-            </li>
-        </ul>
+        <p>
+            Trabalho com a <strong>Abordagem Centrada na Pessoa</strong>, criada pelo psicólogo Carl
+            Rogers. Na prática, isso quer dizer que não chego com um plano pronto para você. Escuto,
+            procuro compreender como é viver isso do seu lugar e acompanho o seu ritmo. Quando
+            alguém pode olhar para o que sente sem se condenar, muitas vezes encontra outras formas
+            de responder ao que vive.
+        </p>
+        <p>
+            Escrevi mais sobre isso em
+            <a href="/psicoterapia/protocolo-tratamento-ansiedade/"
+                >o que os protocolos de tratamento de ansiedade não contam</a
+            >
+            e sobre
+            <a href="/saude-mental/ansiedade-sinais-desacelerar/">os sinais de que é hora de desacelerar</a>.
+        </p>
 
-        <h2>Sinais de que a ansiedade pode precisar de atenção</h2>
+        <h2>Quando a ansiedade vem de uma decisão</h2>
         <p>
-            Esses sinais não precisam estar todos presentes ao mesmo tempo, e
-            nenhum deles define quem você é. Eles são formas que o corpo e a
-            mente encontram de sinalizar que algo precisa de atenção. Reconhecer
-            esse movimento em si mesmo já é um primeiro passo importante.
+            Mudar de trabalho, terminar uma relação ou sair da cidade costuma dar medo, mesmo quando
+            você quer a mudança. Eu não digo o que você deve fazer. Acompanho você enquanto entende o
+            que está em jogo. As
+            <a href="/servicos/psicoterapia-individual/#decisoes">decisões difíceis</a> são um dos
+            assuntos mais comuns no meu consultório.
         </p>
-        <ul>
-            <li>
-                Preocupação excessiva ou constante, mesmo por coisas pequenas
-            </li>
-            <li>
-                Dificuldade para dormir ou acordar várias vezes durante a noite
-            </li>
-            <li>
-                Sensação de coração acelerado, falta de ar ou tensão muscular
-                frequente
-            </li>
-            <li>Evitar situações por medo ou desconforto</li>
-            <li>Irritabilidade ou dificuldade de concentração</li>
-            <li>Crises de pânico ou sensação de perda de controle</li>
-        </ul>
+
+        <h2>Como começamos</h2>
+        <p>
+            Você me escreve, combinamos um horário e nos encontramos por {siteProfile.sessionMinutes.individual}
+            minutos. No fim, vemos juntos se faz sentido continuar. As sessões costumam ser
+            semanais, no consultório ou online. Se quiser saber mais, veja
+            <a href="/servicos/psicoterapia-individual/">como funciona a psicoterapia individual</a>.
+        </p>
     </article>
 </Section>
 
 <Section variant="beige">
-    <div class="cta-box">
-        <h3>Se você sente que é hora de cuidar disso</h3>
-        <p>
-            Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.
-        </p>
-        <Button
-            href={buildWhatsAppUrl(whatsappMessages.default)}
-            variant="primary"
-        >
-            <Phone size={20} />
-            Falar no WhatsApp
-        </Button>
-    </div>
+    <TrustPanel title="O que vale saber antes de marcar" intro="Local, horário, formato e nota fiscal." />
 </Section>
 
-<Section variant="white">
-    <div class="related-links">
-        <h3>Veja também</h3>
-        <ul>
-            <li>
-                <a href="/servicos/psicoterapia-individual/"
-                    >→ Psicoterapia Individual</a
-                >
-            </li>
-            <li><a href="/servicos/terapia-online/">→ Terapia Online</a></li>
-            <li>
-                <a href="/experiencia/depressao/">→ Psicólogo para Depressão</a>
-            </li>
-            <li>
-                <a href="/experiencia/burnout/">→ Psicólogo para Burnout</a>
-            </li>
-            <li>
-                <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">→ Consultório em Jardim da Penha, Vitória</a>
-            </li>
-        </ul>
-    </div>
-</Section>
-
-<Section variant="beige" id="faq">
+<Section variant="white" id="faq">
     <div class="section-header">
-        <h2>Perguntas Frequentes sobre Ansiedade e Psicoterapia</h2>
+        <h2>Perguntas frequentes sobre terapia e ansiedade</h2>
     </div>
     <div class="faq-container">
         {#each faqItems as item, index}
@@ -290,10 +241,7 @@
                     }}
                 >
                     <span>{item.question}</span>
-                    <ChevronDown
-                        size={20}
-                        class={item.open ? "chevron open" : "chevron"}
-                    />
+                    <ChevronDown size={20} class={item.open ? "chevron open" : "chevron"} />
                 </summary>
                 <div class="faq-answer">
                     <p>{item.answer}</p>
@@ -303,135 +251,42 @@
     </div>
 </Section>
 
+<Section variant="beige">
+    <div class="related-links">
+        <h3>Veja também</h3>
+        <ul>
+            <li><a href="/servicos/psicoterapia-individual/">→ Psicoterapia individual</a></li>
+            <li><a href="/servicos/terapia-online/">→ Terapia online</a></li>
+            <li><a href="/experiencia/burnout/">→ Burnout e esgotamento no trabalho</a></li>
+            <li><a href="/experiencia/depressao/">→ Depressão e tristeza que não passa</a></li>
+            <li><a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">→ Consultório em Jardim da Penha</a></li>
+        </ul>
+    </div>
+</Section>
+
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Quando fizer sentido, o primeiro passo pode ser simples</h2>
-        <p>
-            Basta me escrever. Combinamos o horário e o formato, presencial em Vitória ou online.
-        </p>
-        <Button
-            href={buildWhatsAppUrl(whatsappMessages.default)}
-            variant="secondary"
-            size="lg"
-        >
+        <h2>Basta me escrever</h2>
+        <p>Combinamos o horário e conversamos com calma no nosso encontro.</p>
+        <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="secondary" size="lg">
             <Phone size={20} />
-            Falar no WhatsApp
+            Falar pelo WhatsApp
         </Button>
     </div>
 </Section>
 
 <style>
-    /* Hero buttons */
     .hero-buttons {
         display: flex;
         gap: 1rem;
         justify-content: center;
         flex-wrap: wrap;
-        margin: 1.5rem 0 2rem;
+        margin: 1.5rem 0 1rem;
     }
 
-    /* Answer box */
-    .answer-box {
-        margin-bottom: 2rem;
-        padding: 1.4rem 1.6rem;
-        border-radius: var(--radius-md);
-        background: rgba(255, 255, 255, 0.92);
-        border-left: 4px solid var(--primary-color);
-        box-shadow: var(--shadow-sm);
-    }
-
-    .answer-box p {
-        margin: 0;
-        line-height: 1.75;
-        color: var(--text-color);
-    }
-
-    /* Lista com marcadores visuais (padrão — sinais) */
-    .experience-content ul {
-        list-style: none;
-        margin: 1rem 0 1.5rem 0;
-        padding: 0;
-        display: flex;
-        flex-direction: column;
-        gap: 0.5rem;
-    }
-
-    .experience-content li {
-        position: relative;
-        padding: 0.75rem 1rem 0.75rem 1.25rem;
-        background: var(--secondary-light);
-        border-radius: var(--radius-sm);
-        line-height: 1.65;
-        border-left: 3px solid var(--primary-color);
-    }
-
-    /* Lista turquesa — benefícios da psicoterapia */
-    .benefit-list {
-        padding: 1.5rem 1.75rem;
-        background: rgba(8, 186, 156, 0.07);
-        border-radius: var(--radius-md);
-        border: 1px solid rgba(8, 186, 156, 0.2);
-    }
-
-    .benefit-list li {
-        background: transparent;
-        border-left: none;
-        padding: 0.5rem 0 0.5rem 2.25rem;
-        border-radius: 0;
-    }
-
-    .benefit-list li::before {
-        content: "✓";
-        position: absolute;
-        left: 0.5rem;
-        color: var(--primary-color);
-        font-weight: 700;
-        font-size: 1rem;
-    }
-
-    /* FAQ */
-    .faq-item {
-        background: var(--white);
-        border-radius: var(--radius-md);
-        box-shadow: var(--shadow-sm);
-        overflow: hidden;
-    }
-
-    .faq-item[open] {
-        box-shadow: var(--shadow-md);
-    }
-
-    .faq-question {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 1.25rem 1.5rem;
-        cursor: pointer;
-        list-style: none;
-    }
-
-    .faq-question span {
-        flex: 1;
-        padding-right: 1.5rem;
-    }
-
-    .faq-question :global(.chevron) {
-        transition: transform 0.3s ease;
-        color: var(--primary-color);
-    }
-
-    .faq-question :global(.chevron.open) {
-        transform: rotate(180deg);
-    }
-
-    .faq-answer {
-        padding: 0 1.5rem 1.5rem;
-    }
-
-    .faq-answer p {
-        color: var(--text-light);
-        line-height: 1.75;
-        margin: 0;
+    .hero-image {
+        width: fit-content;
+        margin: 0 auto;
     }
 
     @media (max-width: 560px) {

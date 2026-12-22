@@ -22,6 +22,11 @@
             open: false,
         },
         {
+            question: "Psicólogo atende disfunção erétil e ejaculação precoce?",
+            answer: "Sim. Atendo homens com dificuldades sexuais em psicoterapia individual, o que inclui também a falta de desejo e a sensação de não ter controle sobre ele. Quem investiga as causas físicas é o médico, em geral o urologista, e essa avaliação é importante quando a dificuldade se repete. As duas coisas podem ser feitas ao mesmo tempo.",
+            open: false,
+        },
+        {
             question: "Você atende só homens?",
             answer: "Não. Atendo adultos em psicoterapia individual, e também casais. Esta página existe porque alguns homens me procuram querendo falar do que é ser homem na vida deles, e outros nunca fizeram terapia e têm dúvidas sobre como é.",
             open: false,
@@ -94,7 +99,7 @@
 
 <SEO
     title="Psicólogo para homens em Vitória ES | Bernardo Carielo"
-    description="Psicoterapia para homens em Jardim da Penha, Vitória, em frente à UFES, e online. Um lugar para falar de relações, trabalho, paternidade e decisões, no seu ritmo."
+    description="Psicoterapia para homens em Jardim da Penha, Vitória, em frente à UFES, e online. Relações, trabalho, vida sexual, paternidade e decisões, no seu ritmo."
     canonical={pageUrl}
     {jsonLd}
     preloadImage="/images/sobre/bernardo-profissional-450w.webp"
@@ -170,6 +175,14 @@
                 <a href="/experiencia/burnout/">Ler sobre burnout</a>
             </section>
             <section class="theme-card">
+                <h3>Vida sexual</h3>
+                <p>
+                    O sexo que virou uma prova, o desejo que sumiu, o medo de falhar de novo. É um
+                    motivo comum para um homem procurar terapia, e nem sempre é fácil dizer.
+                </p>
+                <a href="#vida-sexual">Ler mais nesta página</a>
+            </section>
+            <section class="theme-card">
                 <h3>Paternidade</h3>
                 <p>
                     Querer ser um pai presente sem ter tido um modelo disso. Ou olhar de novo para a
@@ -204,6 +217,25 @@
             <a href="/homens/preco-psiquico-nunca-depender-ninguem/"
                 >o preço psíquico de nunca depender de ninguém</a
             >.
+        </p>
+
+        <h2 id="vida-sexual">Quando o assunto é a vida sexual</h2>
+        <p>
+            Muitos homens procuram terapia depois de brochar. Outros vêm por causa da ejaculação
+            precoce, da falta de desejo ou de um desejo que parece ocupar espaço demais. Alguns contam
+            isso na primeira mensagem, e outros só depois de algumas sessões. Você escolhe quando falar.
+        </p>
+        <p>
+            Uma falha de vez em quando acontece. Quando a dificuldade se repete, vale marcar também um
+            urologista, porque ela pode ter causa física, como um problema de circulação ou o efeito de
+            um remédio. A consulta médica e a terapia podem andar juntas, e uma não precisa esperar
+            pela outra.
+        </p>
+        <p>
+            Aqui, conversamos sobre o que você vive nesses momentos: a cobrança para dar conta, o medo
+            de que aconteça de novo, o silêncio que fica com a outra pessoa. Não prometo que a terapia
+            resolva a dificuldade. Posso oferecer um lugar onde dá para falar disso a sério, sem
+            precisar fazer piada.
         </p>
 
         <h2>Minha experiência com homens</h2>

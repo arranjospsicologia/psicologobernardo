@@ -1,12 +1,10 @@
 <script lang="ts">
     import "$lib/styles/location.css";
-    import { Section, Button, Breadcrumb, SEO, TrustPanel } from "$lib";
+    import { Section, Button, Breadcrumb, SEO } from "$lib";
     import {
         ChevronDown,
         MapPin,
         Phone,
-        Trees,
-        Users,
     } from "lucide-svelte";
     import { buildWhatsAppUrl, schemaIds, siteProfile } from "$lib/data/siteProfile";
     import {
@@ -22,24 +20,24 @@
 
     const faqContent = [
         {
-            question: "Onde fica o consultório em Jardim da Penha?",
-            answer: "Fica na Rua Darcy Grijó, 50, Sala 409, em Jardim da Penha, Vitória ES. A entrada fica em frente à UFES, de fácil referência para quem já circula pela região.",
+            question: "Onde fica o consultório?",
+            answer: "Na Rua Darcy Grijó, 50, sala 409, Ed. Madison Office Tower, em Jardim da Penha, Vitória. O prédio fica em frente à UFES.",
         },
         {
-            question: "O consultório fica perto da UFES?",
-            answer: "Sim, fica em frente à UFES, o que costuma facilitar para quem estuda, trabalha ou mora nas proximidades da universidade.",
+            question: "Quais são os horários?",
+            answer: "Atendo de segunda a sexta, das 13h30 às 21h. Me diga por mensagem quais dias ficam melhores para você, e vejo o que está livre.",
         },
         {
-            question: "Atende quem estuda ou trabalha na região?",
-            answer: "Sim. Muitas pessoas que atendo estudam ou trabalham na UFES ou no entorno. A proximidade costuma facilitar encaixar a sessão na rotina da semana, antes ou depois de compromissos na região.",
+            question: "Tem onde estacionar?",
+            answer: "Há vagas na rua, ao redor do prédio. Se você vem de carro, vale chegar alguns minutos antes.",
         },
         {
-            question: "É possível fazer online mesmo morando perto?",
-            answer: "Em semanas específicas, quando houver necessidade, o formato online pode ser conversado. Mas o foco aqui é o atendimento presencial no bairro.",
+            question: "Posso alternar entre presencial e online?",
+            answer: "Podemos conversar sobre isso. Há quem venha ao consultório e, em uma semana de viagem ou de muito trabalho, prefira fazer a sessão online para não interromper.",
         },
         {
-            question: "Como faço para marcar a primeira sessão?",
-            answer: "O caminho mais direto é uma mensagem pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão.",
+            question: "Como marco a primeira sessão?",
+            answer: "Me escreva pelo WhatsApp ou veja a agenda online. Não precisa contar tudo por mensagem. Combinamos o horário e conversamos com calma no encontro.",
         },
     ];
 
@@ -66,7 +64,7 @@
                 url: pageUrl,
                 name: "Psicólogo em Jardim da Penha | Consultório perto da UFES",
                 description:
-                    "Psicólogo em Jardim da Penha, Vitória ES, com consultório perto da UFES. Atendimento presencial em psicoterapia individual e terapia de casal.",
+                    "Psicólogo em Jardim da Penha, Vitória ES, em frente à UFES. Psicoterapia individual e terapia de casal, de segunda a sexta, das 13h30 às 21h.",
                 inLanguage: "pt-BR",
                 isPartOf: { "@id": schemaIds.website },
                 about: { "@id": schemaIds.organization },
@@ -101,7 +99,7 @@
 
 <SEO
     title="Psicólogo em Jardim da Penha | Consultório perto da UFES"
-    description="Psicólogo em Jardim da Penha, Vitória ES, com consultório perto da UFES. Atendimento presencial em psicoterapia individual e terapia de casal."
+    description="Psicólogo em Jardim da Penha, Vitória ES, em frente à UFES. Psicoterapia individual e terapia de casal, de segunda a sexta, das 13h30 às 21h."
     canonical={pageUrl}
     {jsonLd}
     preloadImage="/images/consultorio/espaco-privado-600w.webp"
@@ -121,18 +119,17 @@
             <div class="hero-content">
                 <h1>Psicólogo em Jardim da Penha</h1>
                 <p class="hero-description">
-                    Consultório de psicologia em Jardim da Penha, em frente à UFES, no Ed.
-                    Madison Office Tower. Um espaço reservado para atendimento presencial,
-                    com escuta acolhedora e sem pressa. Atendo adultos em
-                    <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a>.
+                    Meu consultório fica em Jardim da Penha, em frente à UFES, no Ed. Madison
+                    Office Tower. Atendo adultos em
+                    <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a> e também
+                    <a href="/servicos/terapia-de-casal/">casais</a>, de segunda a sexta, das 13h30 às
+                    21h.
                 </p>
                 <div class="hero-buttons">
                     <Button href={whatsappUrl} variant="primary">
-                        <Phone size={20} /> Enviar mensagem
+                        <Phone size={20} /> Falar pelo WhatsApp
                     </Button>
-                    <Button href="/servicos/psicoterapia-individual/" variant="outline">
-                        Ver psicoterapia individual
-                    </Button>
+                    <Button href="/agendar/" variant="outline">Ver agenda online</Button>
                 </div>
                 <div class="hero-local-facts">
                     <span>Jardim da Penha</span>
@@ -157,7 +154,7 @@
                                 /images/consultorio/espaco-privado-600w.webp 600w,
                                 /images/consultorio/espaco-privado-800w.webp 800w"
                         sizes="(max-width: 480px) 300px, (max-width: 768px) 450px, 450px"
-                        alt="Consultório de psicologia em Jardim da Penha, Vitória ES — espaço privado e acolhedor em frente à UFES"
+                        alt="Consultório de psicologia em Jardim da Penha, Vitória ES, em frente à UFES"
                         width="600"
                         height="450"
                         loading="eager"
@@ -169,36 +166,33 @@
     </div>
 </section>
 
-<!-- TrustPanel -->
-<Section variant="white">
-    <TrustPanel
-        primaryHref={whatsappUrl}
-        primaryLabel="Iniciar pelo WhatsApp"
-        secondaryHref="/contato/"
-        secondaryLabel="Ver contato e endereço"
-    />
-</Section>
-
 <!-- Consultório + Endereço -->
 <Section variant="beige">
     <div class="section-header section-header--left">
         <span class="section-kicker">Consultório</span>
-        <h2>Onde fica o consultório em Jardim da Penha</h2>
+        <h2>Como chegar</h2>
     </div>
     <div class="content-block">
         <p>
-            O consultório fica na <strong>Rua Darcy Grijó, 50, Sala 409</strong>, no
-            Ed. Madison Office Tower, em frente à UFES. Um espaço reservado e silencioso,
-            pensado para que a conversa aconteça com privacidade e calma.
+            O endereço é <strong>Rua Darcy Grijó, 50, sala 409</strong>, no Ed. Madison Office Tower.
+            É o prédio branco da foto, em frente à UFES.
         </p>
         <p>
-            Para quem vem de outros bairros de Vitória, o acesso é pela Reta da Penha ou pela
-            Av. Fernando Ferrari. Há vagas na rua, ao redor do prédio.
+            Se você vem de outro bairro de Vitória, chega pela Reta da Penha ou pela Av. Fernando
+            Ferrari. Há vagas na rua, ao redor do prédio.
         </p>
-        <p>
-            Atendo psicoterapia individual e terapia de casal presencialmente, de segunda
-            a sexta, das 13h30 às 21h. Use o mapa abaixo para abrir a rota.
-        </p>
+        <img
+            class="fachada"
+            src="/images/consultorio/fachada-madison-800w.webp"
+            srcset="/images/consultorio/fachada-madison-400w.webp 400w,
+                    /images/consultorio/fachada-madison-800w.webp 800w"
+            sizes="(max-width: 600px) calc(100vw - 2.5rem), 560px"
+            alt="Fachada do Ed. Madison Office Tower, prédio do consultório em Jardim da Penha"
+            width="800"
+            height="600"
+            loading="lazy"
+            decoding="async"
+        />
         <div class="map-container map-container-full">
             <iframe
                 src={siteProfile.externalLinks.googleMapsEmbed}
@@ -221,50 +215,31 @@
     </div>
 </Section>
 
-<!-- Bairro: para quem mora, estuda ou trabalha perto da UFES -->
+<!-- Bairro: por que a distância conta -->
 <Section variant="white">
     <div class="section-header section-header--left">
         <span class="section-kicker">Bairro</span>
-        <h2>Para quem mora, estuda ou trabalha perto da UFES</h2>
-        <p class="section-subtitle">
-            Jardim da Penha tem um ritmo próprio: universidade, vida de bairro e espaços
-            ao ar livre que também fazem parte do cuidado com a saúde mental.
+        <h2>Fazer terapia perto da sua rotina</h2>
+    </div>
+    <div class="content-block service-content--links">
+        <p>
+            A terapia costuma ser semanal, e o caminho até ela também pesa. Quando o consultório fica
+            perto de casa, do trabalho ou da faculdade, é mais fácil manter o horário naquelas semanas
+            em que tudo aperta.
+        </p>
+        <p>
+            Muitas pessoas que atendo moram no bairro ou passam por aqui por causa da UFES. Se você
+            estuda na universidade, escrevi também sobre
+            <a href="/psicoterapia/terapia-para-estudantes-ufes-vitoria/">terapia para estudantes da UFES</a>.
+        </p>
+        <p>
+            A distância não é o único critério. Importa que você se sinta à vontade com quem vai
+            escutar você. Para isso, pode ajudar o texto sobre
+            <a href="/psicoterapia/como-escolher-psicologo-em-vitoria-es/">como escolher um psicólogo em Vitória</a>.
+            Se o bairro ficar longe para você, também atendo
+            <a href="/servicos/terapia-online/">online</a>.
         </p>
     </div>
-    <div class="bairro-cards">
-        <article class="bairro-card">
-            <div class="bairro-icon"><Users size={22} /></div>
-            <h3>Rua da Lama</h3>
-            <p>
-                Ponto de encontro tradicional de Jardim da Penha, com bares, cafés e uma
-                convivência que mistura estudantes e moradores. Espaço de troca, descanso
-                e vida social — partes importantes do bem-estar.
-            </p>
-        </article>
-        <article class="bairro-card">
-            <div class="bairro-icon"><Trees size={22} /></div>
-            <h3>Parque Pedra da Cebola</h3>
-            <p>
-                A poucos minutos do consultório, oferece contato com árvores, trilhas e
-                espaços abertos. Caminhar por ali pode ser um complemento concreto ao
-                processo terapêutico: respirar, desacelerar, se reconectar.
-            </p>
-        </article>
-        <article class="bairro-card">
-            <div class="bairro-icon"><MapPin size={22} /></div>
-            <h3>Praças do bairro</h3>
-            <p>
-                As praças de Jardim da Penha — como a Praça de Jardim da Penha e a Praça
-                dos Namorados — são pontos de convivência, exercício e encontro que
-                sustentam uma rotina mais saudável no dia a dia.
-            </p>
-        </article>
-    </div>
-    <p class="bairro-footer">
-        Muitas pessoas que atendo estudam ou trabalham na UFES ou no entorno. A
-        localização facilita encaixar a sessão antes ou depois de compromissos na região,
-        sem que o cuidado precise competir com o resto da semana.
-    </p>
 </Section>
 
 <!-- Quem vai te atender -->
@@ -297,11 +272,13 @@
             <h2 class="about-name">Bernardo Carielo</h2>
             <p class="crp-badge">CRP-16/5527 · Psicólogo Humanista</p>
             <p>
-                Atendo em Jardim da Penha, com consultório em frente à UFES. Sou psicólogo
-                pela <strong>Abordagem Centrada na Pessoa (ACP)</strong> e acompanho
-                pessoas em ansiedade, esgotamento, conflitos, transições e autoconhecimento.
+                Sou psicólogo clínico e trabalho com a <strong>Abordagem Centrada na Pessoa</strong>.
+                As pessoas me procuram sobretudo para falar de
+                <a href="/experiencia/relacionamento/">relacionamentos</a>, de
+                <a href="/experiencia/ansiedade/">ansiedade</a> e de decisões difíceis. Também faço
+                <a href="/servicos/psicologo-para-homens/">psicoterapia para homens</a>.
             </p>
-            <a href="/sobre/">Conheça minha abordagem e formação →</a>
+            <a href="/sobre/">Conheça meu trabalho e minha formação →</a>
         </div>
     </div>
 </Section>
@@ -338,10 +315,11 @@
     <div class="cta-content">
         <h2>O consultório fica aqui no bairro</h2>
         <p>
-            Se o consultório em Jardim da Penha faz sentido para a sua rotina, basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.
+            Se o bairro cabe na sua rotina, basta me escrever. Combinamos o horário e conversamos com
+            calma no nosso encontro.
         </p>
         <Button href={whatsappUrl} variant="secondary" size="lg">
-            <Phone size={20} /> Enviar mensagem
+            <Phone size={20} /> Falar pelo WhatsApp
         </Button>
         <p class="response-time">Respondo geralmente no mesmo dia útil</p>
     </div>
@@ -394,63 +372,26 @@
         margin-top: 1rem;
     }
 
-    .bairro-cards {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 1.25rem;
-        margin-top: 1.5rem;
-    }
-
-    .bairro-card {
-        background: #fff;
-        border: 1px solid rgba(8, 186, 156, 0.18);
-        border-radius: 14px;
-        padding: 1.5rem 1.4rem;
-        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
-        transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .bairro-card:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.07);
-    }
-
-    .bairro-icon {
-        width: 42px;
-        height: 42px;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        border-radius: 12px;
-        background: rgba(8, 186, 156, 0.1);
-        color: var(--primary-color);
-        margin-bottom: 0.85rem;
-    }
-
-    .bairro-card h3 {
-        font-size: 1.15rem;
-        margin: 0 0 0.5rem;
+    .about-grid p a {
         color: var(--primary-dark);
+        text-decoration: underline;
+        text-underline-offset: 3px;
     }
 
-    .bairro-card p {
-        font-size: 0.98rem;
-        line-height: 1.6;
-        margin: 0;
-    }
-
-    .bairro-footer {
-        margin-top: 1.75rem;
-        font-size: 1rem;
-        line-height: 1.7;
-        color: var(--text-light, #555);
-        max-width: 760px;
-    }
-
-    @media (max-width: 900px) {
-        .bairro-cards {
-            grid-template-columns: 1fr;
+    @media (max-width: 968px) {
+        .hero-grid .hero-image {
+            width: fit-content;
+            margin: 0 auto;
         }
+    }
+
+    .fachada {
+        display: block;
+        width: 100%;
+        max-width: 560px;
+        height: auto;
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow-sm);
     }
 
     .about-name {

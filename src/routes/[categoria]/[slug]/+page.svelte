@@ -284,7 +284,7 @@
                 <a href="/sobre" rel="author">
                     {siteProfile.personName}
                 </a>
-                <span class="byline-crp">CRP 16/5527</span>
+                <span class="byline-crp">Psicólogo · CRP 16/5527</span>
             </p>
         </div>
         <div class="post-image">
@@ -402,7 +402,7 @@
         <div class="author-info">
             <div class="author-header">
                 <h3>Bernardo Carielo</h3>
-                <span class="author-crp">CRP 16/5527</span>
+                <span class="author-crp">Psicólogo · CRP 16/5527</span>
             </div>
             <p class="author-description">
                 Psicólogo clínico formado pela UFES em 2017, com formação na

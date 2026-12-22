@@ -41,15 +41,19 @@
             <div>
                 <h2>Quem escreve</h2>
                 <p>
-                    Os artigos são escritos por <a href="/sobre/">Bernardo Carielo</a>,
+                    Os artigos são escritos por mim, <a href="/sobre/">Bernardo Carielo</a>,
                     psicólogo clínico (CRP 16/5527), formado pela Universidade Federal do
                     Espírito Santo (UFES) e orientado pela Abordagem Centrada na Pessoa
                     (ACP) de Carl Rogers.
                 </p>
                 <p>
-                    O ponto de partida de cada texto é sempre uma experiência clínica real,
-                    uma questão levantada em sessão ou uma reflexão sobre a prática. O
-                    conteúdo não é delegado a terceiros nem gerado automaticamente sem
+                    Os textos partem do que noto ser frequente na clínica, de pensamentos
+                    que me atravessam e do estudo da Abordagem Centrada na Pessoa. Não
+                    conto a história de ninguém que atendi. Quando há um exemplo, ele é
+                    inventado.
+                </p>
+                <p>
+                    O conteúdo não é delegado a terceiros nem gerado automaticamente sem
                     supervisão humana.
                 </p>
             </div>
@@ -166,6 +170,11 @@
             </div>
         </section>
 
+        <p class="editorial-note">
+            Bernardo Carielo é o nome profissional de {siteProfile.fullName}, psicólogo,
+            {siteProfile.crp}.
+        </p>
+
     </div>
 </Section>
 
@@ -254,6 +263,13 @@
 
     .editorial-section p:last-child {
         margin-bottom: 0;
+    }
+
+    .editorial-note {
+        margin: 0;
+        font-size: 0.85rem;
+        line-height: 1.6;
+        color: var(--text-lighter);
     }
 
     .editorial-limits {

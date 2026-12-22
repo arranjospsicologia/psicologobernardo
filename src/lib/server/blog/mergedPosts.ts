@@ -10,6 +10,7 @@ export const MERGED_POSTS: Record<string, string> = {
     "acp/terapia-centrada-pessoa-explicacao": "/acp/abordagem-centrada-pessoa/",
     // Disputava "psicólogo em Jardim da Penha" com a página de atendimento do bairro
     "psicoterapia/por-que-escolher-um-psicologo-em-jardim-da-penha": "/psicologo-vitoria-es/psicologo-jardim-da-penha/",
+    "saude-mental/estresse-desgaste-emocional": "/saude-mental/burnout-o-que-e-quando-corpo-para/",
 };
 
 export function getMergedPostTarget(categoria: string, slug: string) {

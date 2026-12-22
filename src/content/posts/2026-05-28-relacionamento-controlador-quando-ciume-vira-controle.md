@@ -1,6 +1,6 @@
 ---
 slug: "relacionamento-controlador-quando-ciume-vira-controle"
-title: "Quando o ciúme vira controle: como nomear o que se vive num relacionamento difícil"
+title: "Relacionamento controlador: como nomear o que se vive quando o cuidado vira restrição"
 description: "Há relações em que o cuidado vira restrição e a pessoa começa a se vigiar para evitar o humor do outro. Este texto não é um checklist. É um espaço para nomear o que vem sendo vivido."
 category: "saude-mental"
 date: "2026-05-28"
@@ -10,7 +10,7 @@ image: "/images/blog/relacionamento-controlador-quando-ciume-vira-controle.webp"
 published: true
 altText: "Silhueta humana estilizada em bege caminhando sobre uma superfície turquesa que ondula como casca de ovo, representando a experiência de andar com cautela em um relacionamento controlador."
 schemaType: "BlogPosting"
-lastReviewed: "2026-05-28"
+lastReviewed: "2026-12-22"
 tags:
   - "Saúde Mental"
   - "Relacionamentos"

@@ -75,7 +75,7 @@ Muitas vezes, o que te impede de buscar terapia não é a ausência de necessida
 <h2>O custo invisível de esperar</h2>
 
 <p>
-O <a href="/saude-mental/estresse-desgaste-emocional">desgaste emocional</a> funciona por acúmulo. Não é um evento dramático - é uma erosão lenta. Semana após semana, você engole o que incomoda, adapta-se ao que não cabe, ignora sinais que o corpo tenta dar. E como "está tudo bem" por fora, ninguém percebe. Às vezes, nem você.
+O <a href="/saude-mental/burnout-o-que-e-quando-corpo-para/">desgaste emocional</a> funciona por acúmulo. Não é um evento dramático - é uma erosão lenta. Semana após semana, você engole o que incomoda, adapta-se ao que não cabe, ignora sinais que o corpo tenta dar. E como "está tudo bem" por fora, ninguém percebe. Às vezes, nem você.
 </p>
 
 <h3>O que acontece ao longo do tempo</h3>

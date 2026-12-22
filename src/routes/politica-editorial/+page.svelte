@@ -64,10 +64,10 @@
             <div>
                 <h2>Uso de inteligência artificial</h2>
                 <p>
-                    Ferramentas de IA podem ser usadas como auxílio na pesquisa de
-                    referências, na organização de ideias e na geração de rascunhos iniciais.
-                    Todo rascunho gerado com auxílio de IA é lido, editado e discutido pelo
-                    psicólogo responsável antes de qualquer publicação.
+                    Alguns textos deste site são feitos assim: eu debato um tema com a IA e
+                    criamos o texto juntos, de um jeito fácil de ler, mas sem deixar de fora
+                    o que é fundamental. A criação é conjunta, e eu reviso várias vezes no
+                    processo.
                 </p>
                 <p>
                     A IA não substitui o julgamento clínico, a revisão ética nem a voz

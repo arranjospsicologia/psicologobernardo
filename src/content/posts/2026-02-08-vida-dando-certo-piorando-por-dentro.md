@@ -105,7 +105,7 @@ E isso cria uma armadilha: você se sente mal, mas não se autoriza a buscar aju
 </p>
 
 <p>
-Essa <a href="/saude-mental/obrigacao-estar-bem">obrigação de estar bem</a> funciona como uma mordaça. Você engole o desconforto, segue funcionando, e o desgaste vai se acumulando silenciosamente.
+Essa <a href="/saude-mental/vida-acelerou-demais/">obrigação de estar bem</a> funciona como uma mordaça. Você engole o desconforto, segue funcionando, e o desgaste vai se acumulando silenciosamente.
 </p>
 
 <p>

@@ -150,7 +150,7 @@ Isso não é para demonizar tecnologia. É para lembrar que, em saúde mental, <
 
 Se quiser trabalhar duas vezes mais para ter menos resultado: talvez não.
 
-Ninguém precisa de um arquiteto se quiser gastar mais dinheiro para fazer um trabalho pior em mais tempo. <a href="/saude-mental/obrigacao-estar-bem/">Ninguém precisa de um profissional se quiser continuar no mesmo lugar</a>.
+Ninguém precisa de um arquiteto se quiser gastar mais dinheiro para fazer um trabalho pior em mais tempo. <a href="/saude-mental/vida-acelerou-demais/">Ninguém precisa de um profissional se quiser continuar no mesmo lugar</a>.
 
 Mas se você reconhece que existe um saber construído ao longo de décadas, sustentado por pesquisa, refinado pela prática clínica, e que esse saber pode oferecer um espaço onde ser mais honesto consigo mesmo, talvez a pergunta não seja "preciso de terapia?" e sim: o que eu posso estar perdendo sem ela?
 

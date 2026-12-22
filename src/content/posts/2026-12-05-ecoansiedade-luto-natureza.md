@@ -56,7 +56,7 @@ Para quem estava longe, a notícia pode chegar com muita força. Talvez não ten
 
 Fico pensando se, em algumas dessas experiências, a ecoansiedade não passa por essa proximidade e pela tentativa de elaborar o que vemos se perdendo. Há o que fazer, mas ninguém consegue assumir esse cuidado sozinho. Talvez parte da dor esteja em acompanhar o adoecimento e não confiar que os cuidados necessários estejam acontecendo, ou que venham a acontecer.
 
-E os processos de luto já não parecem encontrar muito espaço no nosso ritmo. Até para sofrer parece haver um prazo aceitável. Depois, vem a [cobrança para estar bem](/saude-mental/obrigacao-estar-bem/) e voltar a funcionar, embora a perda continue sendo vivida. Daria outro texto só pensar em como a gente acelera o próprio luto para que ele continue aceitável.
+E os processos de luto já não parecem encontrar muito espaço no nosso ritmo. Até para sofrer parece haver um prazo aceitável. Depois, vem a [cobrança para estar bem](/saude-mental/vida-acelerou-demais/) e voltar a funcionar, embora a perda continue sendo vivida. Daria outro texto só pensar em como a gente acelera o próprio luto para que ele continue aceitável.
 
 Penso na importância de ter um espaço para [sentir essa tristeza](/saude-mental/tristeza-persistente-quando-nao-passa/), inclusive quando ela traz [perguntas sobre como seguir vivendo](/saude-mental/crises-existenciais/). Mas também de estar perto de quem a gente ama e poder atravessar esse adoecimento de uma maneira que faça sentido para nós.
 

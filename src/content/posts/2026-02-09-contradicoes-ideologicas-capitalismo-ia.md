@@ -121,7 +121,7 @@ A dificuldade de viver em contradição não significa que você precisa ser "co
 <h2>O que a terapia pode oferecer</h2>
 
 <p>
-A <a href="/acp/terapia-centrada-pessoa-explicacao">terapia centrada na pessoa</a> não vai te dizer o que fazer. Não vai te convencer a aceitar o capitalismo, nem te fornecer um manual de revolução. Mas pode te oferecer algo raro: um espaço onde seus valores são respeitados, onde sua indignação tem lugar, onde você não precisa performar serenidade.
+A <a href="/acp/abordagem-centrada-pessoa/">terapia centrada na pessoa</a> não vai te dizer o que fazer. Não vai te convencer a aceitar o capitalismo, nem te fornecer um manual de revolução. Mas pode te oferecer algo raro: um espaço onde seus valores são respeitados, onde sua indignação tem lugar, onde você não precisa performar serenidade.
 </p>
 
 <p>

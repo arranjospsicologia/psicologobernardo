@@ -7,12 +7,12 @@ categoryLabel: "Psicoterapia"
 date: "2026-03-26"
 dateLabel: "26 Mar 2026"
 publishedOrder: 9
-readTime: "9 min de leitura"
+readTime: "7 min de leitura"
 image: "/images/blog/terapia-presencial-ou-online-como-escolher.webp"
 published: true
 altText: "Duas composições abstratas espelhadas em tons de turquesa e bege, representando a escolha entre as modalidades presencial e online de psicoterapia em Vitória."
 schemaType: "Article"
-lastReviewed: "2026-03-26"
+lastReviewed: "2026-12-22"
 tags:
   - "Psicoterapia"
   - "Terapia Online"
@@ -30,10 +30,17 @@ faq:
     answer: "Sim. Em muitos casos, a modalidade pode ser revista ao longo do processo conforme sua rotina, sua fase de vida e a sustentabilidade prática dos encontros."
   - question: "O que pesa mais nessa escolha: preferência ou rotina?"
     answer: "As duas coisas importam, mas a rotina costuma ser decisiva. Um formato que você considera ideal, mas não consegue manter, tende a ajudar menos do que um formato possível e regular."
+  - question: "Preciso de algum equipamento especial?"
+    answer: "Não. Um celular, tablet ou computador com câmera e internet estável é suficiente. O mais importante é ter um espaço privado e tranquilo onde você possa falar com liberdade."
+  - question: "Como garantir privacidade na terapia online?"
+    answer: "Escolha um local onde você não será interrompido ou ouvido por outras pessoas. Use fones de ouvido se necessário. Do lado do terapeuta, as sessões são realizadas em plataformas seguras, conforme exigências do Conselho Federal de Psicologia."
+  - question: "E se minha internet cair durante a sessão?"
+    answer: "Imprevistos acontecem. O ideal é combinar previamente o que fazer nesses casos — geralmente, reconectar ou reagendar. Não se preocupe: isso faz parte e não compromete o processo."
 references:
   - "American Psychological Association. (2020). Online therapy: Mental health professionals provide tips for working from home and staying mentally healthy."
   - "Conselho Federal de Psicologia. Regulamentação vigente sobre serviços psicológicos mediados por tecnologias da informação e da comunicação."
   - "Rogers, C. R. (2019). Tornar-se pessoa (6a ed.). Martins Fontes. (Obra original publicada em 1961)"
+  - "Conselho Federal de Psicologia. (2018). Resolução CFP nº 11/2018: regulamenta a prestação de serviços psicológicos realizados por meios de tecnologias da informação e da comunicação."
 legacySlug: "terapia-presencial-ou-online-como-escolher"
 ---
 
@@ -61,7 +68,7 @@ A pergunta central não é só "qual parece mais profunda?", mas "em qual format
 </ul>
 
 <p>
-Se a sua dúvida ainda está muito no campo do "será que terapia funciona mesmo?", vale comparar também com calma o que já foi reunido em <a href="/psicoterapia/terapia-online-funciona">terapia online funciona?</a>.
+Se a sua dúvida ainda está muito no campo do "será que terapia funciona mesmo?", vale comparar também com calma o que já foi reunido em <a href="/psicoterapia/terapia-funciona-pesquisa-instagram/">o que a pesquisa diz sobre terapia</a>.
 </p>
 </section>
 
@@ -121,6 +128,35 @@ A terapia online tende a funcionar bem quando:
 <p>
 Nesses casos, entender o enquadre da <a href="/servicos/terapia-online/">terapia online</a> pode ser mais útil do que insistir numa comparação abstrata sobre qual formato seria "mais sério".
 </p>
+</section>
+
+<section>
+<h2>Terapia online funciona?</h2>
+
+<p>Estudos mostram que a psicoterapia online apresenta taxas de eficácia comparáveis à terapia presencial, especialmente no tratamento de transtornos como ansiedade, depressão e estresse. Em alguns casos, pessoas que tinham dificuldade de se abrir presencialmente encontraram na tela um espaço de maior segurança inicial.</p>
+
+<p>O <a href="https://site.cfp.org.br/" target="_blank" rel="noopener">Conselho Federal de Psicologia (CFP)</a> regulamenta a prática da psicoterapia online no Brasil desde 2018, estabelecendo critérios éticos e técnicos para esse tipo de atendimento. Isso não é pouca coisa — significa que há respaldo profissional, cuidado e responsabilidade.</p>
+
+<p>Na Abordagem Centrada na Pessoa, o que sustenta a relação terapêutica não é o espaço físico — é a qualidade da presença, da escuta e da empatia. E isso atravessa a tela sem perder potência.</p>
+
+<p>Seria desonesto dizer que a terapia online é perfeita para todo mundo. Algumas pessoas sentem falta da presença física, do ritual de ir até o consultório, de um espaço que não seja dentro de casa. Outras enfrentam dificuldades técnicas — internet instável, falta de privacidade em casa, desconforto com a tecnologia.</p>
+
+<p>Há também situações clínicas mais complexas que podem exigir presença física ou até mesmo encaminhamento para atendimento multidisciplinar. O que importa é que o formato seja escolhido com cuidado, considerando o que faz sentido para você naquele momento.</p>
+</section>
+
+<section class="box">
+<h3>Antes de começar online, vale se perguntar</h3>
+
+<p>Pergunte a si mesmo:</p>
+
+<ul>
+<li>Tenho um espaço privado e minimamente tranquilo em casa para fazer terapia?</li>
+<li>Consigo lidar com chamadas de vídeo ou posso aprender a lidar?</li>
+<li>Prefiro o conforto e a praticidade do online ou sinto que preciso de um espaço físico diferente do meu cotidiano?</li>
+<li>Estou disposto a experimentar para ver como me sinto?</li>
+</ul>
+
+<p>Não há resposta certa. O que importa é o que funciona para você. E isso pode mudar com o tempo — começar online e depois migrar para o presencial, ou o contrário. O processo é seu.</p>
 </section>
 
 <section>

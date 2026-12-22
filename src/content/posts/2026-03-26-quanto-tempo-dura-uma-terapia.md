@@ -101,7 +101,7 @@ Pode mudar o ritmo, mas não existe uma hierarquia simples do tipo "presencial �
 </p>
 
 <p>
-Se a rotina for apertada, a <a href="/servicos/terapia-online/">terapia online</a> pode facilitar a continuidade. Se você ainda estiver pesando formatos, vale comparar com calma em <a href="/psicoterapia/terapia-online-funciona">o que a prática e a ciência mostram sobre terapia online</a>. Em muitos casos, a melhor escolha é a que cabe na sua vida real sem fragilizar o compromisso com o processo.
+Se a rotina for apertada, a <a href="/servicos/terapia-online/">terapia online</a> pode facilitar a continuidade. Se você ainda estiver pesando formatos, vale comparar com calma em <a href="/psicoterapia/terapia-presencial-ou-online-como-escolher/">o que a prática e a ciência mostram sobre terapia online</a>. Em muitos casos, a melhor escolha é a que cabe na sua vida real sem fragilizar o compromisso com o processo.
 </p>
 </section>
 

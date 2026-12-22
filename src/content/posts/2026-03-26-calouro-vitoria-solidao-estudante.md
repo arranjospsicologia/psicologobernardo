@@ -115,7 +115,7 @@ Porque a vida universitária mistura mudanca de cidade, pressão acadêmica, vid
 </p>
 
 <p>
-Se você ainda está entendendo como procurar ajuda nessa regiao, vale ver também <a href="/psicoterapia/onde-encontrar-psicologo-perto-da-ufes/">onde encontrar psicólogo perto da UFES</a> e a página local principal de <a href="/psicologo-vitoria-es/">atendimento em Vitória</a>.
+Se você ainda está entendendo como procurar ajuda nessa regiao, vale ver também <a href="/psicoterapia/terapia-para-estudantes-ufes-vitoria/">onde encontrar psicólogo perto da UFES</a> e a página local principal de <a href="/psicologo-vitoria-es/">atendimento em Vitória</a>.
 </p>
 </section>
 

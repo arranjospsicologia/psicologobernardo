@@ -64,7 +64,7 @@ Identificar o limite antes do colapso exige uma atenção que vai um pouco contr
 
 Tem um peso específico em se cobrar produtivo, presente, criativo e disponível ao mesmo tempo. E esse peso raramente é nomeado, porque vem embrulhado em coisas que parecem positivas: comprometimento, amor pelo que se faz, cuidado com as pessoas ao redor.
 
-<a href="/saude-mental/obrigacao-estar-bem/">A obrigação de estar bem</a> é uma das formas mais silenciosas de esgotamento. Ela não exige que nada esteja errado. Ela só exige que você continue, que responda, que apareça, que produza — mesmo quando o que você mais precisaria era de um espaço em que ninguém esperasse nada de você.
+<a href="/saude-mental/vida-acelerou-demais/">A obrigação de estar bem</a> é uma das formas mais silenciosas de esgotamento. Ela não exige que nada esteja errado. Ela só exige que você continue, que responda, que apareça, que produza — mesmo quando o que você mais precisaria era de um espaço em que ninguém esperasse nada de você.
 
 E tem algo ainda mais sutil nisso: às vezes a gente até percebe que está no limite, mas não se sente autorizado a parar. Porque comparado com o que outros estão enfrentando, o que eu tenho parece pequeno. Porque eu escolhi estar em todos esses lugares. Porque "não tem nada de grave".
 
@@ -78,7 +78,7 @@ Não "o que eu deveria ter feito". O que foi feito. Mesmo que tenha sido uma ún
 
 Essa forma de contabilidade não é condescendência consigo. É uma recusa à lógica que coloca o valor da energia gasta sempre acima do que foi possível entregar. Quando você começa a se preocupar com tudo aquilo que ficou por fazer, isso respinga em tudo: nos atendimentos, nas relações, nas escolhas. E o estresse que não tem nome começa a procurar saída por qualquer fresta que encontrar.
 
-<a href="/saude-mental/nao-somos-maquinas/">Não somos máquinas.</a> O melhor de uma pessoa humana num dia de esgotamento não é o mesmo que seu melhor num dia de energia. E se o planejamento não levou isso em conta, o problema estava no planejamento.
+Não somos máquinas. O melhor de uma pessoa humana num dia de esgotamento não é o mesmo que seu melhor num dia de energia. E se o planejamento não levou isso em conta, o problema estava no planejamento.
 
 <section class="box">
 

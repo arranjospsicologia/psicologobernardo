@@ -74,12 +74,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://psicologobernardo.com.br/psicologo-vitoria-es/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://psicologobernardo.com.br/psicologo-vitoria-es/psicologo-jardim-da-penha/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
@@ -99,6 +93,12 @@
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/servicos/laudos-psicologicos/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://psicologobernardo.com.br/servicos/psicologo-para-homens/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -135,25 +135,25 @@
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/saude-mental/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/acp/</loc>
-    <lastmod>2026-05-31</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/homens/</loc>
-    <lastmod>2026-03-25</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/psicoterapia/</loc>
-    <lastmod>2026-05-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -224,12 +224,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://psicologobernardo.com.br/psicoterapia/terapia-sem-pauta-autoconhecimento/</loc>
-    <lastmod>2026-04-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://psicologobernardo.com.br/saude-mental/cansaco-que-nao-tem-nome/</loc>
     <lastmod>2026-04-27</lastmod>
     <changefreq>monthly</changefreq>
@@ -290,12 +284,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://psicologobernardo.com.br/psicoterapia/onde-encontrar-psicologo-perto-da-ufes/</loc>
-    <lastmod>2026-03-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://psicologobernardo.com.br/psicoterapia/terapia-de-casal-em-vitoria-quando-procurar/</loc>
     <lastmod>2026-03-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -303,13 +291,13 @@
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/psicoterapia/terapia-presencial-ou-online-como-escolher/</loc>
-    <lastmod>2026-03-26</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/psicoterapia/o-que-falar-na-primeira-sessao-de-terapia/</loc>
-    <lastmod>2026-03-26</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -441,7 +429,7 @@
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/psicoterapia/terapia-para-estudantes-ufes-vitoria/</loc>
-    <lastmod>2026-03-25</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -464,38 +452,14 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://psicologobernardo.com.br/acp/terapia-centrada-pessoa-explicacao/</loc>
-    <lastmod>2026-03-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://psicologobernardo.com.br/saude-mental/estresse-desgaste-emocional/</loc>
     <lastmod>2026-03-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://psicologobernardo.com.br/psicoterapia/terapia-online-funciona/</loc>
-    <lastmod>2026-03-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://psicologobernardo.com.br/saude-mental/obrigacao-estar-bem/</loc>
-    <lastmod>2026-03-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://psicologobernardo.com.br/saude-mental/vida-acelerou-demais/</loc>
-    <lastmod>2026-03-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://psicologobernardo.com.br/saude-mental/nao-somos-maquinas/</loc>
-    <lastmod>2026-03-25</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -531,7 +495,7 @@
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/acp/abordagem-centrada-pessoa/</loc>
-    <lastmod>2026-03-25</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -543,79 +507,61 @@
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/artigos/pagina/2/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/artigos/pagina/3/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/artigos/pagina/4/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/artigos/pagina/5/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/artigos/pagina/6/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/artigos/pagina/7/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://psicologobernardo.com.br/artigos/pagina/8/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/saude-mental/pagina/2/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/saude-mental/pagina/3/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/saude-mental/pagina/4/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://psicologobernardo.com.br/acp/pagina/2/</loc>
-    <lastmod>2026-05-31</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://psicologobernardo.com.br/psicoterapia/pagina/2/</loc>
-    <lastmod>2026-05-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://psicologobernardo.com.br/psicoterapia/pagina/3/</loc>
-    <lastmod>2026-05-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>

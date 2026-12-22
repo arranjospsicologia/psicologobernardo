@@ -14,7 +14,7 @@
 
 ## Páginas principais
 
-- [Home](https://psicologobernardo.com.br/): visão geral do consultório, serviços e demandas atendidas.
+- [Psicólogo em Vitória ES (página inicial)](https://psicologobernardo.com.br/): consultório, serviços, endereço e horários.
 - [Sobre](https://psicologobernardo.com.br/sobre/): trajetória, formação e abordagem.
 - [Contato](https://psicologobernardo.com.br/contato/): formas de agendar (WhatsApp).
 - [Agendar](https://psicologobernardo.com.br/agendar/): agenda online e WhatsApp para marcar a primeira sessão.
@@ -23,6 +23,7 @@
 
 - [Todos os serviços](https://psicologobernardo.com.br/servicos/)
 - [Psicoterapia individual](https://psicologobernardo.com.br/servicos/psicoterapia-individual/)
+- [Psicoterapia para homens em Vitória](https://psicologobernardo.com.br/servicos/psicologo-para-homens/)
 - [Terapia de casal](https://psicologobernardo.com.br/servicos/terapia-de-casal/)
 - [Terapia online](https://psicologobernardo.com.br/servicos/terapia-online/)
 - [Grupos e rodas](https://psicologobernardo.com.br/servicos/grupos-e-rodas/)
@@ -40,7 +41,6 @@
 
 ## Localização
 
-- [Atendimento em Vitória/ES](https://psicologobernardo.com.br/psicologo-vitoria-es/)
 - [Consultório em Jardim da Penha](https://psicologobernardo.com.br/psicologo-vitoria-es/psicologo-jardim-da-penha/)
 
 ## Artigos

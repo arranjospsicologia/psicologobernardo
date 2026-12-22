@@ -1,12 +1,12 @@
 ---
 slug: "terapia-com-ia"
-title: "Terapia com IA: o que muda quando há uma pessoa do outro lado"
-description: "Dá para fazer terapia com o ChatGPT? Um psicólogo que usa IA fala do que ela pode fazer por você e do que só acontece na relação com outra pessoa."
+title: "ChatGPT substitui o psicólogo? O que muda quando há uma pessoa do outro lado"
+description: "Dá para fazer terapia com IA? Um psicólogo que usa IA fala do que ela pode fazer por você e do que só acontece na relação com outra pessoa."
 category: "psicoterapia"
 date: "2026-12-22"
 lastReviewed: "2026-12-22"
 publishedOrder: 0
-readTime: "6 min de leitura"
+readTime: "7 min de leitura"
 image: "/images/blog/terapia-com-ia.webp"
 published: true
 altText: "Ilustração de duas silhuetas próximas, com uma luz entre elas, enquanto balões de conversa se desfazem em pontos ao fundo."
@@ -17,18 +17,19 @@ tags:
   - "Relação Terapêutica"
   - "Abordagem Centrada na Pessoa"
 summaryQuestion: "Dá para fazer terapia com IA?"
-summaryAnswer: "Conversar com uma IA pode ajudar a organizar ideias e até a pensar de outro jeito sobre um problema. Na minha visão, isso ainda não é psicoterapia. Falta alguém que possa ser tocado pelo que você conta e que responda por essa relação. É sendo considerado por outra pessoa que muita gente começa a se considerar também."
+summaryAnswer: "Conversar com uma IA pode ajudar a organizar ideias e até a pensar de outro jeito sobre um problema. Na minha visão, isso ainda não é psicoterapia. Falta uma pessoa ali, que escute você e se importe com o que está ouvindo. Muita gente começa a ter consideração por si mesma quando é considerada por outra pessoa."
 faq:
   - question: "O ChatGPT pode substituir o psicólogo?"
-    answer: "Na minha visão, não. Ele pode ajudar a organizar pensamentos, mas não estabelece uma relação em que alguém é afetado pelo que você conta e responde eticamente por esse cuidado. O Conselho Federal de Psicologia também descreve a psicoterapia como um vínculo entre pessoas."
+    answer: "Na minha visão, não. Ele pode ajudar a organizar pensamentos, mas não é uma pessoa e não tem a responsabilidade ética que um psicólogo tem com quem atende. O Conselho Federal de Psicologia também descreve a psicoterapia como um vínculo entre pessoas."
   - question: "Faz mal desabafar com a IA?"
-    answer: "Não necessariamente. Muita gente sente alívio ao escrever. Vale observar se isso aproxima você do que sente e das outras pessoas ou se está tomando o lugar delas."
+    answer: "Não necessariamente. Muita gente sente alívio ao escrever. Vale observar se você está deixando de falar com outras pessoas por causa disso."
   - question: "Posso contar ao meu psicólogo que converso com a IA?"
-    answer: "Pode. Você também pode levar trechos dessas conversas, se quiser. Elas costumam mostrar o que está ocupando você."
+    answer: "Pode. Você também pode levar trechos dessas conversas, se quiser. Isso pode ajudar a começar a conversa."
   - question: "O que eu escrevo para a IA é sigiloso?"
     answer: "Não existe ali o sigilo profissional que um psicólogo deve a quem atende. O que acontece com as suas mensagens depende das regras e das configurações de cada aplicativo."
 references:
-  - "Heinz, M. V., et al. (2025). Ensaio clínico de um chatbot com IA generativa para saúde mental. NEJM AI. https://doi.org/10.1056/AIoa2400802"
+  - "Bender, E. M., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021). On the dangers of stochastic parrots: Can language models be too big? FAccT '21. https://doi.org/10.1145/3442188.3445922"
+  - "Heinz, M. V., et al. (2025). Randomized trial of a generative AI chatbot for mental health treatment. NEJM AI. https://doi.org/10.1056/AIoa2400802"
   - "Yin, Y., Jia, N., & Wakslak, C. J. (2024). AI can help people feel heard, but an AI label diminishes this impact. PNAS, 121(14), e2319112121. https://doi.org/10.1073/pnas.2319112121"
   - "Conselho Federal de Psicologia. (2025). Psicoterapia é feita com pessoas. https://site.cfp.org.br/psicoterapia-e-feita-com-pessoas/"
   - "Rogers, C. R. Tornar-se pessoa. Martins Fontes. (Obra original publicada em 1961)"
@@ -38,56 +39,66 @@ references:
 Tem gente que abre o ChatGPT de madrugada e escreve ali o que ainda não contou para ninguém. Dá para entender. Ele responde na hora, não se cansa do assunto e não faz cara feia. Se você já fez isso, não vejo motivo para vergonha.
 </p>
 
-Eu uso inteligência artificial para pesquisar nas fontes, mas meu estudo não depende dela. Uso também para cuidar da burocracia do consultório, para me lembrar das tarefas da vida e para criar projetos e sistemas que acho que deveriam existir para tornar minha vida mais fácil. E ensino outros profissionais a trabalhar com ela. Em agosto de 2026, dei uma palestra sobre o que esse interlocutor sem corpo faz a gente repensar na [Abordagem Centrada na Pessoa](/acp/abordagem-centrada-pessoa/), que é como eu trabalho. Escrevo, portanto, como alguém que gosta da ferramenta e continua com uma pergunta: o que acontece numa terapia que não acontece ali?
+Eu uso inteligência artificial para pesquisar nas fontes, mas meu estudo não depende dela. Uso também para cuidar da burocracia do consultório, para me lembrar das tarefas da vida e para criar projetos e sistemas que acho que deveriam existir para tornar minha vida mais fácil. E ensino outros profissionais a trabalhar com ela. Em agosto de 2026, dei uma palestra sobre o que esse interlocutor sem corpo faz a gente repensar na [Abordagem Centrada na Pessoa](/acp/abordagem-centrada-pessoa/), que é como eu trabalho. Gosto da ferramenta. Mesmo assim, me pergunto o que acontece na terapia que não acontece ali.
 
 ## O que uma conversa com a IA pode fazer por você
 
-Pôr em palavras já muda alguma coisa. Você começa escrevendo que está irritado com alguém e, três frases depois, percebe que era mágoa. A IA devolve aquilo de outra forma, sugere um ângulo que você não tinha visto, e a situação pode ficar mais clara. É uma mudança no modo de pensar, e ela tem valor.
+Escrever já ajuda. Às vezes você começa falando de uma irritação com alguém e percebe, no meio, que ficou magoado. A IA responde de outra forma, sugere um ângulo que você não tinha visto, e a situação pode ficar mais clara. É uma mudança no modo de pensar, e isso tem valor.
 
-As pesquisas também não autorizam desprezo. Um [ensaio clínico publicado em 2025](https://www.eurekalert.org/news-releases/1078233) acompanhou 210 pessoas com depressão, ansiedade generalizada ou risco de transtorno alimentar. Quem teve acesso a um chatbot criado para esse fim relatou, em média, melhora dos sintomas depois de oito semanas. Os participantes chegaram a descrever um vínculo comparável ao que pacientes relatam com terapeutas.
+Há pesquisas sobre isso. Um [ensaio clínico publicado em 2025](https://www.nicholasjacobson.com/publication/heinz-mackin-trudeau-bhattacharya-wang-et-al-2025/) acompanhou 210 adultos com sintomas de depressão ou de ansiedade generalizada, ou com risco alto de transtorno alimentar. Quem usou um chatbot criado para esse fim teve mais melhora dos sintomas do que quem não usou. A comparação, porém, foi com pessoas em lista de espera, e não com um grupo atendido por psicólogos. O estudo mostra que a ferramenta ajudou mais do que esperar, naquele grupo. Não mostra que ela equivale a um psicólogo.
 
-Era uma ferramenta desenvolvida por pesquisadores, com uma equipe acompanhando as conversas, o que é bem diferente de abrir um chat comum no celular. O próprio autor principal do estudo diz que nenhuma IA generativa está pronta para funcionar sozinha em saúde mental.
+Além disso, era uma ferramenta feita por pesquisadores, com uma equipe acompanhando as conversas, bem diferente de abrir um chat comum no celular. O próprio autor principal diz que [nenhuma IA generativa está pronta para funcionar sozinha](https://www.eurekalert.org/news-releases/1078233) em saúde mental.
 
 ## Por que a gente se sente ouvido por uma máquina?
 
-Em [outro estudo, de 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10998586/), as pessoas descreviam uma situação que estavam vivendo e recebiam uma resposta curta. As respostas escritas por IA fizeram com que elas se sentissem mais ouvidas do que as escritas por desconhecidos. Só que, quando ficavam sabendo que a mensagem tinha vindo de uma IA, sentiam-se menos ouvidas.
+É nisso que a IA mais brilha: ela é uma ferramenta de fazer conexões. Um [artigo de 2021](https://doi.org/10.1145/3442188.3445922) chamou esse tipo de modelo de papagaio estocástico, porque ele junta pedaços de linguagem conforme a probabilidade de aparecerem juntos, sem referência ao que significam. Ainda assim, é uma ferramenta potente. Ela avalia estatisticamente o contexto que você deu e propõe palavras que podem ajudar na reflexão.
 
-Eu leio esse resultado assim: as palavras importam, e também importa quem está dizendo. A IA aprendeu, com uma quantidade enorme de textos humanos, como soa uma resposta compreensiva. Ela simula bem. Mas não há ali um corpo que se emociona, nem alguém que se lembre de você no meio da semana.
+São palavras que você conhece, que ressoam com você, e isso também permite que a experiência se estabeleça e se acomode. É como ler um horóscopo ou um tarô sem tomar aquilo como algo que você precise ser ou viver. Serve apenas para que você pense sobre algum assunto. Trago a comparação só por esse jeito de usar as palavras: horóscopo e tarô não são técnicas da psicologia, nem uma recomendação minha.
+
+Em [um estudo de 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10998586/), as pessoas descreviam uma situação que estavam vivendo e recebiam uma única resposta curta. As respostas escritas por IA fizeram com que elas se sentissem mais ouvidas do que as escritas por desconhecidos sem treinamento, pela internet. O estudo não comparou a IA com amigos nem com psicólogos. E, quando as pessoas ficavam sabendo que a mensagem tinha vindo de uma IA, sentiam-se menos ouvidas.
+
+Para mim, isso mostra que faz diferença saber quem está falando com a gente. A IA não se emociona com o que você conta, nem fica pensando em você durante a semana.
+
+A IA também tem limitações que vêm do material com que foi treinada. O mesmo artigo de 2021 aponta que os textos da internet usados para treinar esses modelos trazem mais a voz de pessoas jovens e de países ricos, em espaços onde os homens costumam ser maioria. Visões racistas e machistas também aparecem ali em excesso. Se a sua vida não se parece com a de quem mais escreveu na internet, a resposta pode parecer boa e não ter muito a ver com você. Há grupos trabalhando para mudar isso. No Brasil, um deles é o [AqualtuneLab](https://catracalivre.com.br/causando/por-uma-inteligencia-artificial-antirracista-conheca-o-trabalho-do-aqualtune-lab/), que discute os efeitos da IA na vida da população negra e propõe caminhos para as leis.
+
+## A terapia serve para resolver problemas?
+
+Dentro da psicologia, discutimos um movimento que é do mundo todo: a pressa de resolver. Ele chega também à terapia, como a expectativa de um profissional que resolva problemas. Só que a psicoterapia [é sobre autonomia](/psicoterapia/terapia-sem-respostas-prontas/). Vejo um paradoxo nisso. Muita gente espera da terapia uma solução rápida, e o que a IA oferece é justamente a sensação de ser escutado sem julgamento. Ela também pode dar conselhos diretos. Mas essa escuta ela só consegue simular.
 
 ## O que muda quando há uma pessoa do outro lado?
 
-Quando você conta algo difícil para alguém, repara no rosto. Percebe se a pessoa se ajeitou na cadeira, se quis mudar de assunto. Existe um risco nisso, porque ela poderia julgar ou se afastar. Quando ela continua ali, interessada, isso diz alguma coisa que uma frase bem escrita não consegue dizer sozinha.
+Quando você conta algo difícil para alguém, presta atenção em como a pessoa reage. Ela poderia julgar você ou mudar de assunto. Se ela continua interessada, você percebe que pode falar daquilo com alguém.
 
-Do lado de quem escuta também há risco. Carl Rogers escreveu:
+Quem escuta também pode mudar com o que ouve. Carl Rogers escreveu:
 
 <blockquote>
 <p>“Se me permito realmente compreender uma outra pessoa, é possível que essa compreensão acarrete uma alteração em mim.” Carl Rogers, em Tornar-se pessoa, capítulo 1</p>
 </blockquote>
 
-O que você me conta pode me surpreender ou me comover. Também posso não entender, e aí digo que não entendi e a gente procura junto outra vez. A IA consegue escrever "eu entendo você" sem que nada esteja em jogo para ela. Isso não depende de estarmos na mesma sala: na [terapia online](/servicos/terapia-online/), continua havendo uma pessoa do outro lado da tela.
+Quando escuto alguém, posso me surpreender ou me comover. Também posso não entender, e aí eu digo isso e a gente conversa até eu entender melhor. A IA consegue escrever “eu entendo você”, sendo que ela nem é capaz de entender alguma coisa, só de processar os dados. E não é preciso estar na mesma sala: na [terapia online](/servicos/terapia-online/) também há uma pessoa escutando você.
 
 ## Precisar caber onde não se cabe
 
-Penso que toda terapia passa, de algum modo, por precisar caber onde não se cabe. Pode ser o homem que aprendeu que [não podia depender de ninguém](/homens/preco-psiquico-nunca-depender-ninguem/) e passa a vida cumprindo um papel que nem parece dele. Pode ser a filha que resolve tudo na família e já não sabe dizer quando está cansada. Depois de muito tempo nesse esforço, a pessoa deixa de perceber o que sente, ou percebe e trata aquilo como defeito.
+Penso que toda terapia passa, de algum modo, por precisar caber onde não se cabe. Pode ser o homem que aprendeu que [não podia depender de ninguém](/homens/preco-psiquico-nunca-depender-ninguem/) e passa a vida cumprindo um papel que nem parece dele. Pode ser a filha que resolve tudo na família e já não sabe dizer quando está cansada. Com o tempo, a pessoa pode deixar de perceber o que sente, ou achar que o que sente está errado.
 
-O caminho que conheço passa por aceitar as próprias sensações e ter consideração pela própria pessoa. É isso que me permite sentir e decidir como quero ser, dentro das condições que o ambiente me dá. Posso, inclusive, querer corresponder ao que esperam de mim. Só que agora sabendo que é uma vontade minha.
+O caminho que conheço passa por aceitar as próprias sensações e ter consideração pela própria pessoa. É isso que me permite sentir e decidir como quero ser, dentro das condições que o ambiente me dá. Posso, inclusive, querer corresponder ao que esperam de mim. Mas aí eu sei que é uma vontade minha.
 
-E de onde vem essa consideração? Muitos de nós aprendemos, convivendo com outras pessoas, que só havia lugar quando a gente correspondia. Acredito que é também convivendo que se descobre outra coisa. Entender ajuda, mas dá para explicar direitinho de onde vem a própria cobrança e [continuar se cobrando do mesmo jeito](/saude-mental/intelectualizar-nao-sentir/).
+Muitos de nós aprendemos, na convivência com outras pessoas, que só seríamos aceitos se correspondêssemos ao que esperavam. Por isso penso que a consideração por si mesmo também se aprende na convivência. Entender ajuda, mas dá para saber explicar de onde vem a própria cobrança e [continuar se cobrando do mesmo jeito](/saude-mental/intelectualizar-nao-sentir/).
 
-Quando alguém me leva a sério de verdade, e isso se repete, eu começo a me tratar de outra maneira. A mudança na relação comigo nasce, em boa parte, de uma relação com o outro. Essa consideração humana genuína é justamente o que a IA não entrega, e não acredito que venha a entregar. Digo isso como psicólogo, a partir do modo como entendo a terapia. Nenhuma pesquisa encerrou essa questão.
+A IA pode causar mudanças cognitivas, no modo de pensar. Já a mudança na relação comigo mesmo também nasce de uma relação. Essa consideração humana genuína é justamente o que a IA não entrega, e não acredito que venha a entregar. Essa é a minha visão como psicólogo, e as pesquisas ainda não encerraram essa questão.
 
 ## Então preciso parar de desabafar com a IA?
 
-Não precisa. Ela pode servir como um caderno que responde. Alguns cuidados ajudam:
+Não precisa. Ela pode ajudar você a pensar sobre alguma coisa. Só recomendo alguns cuidados:
 
 - **Lembre que ela só conhece o seu lado.** A IA costuma acompanhar o tom de quem escreve. Se você conta uma briga, ela responde à sua versão da briga.
-- **Cuide do que você expõe.** Um psicólogo tem dever de sigilo. Um aplicativo de conversa tem termos de uso. Evite nomes e dados que identifiquem você ou outras pessoas.
+- **Cuide do que você expõe.** O psicólogo é obrigado a guardar sigilo, e o aplicativo não tem essa mesma obrigação. Evite nomes e dados que identifiquem você ou outras pessoas.
 - **Não decida sozinho sobre diagnóstico ou remédio** com base numa resposta. Leve a dúvida a um profissional.
-- **Repare se ela virou o único lugar** em que você fala de si. Se virou, talvez valha contar um pedaço disso a alguém de confiança.
+- **Repare se ela virou o único lugar** em que você fala de si. Se virou, talvez seja bom conversar também com alguém de confiança.
 
-Se você já faz terapia, pode levar essas conversas para a sessão. Às vezes, o que você teve coragem de escrever ali é um bom começo.
+Se você já faz terapia, pode levar essas conversas para a sessão. Pode ser um jeito de começar o assunto.
 
-Em um momento de crise, ou se surgirem pensamentos de tirar a própria vida, procure uma pessoa. O CVV atende de graça pelo telefone 188, a qualquer hora. Em emergência, ligue para o SAMU, no 192.
+Em um momento de crise, ou se surgirem pensamentos de tirar a própria vida, procure uma pessoa. O CVV atende de graça pelo telefone 188, a qualquer hora. Se houver risco imediato, ligue para o SAMU, no 192, ou vá a um pronto-socorro.
 
 ## Como eu uso IA no meu trabalho
 

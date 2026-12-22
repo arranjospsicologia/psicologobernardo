@@ -91,7 +91,7 @@ Nem sempre dá para controlar o entorno. Por isso, costuma ser mais útil pensar
 </ul>
 
 <p>
-Se a rotina do bairro tem pesado em vários aspectos da vida, não apenas no sono, pode ajudar ler também <a href="/saude-mental/onde-cuidar-saude-mental-jardim-da-penha/">onde cuidar da saúde mental em Jardim da Penha</a> e <a href="/psicoterapia/por-que-escolher-um-psicologo-em-jardim-da-penha/">por que a logística real influencia tanto a continuidade do cuidado</a>.
+Se a rotina do bairro tem pesado em vários aspectos da vida, não apenas no sono, pode ajudar ler também <a href="/saude-mental/onde-cuidar-saude-mental-jardim-da-penha/">onde cuidar da saúde mental em Jardim da Penha</a> e <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">como funciona o atendimento no consultório em Jardim da Penha</a>.
 </p>
 </section>
 

@@ -118,9 +118,9 @@
     <div class="container">
         <h1>Psicólogo para homens em Vitória</h1>
         <p class="hero-subtitle">
-            Às vezes passa muito tempo sem que ninguém pergunte como você está. Ou perguntam, e você
-            responde que está tudo bem porque não sabe por onde começar. Aqui há tempo para essa
-            conversa.
+            Dar conta de tudo e não deixar ninguém ver que algo pesa. Muitos homens passam anos
+            performando um papel que não pertence a eles. Aqui você pode falar sem precisar sustentar
+            esse papel.
         </p>
         <div class="service-hero-actions">
             <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
@@ -152,6 +152,18 @@
 <!-- Conteúdo -->
 <Section variant="white">
     <article class="service-content service-content--links">
+        <h2>Performar algo que não é seu</h2>
+        <p>
+            Em geral, a terapia dos homens passa por isto: precisar performar algo que não pertence a
+            si mesmo. Pode ser o forte da casa, o que nunca se abala, o que está sempre disposto.
+            Muitos aprenderam cedo que homem é assim e seguem no papel mesmo quando ele já não serve.
+        </p>
+        <p>
+            Com o tempo, fica difícil separar o que você quer do que faz porque esperam de você. Na
+            terapia, dá para olhar para essa diferença com calma. Eu não parto de uma ideia pronta de
+            homem. Parto do que você me conta.
+        </p>
+
         <h2>O que alguns homens trazem para a terapia</h2>
         <p>
             Cada homem chega com a própria história. Estes são alguns assuntos que aparecem, e o seu
@@ -200,11 +212,6 @@
 
         <h2>Você não precisa chegar sabendo falar de sentimentos</h2>
         <p>
-            Muitos homens aprenderam cedo a resolver tudo por conta própria e a guardar o que sentem.
-            Outros não se reconhecem nessa história. Eu não parto de uma ideia pronta de homem. Parto
-            do que você me conta.
-        </p>
-        <p>
             Dá para começar por um fato: uma discussão, uma noite sem dormir, uma mensagem que você
             não respondeu. Se não vier palavra nenhuma, também tudo bem. Vamos no seu ritmo.
         </p>
@@ -221,7 +228,8 @@
 
         <h2 id="vida-sexual">Quando o assunto é a vida sexual</h2>
         <p>
-            Muitos homens procuram terapia depois de brochar. Outros vêm por causa da ejaculação
+            No sexo, a cobrança por desempenho também pesa. Muitos homens procuram terapia depois de
+            brochar. Outros vêm por causa da ejaculação
             precoce, da falta de desejo ou de um desejo que parece ocupar espaço demais. Alguns contam
             isso na primeira mensagem, e outros só depois de algumas sessões. Você escolhe quando falar.
         </p>
@@ -232,8 +240,8 @@
             pela outra.
         </p>
         <p>
-            Aqui, conversamos sobre o que você vive nesses momentos: a cobrança para dar conta, o medo
-            de que aconteça de novo, o silêncio que fica com a outra pessoa. Não prometo que a terapia
+            Aqui, conversamos sobre o que você vive nesses momentos: o medo de que aconteça de novo, a
+            sensação de precisar provar alguma coisa, o silêncio que fica com a outra pessoa. Não prometo que a terapia
             resolva a dificuldade. Posso oferecer um lugar onde dá para falar disso a sério, sem
             precisar fazer piada.
         </p>

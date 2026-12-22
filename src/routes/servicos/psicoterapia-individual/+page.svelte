@@ -115,9 +115,9 @@
     <div class="container">
         <h1>Psicoterapia Individual em Vitória</h1>
         <p class="hero-subtitle">
-            Talvez você esteja dando conta de tudo por fora, com um cansaço grande por dentro.
-            Ou algo mudou e ficou difícil seguir como antes. A psicoterapia é um tempo semanal
-            para olhar para isso com alguém ao lado.
+            Talvez você esteja cansado de precisar caber onde não cabe. Pode ser em uma relação, no
+            trabalho ou na ideia que os outros fazem de você. A psicoterapia é um tempo semanal para
+            olhar para isso com alguém ao lado.
         </p>
         <div class="service-hero-actions">
             <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
@@ -189,6 +189,18 @@
             <a href="/experiencia/burnout/">burnout</a> ou
             <a href="/experiencia/autoestima/">autoestima</a>. Você não precisa saber dar um nome
             ao que sente para começar.
+        </p>
+
+        <h2>Precisar caber onde não cabe</h2>
+        <p>
+            Para mim, toda terapia tem algo disso. A pessoa se ajusta ao que esperam dela, deixa de
+            lado o que sente e, um dia, já não sabe bem o que quer.
+        </p>
+        <p>
+            O caminho que proponho começa por aceitar as suas próprias sensações e levar a sério a
+            pessoa que você é. É a partir daí que você pode sentir e decidir como quer ser, dentro das
+            condições da sua vida. Isso inclui a sua vontade de corresponder aos outros. Ela também é
+            sua, e cabe na conversa.
         </p>
 
         <h2>Como começamos</h2>

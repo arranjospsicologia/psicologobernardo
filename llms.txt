@@ -17,7 +17,7 @@
 - [Home](https://psicologobernardo.com.br/): visão geral do consultório, serviços e demandas atendidas.
 - [Sobre](https://psicologobernardo.com.br/sobre/): trajetória, formação e abordagem.
 - [Contato](https://psicologobernardo.com.br/contato/): formas de agendar (WhatsApp).
-- [Agendar](https://psicologobernardo.com.br/agendar/): primeira conversa sem compromisso.
+- [Agendar](https://psicologobernardo.com.br/agendar/): agenda online e WhatsApp para marcar a primeira sessão.
 
 ## Serviços
 

@@ -1,6 +1,6 @@
 <script lang="ts">
     import { entityNodes, vitoriaCity } from "$lib/seo/entities";
-    import { Section, Button, Breadcrumb, SEO, TrustPanel, buildWhatsAppUrl, schemaIds, siteProfile } from "$lib";
+    import { Section, Button, Breadcrumb, SEO, TrustPanel, buildWhatsAppUrl, whatsappMessages, schemaIds, siteProfile } from "$lib";
     import { Phone, ChevronDown } from "lucide-svelte";
 
     // Dynamic import to prevent CSS from being bundled in shared chunks
@@ -115,7 +115,7 @@
         </p>
         <div class="service-hero-actions">
             <Button
-                href={buildWhatsAppUrl("Olá, gostaria de agendar uma primeira conversa sobre terapia de casal.")}
+                href={buildWhatsAppUrl(whatsappMessages.couple)}
                 variant="primary"
             >
                 <Phone size={20} />
@@ -145,10 +145,10 @@
 <!-- TrustPanel -->
 <Section variant="white">
     <TrustPanel
-        title="O que precisa estar claro nesta etapa"
-        intro="Informações objetivas para reduzir hesitação e mostrar como o trabalho acontece no dia a dia."
-        primaryHref={buildWhatsAppUrl("Olá, gostaria de agendar uma primeira conversa sobre terapia de casal.")}
-        primaryLabel="Agendar conversa inicial"
+        title="O que vale saber antes de começar"
+        intro="Como acontecem as sessões de casal no dia a dia."
+        primaryHref={buildWhatsAppUrl(whatsappMessages.couple)}
+        primaryLabel="Agendar primeira sessão"
         secondaryHref="/agendar/"
         secondaryLabel="Ver agenda online"
         sessionLabel={`Sessões de ${siteProfile.sessionMinutes.couple} minutos para encontros de casal`}
@@ -213,14 +213,13 @@
 
         <!-- Mid-CTA -->
         <div class="mid-cta-box">
-            <h3>Se um dos dois ainda está em dúvida, isso não impede a primeira conversa.</h3>
+            <h3>Se um dos dois ainda está em dúvida, isso não impede a primeira sessão.</h3>
             <p>
-                O primeiro passo pode ser uma mensagem curta descrevendo o momento da relação. A ideia é
-                avaliar se a terapia de casal é o melhor caminho agora, sem promessas artificiais.
+                Na primeira sessão conversamos sobre o momento da relação e vemos juntos se a terapia de casal é o melhor caminho agora.
             </p>
             <div class="mid-cta-actions">
                 <Button
-                    href={buildWhatsAppUrl("Olá, gostaria de entender se a terapia de casal faz sentido para nós agora.")}
+                    href={buildWhatsAppUrl(whatsappMessages.couple)}
                     variant="primary"
                 >
                     Tirar dúvidas
@@ -280,10 +279,9 @@
 <!-- CTA Box -->
 <Section variant="white">
     <div class="cta-box">
-        <h3>Agende uma primeira conversa</h3>
+        <h3>Agendem a primeira sessão</h3>
         <p>
-            Se vocês quiserem, podem me escrever resumindo o momento da relação. A partir daí, alinhamos se este é
-            o melhor formato para vocês neste momento.
+            Basta me escreverem. Combinamos o horário e conversamos com calma no nosso encontro.
         </p>
         <div class="widget-container">
             {#await LazyDoctoraliaWidgetPromise then module}
@@ -299,7 +297,7 @@
         </div>
         <p>Ou falem comigo diretamente pelo WhatsApp:</p>
         <Button
-            href={buildWhatsAppUrl("Olá, gostaria de agendar uma primeira conversa sobre terapia de casal.")}
+            href={buildWhatsAppUrl(whatsappMessages.couple)}
             variant="primary"
         >
             <Phone size={20} />
@@ -355,10 +353,10 @@
     <div class="cta-content">
         <h2>Quando fizer sentido, o primeiro passo pode ser simples</h2>
         <p>
-            Uma mensagem curta já basta para começarmos a entender o momento da relação.
+            Basta me escreverem. Combinamos o horário e conversamos com calma no nosso encontro.
         </p>
         <Button
-            href={buildWhatsAppUrl("Olá, gostaria de agendar uma primeira conversa sobre terapia de casal.")}
+            href={buildWhatsAppUrl(whatsappMessages.couple)}
             variant="secondary"
             size="lg"
         >

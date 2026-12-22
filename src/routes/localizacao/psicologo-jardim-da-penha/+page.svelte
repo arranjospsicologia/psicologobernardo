@@ -437,8 +437,8 @@
                 horário
             </li>
             <li>
-                <strong>Primeira conversa</strong> sem compromisso de continuidade — é um momento
-                para nos conhecermos
+                <strong>Primeira sessão</strong>, para nos conhecermos e vermos juntos se faz
+                sentido continuar
             </li>
         </ol>
         <p>

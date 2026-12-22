@@ -44,7 +44,7 @@ export const STATIC_PAGE_LASTMOD: Record<string, string> = {
     "/contato": "2026-12-22",
     "/agendar": "2026-12-22",
 
-    "/servicos": "2026-03-29",
+    "/servicos": "2026-12-22",
     "/servicos/psicoterapia-individual": "2026-12-22",
     "/servicos/terapia-de-casal": "2026-12-22",
     "/servicos/terapia-online": "2026-12-22",
@@ -52,17 +52,17 @@ export const STATIC_PAGE_LASTMOD: Record<string, string> = {
     "/servicos/laudos-psicologicos": "2026-12-22",
     "/servicos/supervisao-profissional": "2026-12-22",
 
-    "/experiencia": "2026-03-29",
-    "/experiencia/ansiedade": "2026-04-05",
+    "/experiencia": "2026-12-22",
+    "/experiencia/ansiedade": "2026-12-22",
     "/experiencia/depressao": "2026-12-22",
     "/experiencia/burnout": "2026-12-22",
-    "/experiencia/relacionamento": "2026-04-05",
+    "/experiencia/relacionamento": "2026-12-22",
     "/experiencia/autoestima": "2026-12-22",
 
     "/psicologo-vitoria-es": "2026-12-22",
     "/psicologo-vitoria-es/psicologo-jardim-da-penha": "2026-12-22",
 
-    "/artigos": "2026-12-15",
+    "/artigos": "2026-12-22",
 
     "/politica-editorial": "2026-12-22",
 };

@@ -1,6 +1,6 @@
 <script lang="ts">
     import { entityNodes, vitoriaCity } from "$lib/seo/entities";
-    import { Section, Button, Breadcrumb, SEO, TrustPanel, buildWhatsAppUrl, schemaIds, siteProfile } from "$lib";
+    import { Section, Button, Breadcrumb, SEO, TrustPanel, buildWhatsAppUrl, whatsappMessages, schemaIds, siteProfile } from "$lib";
     import {
         Phone,
         ChevronDown,
@@ -129,7 +129,7 @@
         </p>
         <div class="service-hero-actions">
             <Button
-                href={buildWhatsAppUrl("Olá, gostaria de agendar uma primeira conversa sobre terapia online.")}
+                href={buildWhatsAppUrl(whatsappMessages.online)}
                 variant="primary"
             >
                 <Phone size={20} />
@@ -163,8 +163,8 @@
     <TrustPanel
         title="O que esperar do seu consultório online"
         intro="A modalidade é regulamentada pelo Conselho Federal de Psicologia. As sessões acontecem por vídeo, com o mesmo cuidado ético do atendimento presencial."
-        primaryHref={buildWhatsAppUrl("Olá, gostaria de entender como funciona a terapia online para mim.")}
-        primaryLabel="Agendar primeira conversa"
+        primaryHref={buildWhatsAppUrl(whatsappMessages.online)}
+        primaryLabel="Agendar primeira sessão"
         secondaryHref="/agendar/"
         secondaryLabel="Ver agenda online"
     />
@@ -251,11 +251,11 @@
             <h3>A dúvida de muitos é: "conseguirei criar vínculo por vídeo?"</h3>
             <p>
                 A experiência clínica mostra que o vínculo se constrói na qualidade da escuta e da aceitação, 
-                o que atravessa a tela com facilidade. Se quiser testar, podemos agendar uma conversa inicial.
+                o que atravessa a tela com facilidade. Se quiser experimentar, marcamos uma primeira sessão.
             </p>
             <div class="mid-cta-actions">
                 <Button
-                    href={buildWhatsAppUrl("Olá, gostaria de testar se a terapia online funciona para mim.")}
+                    href={buildWhatsAppUrl(whatsappMessages.online)}
                     variant="primary"
                 >
                     Falar agora
@@ -330,7 +330,7 @@
         </div>
         <p>Ou fale comigo diretamente agora:</p>
         <Button
-            href={buildWhatsAppUrl("Olá, gostaria de agendar terapia online.")}
+            href={buildWhatsAppUrl(whatsappMessages.online)}
             variant="primary"
         >
             <Phone size={20} />
@@ -398,15 +398,15 @@
 <!-- CTA Final -->
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Pronto para começar sua jornada online?</h2>
-        <p>Basta um clique para agendarmos a sua primeira sessão.</p>
+        <h2>Quando quiser começar</h2>
+        <p>Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.</p>
         <Button
-            href={buildWhatsAppUrl("Olá, gostaria de agendar terapia online.")}
+            href={buildWhatsAppUrl(whatsappMessages.online)}
             variant="secondary"
             size="lg"
         >
             <Phone size={20} />
-            Agendar Agora
+            Falar no WhatsApp
         </Button>
     </div>
 </Section>

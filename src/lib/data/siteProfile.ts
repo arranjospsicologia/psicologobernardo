@@ -120,6 +120,20 @@ export const siteSameAs = [
     siteProfile.externalLinks.googleMapsPlace,
 ] as const;
 
+/** Mensagens já preenchidas nos botões de WhatsApp. Não citam a demanda da pessoa. */
+export const whatsappMessages = {
+    default:
+        "Olá, Bernardo. Vi seu site e gostaria de saber sobre horários para psicoterapia.",
+    couple:
+        "Olá, Bernardo. Vi seu site e gostaria de saber sobre horários para terapia de casal.",
+    online:
+        "Olá, Bernardo. Vi seu site e gostaria de saber sobre horários para terapia online.",
+    supervision: "Olá, Bernardo. Vi seu site e gostaria de saber sobre a supervisão.",
+    groups: "Olá, Bernardo. Vi seu site e gostaria de saber sobre os grupos.",
+    reports:
+        "Olá, Bernardo. Vi seu site e gostaria de saber sobre laudos psicológicos.",
+} as const;
+
 export function buildWhatsAppUrl(text: string) {
     return `https://wa.me/${siteProfile.whatsappNumber}?text=${encodeURIComponent(text)}`;
 }

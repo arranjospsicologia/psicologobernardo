@@ -1,6 +1,6 @@
 <script lang="ts">
     import { entityNodes } from "$lib/seo/entities";
-    import { Section, Button, Breadcrumb, SEO, buildWhatsAppUrl, schemaIds } from "$lib";
+    import { Section, Button, Breadcrumb, SEO, buildWhatsAppUrl, whatsappMessages, schemaIds } from "$lib";
     import { Phone, ChevronDown } from "lucide-svelte";
 
     let faqItems = $state([
@@ -120,12 +120,12 @@
         </p>
         <div class="hero-buttons">
             <Button
-                href={buildWhatsAppUrl("Olá, gostaria de agendar uma primeira conversa sobre relacionamentos.")}
+                href={buildWhatsAppUrl(whatsappMessages.default)}
                 variant="primary"
                 size="lg"
             >
                 <Phone size={20} />
-                Agendar primeira conversa
+                Agendar primeira sessão
             </Button>
             <Button href="/servicos/terapia-de-casal/" variant="outline" size="lg">
                 Ver terapia de casal
@@ -254,11 +254,10 @@
     <div class="cta-box">
         <h3>Se você sente que é hora de cuidar disso</h3>
         <p>
-            Escreva em poucas linhas o que está vivendo. Respondo com calma
-            e sem compromisso de continuidade.
+            Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.
         </p>
         <Button
-            href={buildWhatsAppUrl("Olá, gostaria de agendar uma consulta")}
+            href={buildWhatsAppUrl(whatsappMessages.default)}
             variant="primary"
         >
             <Phone size={20} />
@@ -327,11 +326,10 @@
     <div class="cta-content">
         <h2>Quando fizer sentido, o primeiro passo pode ser simples</h2>
         <p>
-            Você pode escrever em poucas linhas o que está vivendo. A partir daí,
-            alinhamos o formato mais adequado, presencial em Vitória ou online.
+            Basta me escrever. Combinamos o horário e o formato, presencial em Vitória ou online.
         </p>
         <Button
-            href={buildWhatsAppUrl("Olá, gostaria de agendar uma primeira conversa sobre relacionamentos.")}
+            href={buildWhatsAppUrl(whatsappMessages.default)}
             variant="secondary"
             size="lg"
         >

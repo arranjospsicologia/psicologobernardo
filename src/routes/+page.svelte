@@ -5,9 +5,9 @@
 		Section,
 		Card,
 		ImageCarousel,
-		JourneyShortcuts,
 		SEO,
 		buildWhatsAppUrl,
+		whatsappMessages,
 		getFullStreetAddress,
 		schemaIds,
 		siteProfile,
@@ -27,6 +27,7 @@
 		HeartPulse,
 		UsersRound,
 		SmilePlus,
+		Signpost,
 	} from "lucide-svelte";
 	import { onMount } from "svelte";
 
@@ -44,13 +45,26 @@
 		"/experiencia/burnout/": Flame,
 		"/experiencia/relacionamento/": UsersRound,
 		"/experiencia/autoestima/": SmilePlus,
+		"/servicos/psicoterapia-individual/#decisoes": Signpost,
 	} as const;
+
+	// Temas da home: os três mais frequentes no consultório vêm primeiro.
+	const homeThemes = [
+		...experienceNavItems.slice(0, 2),
+		{
+			name: "Decisões difíceis",
+			href: "/servicos/psicoterapia-individual/#decisoes",
+			description:
+				"Quando uma mudança grande se aproxima e traz incerteza e medo.",
+		},
+		...experienceNavItems.slice(2),
+	];
 
 	// FAQ da home — mantém dúvidas recorrentes também no schema FAQPage
 	const faqEntries = [
 		{
 			question: "Como funciona a primeira sessão?",
-			answer: "A primeira conversa já é uma sessão de terapia. Você pode trazer o que está vivendo com liberdade, ser acolhido com atenção, e ao final avaliamos juntos se faz sentido continuar.",
+			answer: "A primeira sessão já é um encontro de terapia. Você conta o que quiser contar, no seu tempo, e no fim vemos juntos se faz sentido continuar.",
 		},
 		{
 			question: "Como funciona a terapia pela Abordagem Centrada na Pessoa?",
@@ -66,7 +80,7 @@
 		},
 		{
 			question: "Como agendar uma consulta?",
-			answer: "Você pode conversar diretamente comigo pelo WhatsApp. Basta clicar no botão \"Agendar primeira conversa\" ou \"Falar no WhatsApp\". Um resumo breve do que você está vivendo já é suficiente.",
+			answer: "Basta me escrever pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão. Se preferir, você também pode escolher um horário na agenda online.",
 		},
 	];
 
@@ -240,20 +254,14 @@
 				class="hero-description animate-fade-in-up"
 				style="--delay: 0.3s"
 			>
-				Psicoterapia individual presencial em <strong
-					><a
-						href="/psicologo-vitoria-es/psicologo-jardim-da-penha/"
-						class="text-primary-hover">Jardim da Penha</a
-					>,
-					<a
-						href="/psicologo-vitoria-es/"
-						class="text-primary-hover">Vitória ES</a
-					></strong
-				> ou online. Escuta acolhedora, sem pressa. O primeiro passo é uma conversa.
+				Psicoterapia para adultos em
+				<a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">Jardim da Penha</a>, em
+				frente à UFES, e online. Um espaço para conversar sobre relacionamentos, ansiedade e
+				decisões que trazem incerteza e medo.
 			</p>
 			<div class="hero-buttons animate-fade-in-up" style="--delay: 0.4s">
 				<Button
-					href={buildWhatsAppUrl("Olá, vi seu site e gostaria de agendar uma primeira conversa.")}
+					href={buildWhatsAppUrl(whatsappMessages.default)}
 					variant="primary"
 					size="lg"
 				>
@@ -261,20 +269,10 @@
 					Falar pelo WhatsApp
 				</Button>
 			</div>
-			<ul class="quick-facts animate-fade-in-up" style="--delay: 0.5s">
-				<li>
-					<MapPin size={14} strokeWidth={2} aria-hidden="true" />
-					<span>Jardim da Penha, em frente à UFES</span>
-				</li>
-				<li>
-					<span class="quick-facts__crp" aria-hidden="true">CRP</span>
-					<span>{siteProfile.crp}</span>
-				</li>
-				<li>
-					<Video size={14} strokeWidth={2} aria-hidden="true" />
-					<span>Presencial e online</span>
-				</li>
-			</ul>
+			<p class="hero-hours animate-fade-in-up" style="--delay: 0.5s">
+				<Clock size={16} strokeWidth={2} aria-hidden="true" />
+				Atendo no consultório de segunda a sexta, a partir das 13h30.
+			</p>
 		</div>
 		<div class="hero-image">
 			<picture>
@@ -305,12 +303,12 @@
 	</div>
 </section>
 
-<!-- Trust line — informação que não aparece no hero -->
+<!-- Informações práticas logo abaixo do topo -->
 <div class="trust-line">
 	<div class="container">
 		<p>
-			<Clock size={15} strokeWidth={2} aria-hidden="true" />
-			{siteProfile.hours.displayDays}, {siteProfile.hours.displayTime}
+			<MapPin size={15} strokeWidth={2} aria-hidden="true" />
+			{siteProfile.address.streetAddress}, {siteProfile.address.neighborhood}
 			<span class="trust-line__sep" aria-hidden="true">·</span>
 			Sessões de {siteProfile.sessionMinutes.individual} minutos
 			<span class="trust-line__sep" aria-hidden="true">·</span>
@@ -319,43 +317,15 @@
 	</div>
 </div>
 
-<!-- Atalhos de jornada -->
-<Section variant="white" id="caminhos">
-	<JourneyShortcuts
-		title="Por onde começar"
-		intro="Escolha o caminho que faz mais sentido para você agora."
-		items={[
-			{
-				label: "Demanda",
-				title: "Estou passando por algo difícil",
-				description: "Veja as experiências que mais trazem pessoas ao consultório e encontre a que se aproxima do que você vive.",
-				href: "#como-posso-ajudar",
-			},
-			{
-				label: "Serviço",
-				title: "Quero conhecer os formatos",
-				description: "Psicoterapia individual, terapia de casal ou online. Veja qual faz sentido para a sua rotina.",
-				href: "#servicos",
-			},
-			{
-				label: "Localização",
-				title: "Quero ver onde fica",
-				description: "Consultório em Jardim da Penha, em frente à UFES. Veja como chegar e se a logística funciona.",
-				href: "/psicologo-vitoria-es/",
-			},
-		]}
-	/>
-</Section>
-
 <!-- Você se reconhece -->
 <Section variant="beige" class="home-support-section" id="como-posso-ajudar">
 	<div class="section-header section-header--left">
-		<span class="section-kicker">Demandas frequentes</span>
-		<h2>Alguns temas que podem se aproximar do que você está vivendo</h2>
-		<p>Não é preciso ter um diagnóstico para procurar terapia. Muitas pessoas chegam ao consultório com sensações difíceis de nomear. Veja se algo abaixo se aproxima do que você vive.</p>
+		<span class="section-kicker">Como posso ajudar</span>
+		<h2>O que costuma trazer as pessoas até aqui</h2>
+		<p>Você não precisa de um diagnóstico nem saber dar um nome ao que sente. Veja se algum destes temas se aproxima do que você vive.</p>
 	</div>
 	<div class="experience-list">
-		{#each experienceNavItems as item, i}
+		{#each homeThemes as item, i}
 			{@const Icon = experienceIcons[item.href as keyof typeof experienceIcons]}
 			<a href={item.href} class="experience-item">
 				<div class="experience-item__number">
@@ -373,7 +343,7 @@
 		{/each}
 	</div>
 	<div class="section-link-row">
-		<a href="/experiencia/" class="section-link">Explorar todas as demandas →</a>
+		<a href="/experiencia/" class="section-link">Ver todos os temas →</a>
 	</div>
 </Section>
 
@@ -381,8 +351,8 @@
 <Section variant="white" class="home-services-section" id="servicos">
 	<div class="section-header section-header--left">
 		<span class="section-kicker">Serviços</span>
-		<h2>Modalidades de atendimento</h2>
-		<p>Cada formato existe para responder a uma necessidade diferente. Se você não sabe qual faz mais sentido, uma conversa rápida pelo WhatsApp já é suficiente para alinhar.</p>
+		<h2>Como posso atender você</h2>
+		<p>Meu trabalho principal é a psicoterapia individual. Também atendo casais e faço atendimento online.</p>
 	</div>
 	<div class="cards-grid">
 		{#each primaryServiceItems as item}
@@ -405,15 +375,14 @@
 	<div class="section-header section-header--left">
 		<span class="section-kicker">Consultório</span>
 		<h2>Um espaço reservado para a sua escuta</h2>
-		<p>O consultório foi preparado com cuidado para acolher cada sessão: silencioso, privativo, pensado como um ambiente onde a conversa possa acontecer com calma.</p>
 	</div>
 	<div class="local-proof-grid">
 		<div class="consultorio-copy">
 			<p>
-				Cada detalhe do espaço foi escolhido com atenção: a iluminação, as poltronas, a disposição da sala. Tudo para que você se sinta à vontade para falar sobre o que importa, no seu ritmo.
+				A sala é silenciosa e reservada, com luz suave e poltronas confortáveis. Fica em frente à UFES, no Ed. Madison Office Tower.
 			</p>
 			<p>
-				É um ambiente pensado para sustentar a confidencialidade e o conforto que o processo terapêutico merece.
+				Atendo de segunda a sexta, das 13h30 às 21h. Para quem estuda ou trabalha por perto, uma sessão à tarde pode caber entre um compromisso e outro.
 			</p>
 			<div class="local-links">
 				<a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">
@@ -459,7 +428,7 @@
 			</div>
 			<div class="about-card__cta">
 				<Button
-					href={buildWhatsAppUrl("Olá, vi seu site e gostaria de agendar uma primeira conversa.")}
+					href={buildWhatsAppUrl(whatsappMessages.default)}
 					variant="primary"
 					size="sm"
 				>
@@ -564,7 +533,7 @@
 				<div>
 					<strong>Contato</strong>
 					<a
-						href={buildWhatsAppUrl("Olá, vi seu site e gostaria de agendar uma primeira conversa.")}
+						href={buildWhatsAppUrl(whatsappMessages.default)}
 						class="map-footer-whatsapp"
 					>Falar pelo WhatsApp →</a>
 					<a
@@ -636,20 +605,16 @@
 <!-- CTA Final -->
 <Section variant="gradient" id="cta">
 	<div class="cta-content">
-		<h2>O primeiro passo é uma conversa</h2>
-		<p>
-			Você não precisa ter tudo claro para começar. Escreva em poucas linhas
-			o que está vivendo. A partir daí, alinhamos formato, horário e
-			modalidade, presencial em Vitória ou online.
-		</p>
+		<h2>Basta me escrever</h2>
+		<p>Combinamos o horário e conversamos com calma no nosso encontro.</p>
 		<Button
-			href={buildWhatsAppUrl("Olá, vi seu site e gostaria de agendar uma primeira conversa.")}
+			href={buildWhatsAppUrl(whatsappMessages.default)}
 			variant="secondary"
 			size="lg"
 			class="cta-button"
 		>
 			<Phone size={20} />
-			Agendar primeira conversa
+			Falar pelo WhatsApp
 		</Button>
 	</div>
 </Section>
@@ -702,37 +667,68 @@
 		margin: 0 0.15rem;
 	}
 
-	/* ── Quick Facts (hero) ── */
-	.quick-facts {
-		list-style: none;
-		padding: 0;
-		margin: 1.25rem 0 0;
+	/* ── Horário (hero) ── */
+	.hero-hours {
 		display: flex;
-		flex-wrap: wrap;
-		gap: 0.4rem 1.5rem;
+		align-items: center;
+		gap: 0.5rem;
+		margin: 1.25rem 0 0;
 		color: var(--text-light, #556);
-		font-size: 0.9rem;
+		font-size: 0.98rem;
 		line-height: 1.4;
 	}
 
-	.quick-facts li {
-		display: inline-flex;
-		align-items: center;
-		gap: 0.45rem;
-	}
-
-	.quick-facts li :global(svg) {
-		color: var(--primary-color);
-		opacity: 0.85;
+	.hero-hours :global(svg) {
+		color: var(--primary-dark);
 		flex-shrink: 0;
 	}
 
-	.quick-facts__crp {
-		font-size: 0.7rem;
-		font-weight: 700;
-		letter-spacing: 0.06em;
-		color: var(--primary-color);
-		opacity: 0.85;
+	/* No celular, o botão do WhatsApp precisa caber na primeira tela. */
+	@media (max-width: 768px) {
+		.hero {
+			min-height: auto;
+			padding-top: calc(var(--header-height) + 1.25rem);
+		}
+
+		.hero-container {
+			gap: 1.25rem;
+		}
+
+		.hero-image img {
+			width: 100%;
+			height: min(26vh, 220px);
+			object-fit: cover;
+			object-position: center 18%;
+		}
+
+		.hero-image picture {
+			width: 100%;
+		}
+
+		.hero-eyebrow {
+			margin-bottom: 0.9rem;
+			padding: 0.45rem 1rem;
+			font-size: 0.85rem;
+		}
+
+		.hero-title {
+			margin-bottom: 0.9rem;
+		}
+
+		.hero-content .hero-h1-wrapper {
+			margin-bottom: 0;
+		}
+
+		/* deixa livre o canto do botão flutuante */
+		.hero-hours {
+			margin-top: 1rem;
+			padding-right: 4rem;
+		}
+
+		.hero-description {
+			margin-bottom: 1.25rem;
+			line-height: 1.6;
+		}
 	}
 
 

@@ -12,6 +12,7 @@
     } from "lucide-svelte";
     import {
         buildWhatsAppUrl,
+        whatsappMessages,
         getFullStreetAddress,
         schemaIds,
         siteProfile,
@@ -40,19 +41,19 @@
 
     const firstMessageSteps = [
         {
-            title: "Escreva em poucas linhas",
+            title: "Você me escreve",
             description:
-                "Não precisa resumir sua história inteira. Basta dizer o que está te trazendo agora.",
+                "Uma mensagem dizendo que quer marcar já basta. A sua história fica para o nosso encontro.",
         },
         {
-            title: "Alinhamos formato e logística",
+            title: "Combinamos horário e formato",
             description:
-                "Conversamos sobre atendimento presencial em Vitória ou modalidade online, de acordo com sua rotina.",
+                "Presencial em Jardim da Penha ou online, de acordo com a sua rotina.",
         },
         {
-            title: "Marcamos a primeira conversa",
+            title: "Fazemos a primeira sessão",
             description:
-                "Se fizer sentido, seguimos para agendamento e alinhamento inicial do processo.",
+                "Conversamos com calma e, no fim, vemos juntos se faz sentido continuar.",
         },
     ];
 </script>
@@ -69,7 +70,7 @@
 <!-- Page Hero - Contato -->
 <section class="contact-hero gradient-hero">
     <div class="container contact-hero__content">
-        <span class="contact-hero__eyebrow">Contato sem ruído</span>
+        <span class="contact-hero__eyebrow">Fale comigo</span>
         <h1>Contato</h1>
         <p>
             Oi! Que bom que você está considerando falar comigo.
@@ -82,7 +83,7 @@
         </p>
         <div class="contact-hero__actions">
             <Button
-                href={buildWhatsAppUrl("Olá, gostaria de conversar sobre terapia.")}
+                href={buildWhatsAppUrl(whatsappMessages.default)}
                 variant="primary"
                 size="lg"
             >
@@ -101,8 +102,8 @@
 <Section variant="white">
     <TrustPanel
         title="O que vale saber antes de escrever"
-        intro="WhatsApp é o canal preferencial para o primeiro contato porque reduz atrito, preserva organização e ajuda a alinhar rapidamente localização, modalidade e disponibilidade."
-        primaryHref={buildWhatsAppUrl("Olá, gostaria de conversar sobre terapia.")}
+        intro="Pelo WhatsApp combinamos horário e formato, presencial ou online."
+        primaryHref={buildWhatsAppUrl(whatsappMessages.default)}
         primaryLabel="Começar pelo WhatsApp"
         secondaryHref="/psicologo-vitoria-es/"
         secondaryLabel="Ver localização"
@@ -125,7 +126,7 @@
             </div>
             <div class="contact-method__action">
                 <Button
-                    href={buildWhatsAppUrl("Olá, gostaria de agendar uma consulta")}
+                    href={buildWhatsAppUrl(whatsappMessages.default)}
                     variant="primary"
                 >
                     <Phone size={18} />
@@ -180,7 +181,7 @@
 <Section variant="white">
     <div class="section-header">
         <h2>Como começamos</h2>
-        <p>Uma jornada curta, sem formulários longos nem orientação genérica.</p>
+        <p>Do primeiro contato até a primeira sessão.</p>
     </div>
     <div class="process-grid">
         {#each firstMessageSteps as step, index}
@@ -251,12 +252,10 @@
     <div class="cta-content">
         <h2>Ainda com dúvidas?</h2>
         <p>
-            Se você chegou até aqui com alguma dúvida, pode escrever mesmo assim
-            — não precisa ter tudo claro para dar o primeiro passo. Estou à
-            disposição para fazer o meu melhor no que você estiver buscando.
+            Pode escrever mesmo assim. Não é preciso ter tudo claro para marcar uma primeira sessão.
         </p>
         <Button
-            href={buildWhatsAppUrl("Olá, gostaria de agendar uma consulta")}
+            href={buildWhatsAppUrl(whatsappMessages.default)}
             variant="secondary"
             size="lg"
         >

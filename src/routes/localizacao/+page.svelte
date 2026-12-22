@@ -11,7 +11,7 @@
     } from "lucide-svelte";
     import { locations } from "$lib/data/locations";
     import { buildLocationJsonLd } from "$lib/utils/locationSchema";
-    import { buildWhatsAppUrl } from "$lib/data/siteProfile";
+    import { buildWhatsAppUrl, whatsappMessages } from "$lib/data/siteProfile";
 
     const hubFaqItems = [
         {
@@ -28,7 +28,7 @@
         },
         {
             question: "Como agendar?",
-            answer: "Você pode enviar mensagem pelo WhatsApp. Eu respondo geralmente no mesmo dia útil e a gente combina um horário para uma primeira conversa.",
+            answer: "Você pode enviar mensagem pelo WhatsApp. Eu respondo geralmente no mesmo dia útil e a gente combina um horário para a primeira sessão.",
         },
     ];
 
@@ -70,7 +70,7 @@
                 </p>
                 <div class="hero-buttons">
                     <Button
-                        href={buildWhatsAppUrl("Olá, gostaria de agendar uma consulta.")}
+                        href={buildWhatsAppUrl(whatsappMessages.default)}
                         variant="primary"
                     >
                         <Phone size={20} /> Agendar consulta
@@ -272,7 +272,7 @@
         <h2>Quando fizer sentido, me chame no WhatsApp</h2>
         <p>Sem pressa. O primeiro passo é o que você puder dar.</p>
         <Button
-            href={buildWhatsAppUrl("Olá, gostaria de agendar uma consulta.")}
+            href={buildWhatsAppUrl(whatsappMessages.default)}
             variant="secondary"
             size="lg"
         >

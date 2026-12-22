@@ -26,7 +26,7 @@
 
     let {
         title = "Escolha o caminho mais simples",
-        intro = "Atalhos pensados para reduzir indecisão entre serviço, demanda, localização e contato.",
+        intro = "Veja por onde prefere começar.",
         items,
         featuredImage,
         highlights = [],
@@ -49,7 +49,7 @@
                         <h3>{item.title}</h3>
                         <p>{item.description}</p>
                         <span class="journey-card__cta">
-                            Abrir caminho
+                            Ver mais
                             <ArrowRight size={17} />
                         </span>
                     </a>
@@ -114,7 +114,7 @@
 
     .journey-shortcuts__grid {
         display: grid;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
         gap: 1rem;
     }
 

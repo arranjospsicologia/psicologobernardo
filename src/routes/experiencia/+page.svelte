@@ -11,6 +11,7 @@
     } from "lucide-svelte";
     import {
         buildWhatsAppUrl,
+        whatsappMessages,
         schemaIds,
         siteProfile,
     } from "$lib/data/siteProfile";
@@ -67,13 +68,11 @@
     <div class="container">
         <h1>Como posso ajudar</h1>
         <p class="hero-subtitle">
-            Criamos este espaço para você encontrar o cuidado que faz mais sentido para o seu
-            momento atual. Seja por uma angústia específica ou um desejo de mudança, aqui você
-            encontra o ponto de partida ideal para sua jornada.
+            Alguns temas chegam com frequência ao consultório. Veja se algum deles se aproxima do que você vive. Não é preciso se encaixar em nenhum para começar.
         </p>
         <div class="hero-buttons hero-buttons--centered">
             <Button
-                href={buildWhatsAppUrl("Olá, estou olhando a área de como posso ajudar e gostaria de conversar sobre o que estou vivendo.")}
+                href={buildWhatsAppUrl(whatsappMessages.default)}
                 variant="primary"
             >
                 <Phone size={20} />
@@ -143,11 +142,10 @@
     <div class="cta-content">
         <h2>Você não precisa chegar com tudo organizado</h2>
         <p>
-            Se quiser, basta me contar em poucas linhas o que está mais difícil hoje. A partir
-            disso, seguimos para a página ou para o atendimento mais adequado.
+            Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.
         </p>
         <Button
-            href={buildWhatsAppUrl("Olá, quero conversar sobre o que estou vivendo e entender como a terapia pode ajudar.")}
+            href={buildWhatsAppUrl(whatsappMessages.default)}
             variant="secondary"
             size="lg"
         >

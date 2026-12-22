@@ -9,7 +9,7 @@ export const serviceNavItems: NavigationItem[] = [
         name: "Psicoterapia Individual",
         href: "/servicos/psicoterapia-individual/",
         description:
-            "Atendimento principal para autoconhecimento, ansiedade, depressão e momentos de transição.",
+            "Para conversar sobre relacionamentos, ansiedade e decisões que trazem incerteza e medo.",
     },
     {
         name: "Terapia de Casal",
@@ -47,6 +47,12 @@ export const primaryServiceItems = serviceNavItems.slice(0, 3);
 
 export const experienceNavItems: NavigationItem[] = [
     {
+        name: "Relacionamentos",
+        href: "/experiencia/relacionamento/",
+        description:
+            "Para conflitos, términos, repetições de padrão e dúvidas importantes na vida afetiva.",
+    },
+    {
         name: "Ansiedade",
         href: "/experiencia/ansiedade/",
         description:
@@ -63,12 +69,6 @@ export const experienceNavItems: NavigationItem[] = [
         href: "/experiencia/burnout/",
         description:
             "Quando o cansaço emocional e a pressão constante começam a comprometer sua vida.",
-    },
-    {
-        name: "Relacionamentos",
-        href: "/experiencia/relacionamento/",
-        description:
-            "Para conflitos, términos, repetições de padrão e dúvidas importantes na vida afetiva.",
     },
     {
         name: "Autoestima",

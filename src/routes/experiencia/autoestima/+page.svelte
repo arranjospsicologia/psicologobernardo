@@ -1,6 +1,6 @@
 <script lang="ts">
     import { entityNodes } from "$lib/seo/entities";
-    import { Section, Button, Breadcrumb, SEO, buildWhatsAppUrl, schemaIds } from "$lib";
+    import { Section, Button, Breadcrumb, SEO, buildWhatsAppUrl, whatsappMessages, schemaIds } from "$lib";
     import { Phone, ChevronDown } from "lucide-svelte";
 
     let faqItems = $state([
@@ -121,12 +121,12 @@
         </p>
         <div class="hero-buttons">
             <Button
-                href={buildWhatsAppUrl("Olá, gostaria de agendar uma primeira conversa sobre autoestima.")}
+                href={buildWhatsAppUrl(whatsappMessages.default)}
                 variant="primary"
                 size="lg"
             >
                 <Phone size={20} />
-                Agendar primeira conversa
+                Agendar primeira sessão
             </Button>
             <Button href="/servicos/psicoterapia-individual/" variant="outline" size="lg">
                 Ver psicoterapia individual
@@ -162,7 +162,7 @@
 <Section variant="white">
     <article class="experience-content">
         <div class="answer-box">
-            <p>Se você busca trabalhar autoestima com um psicólogo em Vitória, o atendimento acontece em consultório em Jardim da Penha, presencial, e também online. A Abordagem Centrada na Pessoa cria um espaço de aceitação incondicional — onde você pode explorar sua relação consigo mesmo, sem julgamentos. O primeiro passo é uma conversa inicial.</p>
+            <p>Se você busca trabalhar autoestima com um psicólogo em Vitória, o atendimento acontece em consultório em Jardim da Penha, presencial, e também online. A Abordagem Centrada na Pessoa cria um espaço de aceitação incondicional — onde você pode explorar sua relação consigo mesmo, sem julgamentos. O primeiro passo é uma sessão para nos conhecermos.</p>
         </div>
         <h2>O que é autoestima, afinal?</h2>
         <p>
@@ -256,11 +256,10 @@
     <div class="cta-box">
         <h3>Se você sente que é hora de cuidar disso</h3>
         <p>
-            Escreva em poucas linhas o que está vivendo. Respondo com calma
-            e sem compromisso de continuidade.
+            Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.
         </p>
         <Button
-            href={buildWhatsAppUrl("Olá, gostaria de agendar uma consulta sobre autoestima")}
+            href={buildWhatsAppUrl(whatsappMessages.default)}
             variant="primary"
         >
             <Phone size={20} />
@@ -327,11 +326,10 @@
     <div class="cta-content">
         <h2>Quando fizer sentido, o primeiro passo pode ser simples</h2>
         <p>
-            Você pode escrever em poucas linhas o que está vivendo. A partir daí,
-            alinhamos o formato mais adequado, presencial em Vitória ou online.
+            Basta me escrever. Combinamos o horário e o formato, presencial em Vitória ou online.
         </p>
         <Button
-            href={buildWhatsAppUrl("Olá, gostaria de agendar uma primeira conversa sobre autoestima.")}
+            href={buildWhatsAppUrl(whatsappMessages.default)}
             variant="secondary"
             size="lg"
         >

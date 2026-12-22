@@ -11,7 +11,7 @@
     } from "$lib/seo/entities";
 
     const whatsappUrl = buildWhatsAppUrl(
-        "Olá, vi a página de psicólogo em Vitória e gostaria de conversar.",
+        "Olá, Bernardo. Vi seu site e gostaria de saber sobre horários para psicoterapia.",
     );
 
     const faqContent = [
@@ -33,7 +33,7 @@
         },
         {
             question: "Como faço para começar?",
-            answer: "O caminho mais direto é uma mensagem pelo WhatsApp. Você escreve em poucas linhas o que está vivendo e, a partir daí, alinhamos formato, horário e disponibilidade.",
+            answer: "O caminho mais direto é uma mensagem pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão.",
         },
     ];
 
@@ -113,7 +113,7 @@
                 <p class="hero-description">
                     Consultório em Vitória, no bairro Jardim da Penha, em frente à UFES. Atendimento presencial
                     para pessoas de diferentes bairros de Vitória, com escuta acolhedora e
-                    sem pressa. A principal porta de entrada é a
+                    sem pressa. Atendo adultos em
                     <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a>.
                 </p>
                 <div class="hero-buttons">
@@ -333,8 +333,7 @@
     <div class="cta-content">
         <h2>Um primeiro passo pelo WhatsApp</h2>
         <p>
-            Se fizer sentido conversar, você pode me enviar uma mensagem curta pelo WhatsApp.
-            A partir daí, alinhamos formato, horário e disponibilidade.
+            Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.
         </p>
         <Button href={whatsappUrl} variant="secondary" size="lg">
             <Phone size={20} /> Enviar mensagem

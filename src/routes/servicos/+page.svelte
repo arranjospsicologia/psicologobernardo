@@ -67,7 +67,7 @@
         </p>
         <div class="hero-buttons hero-buttons--centered">
             <Button
-                href={buildWhatsAppUrl("Olá, vim pela página de serviços e gostaria de saber qual atendimento faz mais sentido para mim.")}
+                href={buildWhatsAppUrl("Olá, Bernardo. Vi seu site e gostaria de saber qual atendimento faz mais sentido para mim.")}
                 variant="primary"
             >
                 <Phone size={20} />
@@ -152,13 +152,12 @@
 
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Quando fizer sentido, começamos pela conversa mais simples</h2>
+        <h2>Não sabe qual atendimento escolher?</h2>
         <p>
-            Você pode descrever brevemente o que está vivendo e eu indico qual modalidade tende a
-            fazer mais sentido neste momento.
+            Basta me escrever. Vemos juntos qual formato faz mais sentido e combinamos o horário.
         </p>
         <Button
-            href={buildWhatsAppUrl("Olá, gostaria de entender qual serviço faz mais sentido para mim.")}
+            href={buildWhatsAppUrl("Olá, Bernardo. Vi seu site e gostaria de saber qual atendimento faz mais sentido para mim.")}
             variant="secondary"
             size="lg"
         >

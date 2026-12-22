@@ -422,7 +422,7 @@
             <div class="author-actions">
                 <Button
                     href={buildWhatsAppUrl(
-                        "Olá, vi seu artigo e gostaria de conversar",
+                        "Olá, Bernardo. Li um artigo no seu site e gostaria de saber sobre horários para psicoterapia.",
                     )}
                     variant="primary"
                     size="sm"
@@ -487,12 +487,11 @@
     <div class="cta-content">
         <h2>Se algo deste texto ressoou, o próximo passo pode ser uma conversa</h2>
         <p>
-            Escreva em poucas linhas o que está vivendo. A partir daí, alinhamos se faz sentido
-            e qual o melhor formato.
+            Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.
         </p>
         <Button
             href={buildWhatsAppUrl(
-                `Olá, li o artigo "${post.title}" e gostaria de conversar.`,
+                `Olá, Bernardo. Li o artigo "${post.title}" no seu site e gostaria de saber sobre horários para psicoterapia.`,
             )}
             variant="secondary"
             size="lg"

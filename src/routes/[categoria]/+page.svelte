@@ -1,6 +1,6 @@
 <script lang="ts">
     import "$lib/styles/blog.css";
-    import { Section, Button, Breadcrumb, SEO, Pagination, buildWhatsAppUrl, schemaIds } from "$lib";
+    import { Section, Button, Breadcrumb, SEO, Pagination, buildWhatsAppUrl, whatsappMessages, schemaIds } from "$lib";
     import { entityNodes } from "$lib/seo/entities";
     import { Phone, Calendar, Clock, ArrowRight } from "lucide-svelte";
     import type { PageData } from "./$types";
@@ -88,10 +88,10 @@
     <div class="cta-content">
         <h2>Se algo fez sentido, o próximo passo pode ser uma conversa</h2>
         <p>
-            Escreva em poucas linhas o que está vivendo. A partir daí, alinhamos formato e próximo passo.
+            Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.
         </p>
         <Button
-            href={buildWhatsAppUrl("Olá, vi seus artigos e gostaria de conversar.")}
+            href={buildWhatsAppUrl(whatsappMessages.default)}
             variant="secondary"
             size="lg"
         >

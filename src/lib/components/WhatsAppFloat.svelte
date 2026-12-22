@@ -1,26 +1,18 @@
 <script lang="ts">
 	import { page } from "$app/state";
-	import { buildWhatsAppUrl } from "$lib/data/siteProfile";
-
-	const DEFAULT_MESSAGE =
-		"Olá, Bernardo. Vi seu site e gostaria de saber sobre horários para psicoterapia.";
+	import { buildWhatsAppUrl, whatsappMessages } from "$lib/data/siteProfile";
 
 	// Páginas em que a pessoa procura outro serviço.
 	const MESSAGES: Record<string, string> = {
-		"/servicos/terapia-de-casal":
-			"Olá, Bernardo. Vi seu site e gostaria de saber sobre horários para terapia de casal.",
-		"/servicos/terapia-online":
-			"Olá, Bernardo. Vi seu site e gostaria de saber sobre horários para terapia online.",
-		"/servicos/supervisao-profissional":
-			"Olá, Bernardo. Vi seu site e gostaria de saber sobre a supervisão.",
-		"/servicos/grupos-e-rodas":
-			"Olá, Bernardo. Vi seu site e gostaria de saber sobre os grupos.",
-		"/servicos/laudos-psicologicos":
-			"Olá, Bernardo. Vi seu site e gostaria de saber sobre laudos psicológicos.",
+		"/servicos/terapia-de-casal": whatsappMessages.couple,
+		"/servicos/terapia-online": whatsappMessages.online,
+		"/servicos/supervisao-profissional": whatsappMessages.supervision,
+		"/servicos/grupos-e-rodas": whatsappMessages.groups,
+		"/servicos/laudos-psicologicos": whatsappMessages.reports,
 	};
 
 	const message = $derived(
-		MESSAGES[page.url.pathname.replace(/\/+$/, "")] ?? DEFAULT_MESSAGE,
+		MESSAGES[page.url.pathname.replace(/\/+$/, "")] ?? whatsappMessages.default,
 	);
 </script>
 

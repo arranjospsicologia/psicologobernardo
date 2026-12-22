@@ -29,7 +29,7 @@
 
     let {
         title = "O que você provavelmente quer saber antes",
-        intro = "Informações objetivas para decidir com mais calma antes do primeiro contato.",
+        intro = "O que costumam me perguntar antes de marcar.",
         primaryHref,
         primaryLabel,
         primaryVariant = "primary",
@@ -45,7 +45,7 @@
         {
             icon: BadgeCheck,
             title: siteProfile.crp,
-            description: "Atendimento psicológico com identidade profissional clara e referência ética.",
+            description: "Registro ativo no Conselho Regional de Psicologia do Espírito Santo.",
         },
         {
             icon: MapPin,
@@ -55,7 +55,7 @@
         {
             icon: Monitor,
             title: "Presencial e online",
-            description: "Atendimento em Vitória e opção online quando a logística pede mais flexibilidade.",
+            description: "No consultório em Vitória ou por videochamada, de onde você estiver.",
         },
         {
             icon: Clock3,
@@ -65,7 +65,7 @@
         {
             icon: MessageCircleMore,
             title: "WhatsApp como primeiro contato",
-            description: "Um resumo breve do que você está vivendo já é suficiente para começar a conversa.",
+            description: "Basta me escrever. Combinamos horário e formato por mensagem.",
         },
         {
             icon: ReceiptText,
@@ -79,7 +79,7 @@
 
 <div class={`trust-panel ${className}`}>
     <div class="trust-panel__header">
-        <p class="trust-panel__eyebrow">Confiança e clareza</p>
+        <p class="trust-panel__eyebrow">Informações práticas</p>
         <h2>{title}</h2>
         <p>{intro}</p>
     </div>

@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { Section, Button, Breadcrumb, buildWhatsAppUrl } from "$lib";
+    import { Section, Button, Breadcrumb, buildWhatsAppUrl, whatsappMessages } from "$lib";
     import {
         Phone,
         List,
@@ -287,7 +287,7 @@
             ajudar
         </p>
         <Button
-            href={buildWhatsAppUrl("Olá, gostaria de agendar uma consulta")}
+            href={buildWhatsAppUrl(whatsappMessages.default)}
             variant="secondary"
             size="lg"
         >

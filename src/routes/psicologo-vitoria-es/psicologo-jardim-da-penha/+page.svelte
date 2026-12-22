@@ -17,7 +17,7 @@
     } from "$lib/seo/entities";
 
     const whatsappUrl = buildWhatsAppUrl(
-        "Olá, vi a página do consultório em Jardim da Penha e gostaria de conversar.",
+        "Olá, Bernardo. Vi a página do consultório em Jardim da Penha e gostaria de saber sobre horários para psicoterapia.",
     );
 
     const faqContent = [
@@ -38,8 +38,8 @@
             answer: "Em semanas específicas, quando houver necessidade, o formato online pode ser conversado. Mas o foco aqui é o atendimento presencial no bairro.",
         },
         {
-            question: "Como faço para marcar uma primeira conversa?",
-            answer: "O caminho mais direto é uma mensagem pelo WhatsApp. Você escreve em poucas linhas o que está vivendo e, a partir daí, alinhamos horário, formato e disponibilidade.",
+            question: "Como faço para marcar a primeira sessão?",
+            answer: "O caminho mais direto é uma mensagem pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão.",
         },
     ];
 
@@ -124,7 +124,7 @@
                 <p class="hero-description">
                     Consultório de psicologia em Jardim da Penha, em frente à UFES, no Ed.
                     Madison Office Tower. Um espaço reservado para atendimento presencial,
-                    com escuta acolhedora e sem pressa. A principal porta de entrada é a
+                    com escuta acolhedora e sem pressa. Atendo adultos em
                     <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a>.
                 </p>
                 <div class="hero-buttons">
@@ -335,9 +335,7 @@
     <div class="cta-content">
         <h2>O consultório fica aqui no bairro</h2>
         <p>
-            Se o consultório em Jardim da Penha faz sentido para a sua rotina, você pode
-            me enviar uma mensagem curta pelo WhatsApp. A partir daí, alinhamos horário,
-            formato e disponibilidade.
+            Se o consultório em Jardim da Penha faz sentido para a sua rotina, basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.
         </p>
         <Button href={whatsappUrl} variant="secondary" size="lg">
             <Phone size={20} /> Enviar mensagem

@@ -82,15 +82,15 @@
     <div class="cta-content">
         <h2>Quando fizer sentido, o primeiro passo pode ser simples</h2>
         <p>
-            Se algum texto aqui ressoou com o que você está vivendo, você pode escrever em poucas linhas e, a partir daí, alinhamos o formato mais adequado — seja o atendimento presencial em <strong>Vitória ES</strong> ou na modalidade <strong>online</strong>.
+            Se algum texto aqui se aproximou do que você vive, basta me escrever. Combinamos o horário e o formato, presencial em <strong>Vitória ES</strong> ou <strong>online</strong>.
         </p>
         <Button
-            href={buildWhatsAppUrl("Olá Bernardo, li um artigo no seu site e gostaria de conversar sobre atendimento.")}
+            href={buildWhatsAppUrl("Olá, Bernardo. Li um artigo no seu site e gostaria de saber sobre horários para psicoterapia.")}
             variant="secondary"
             size="lg"
         >
             <Phone size={20} />
-            Agendar conversa
+            Falar pelo WhatsApp
         </Button>
     </div>
 </Section>

@@ -97,8 +97,7 @@
         <h1>Escolha o horário com mais clareza</h1>
         <p class="hero-subtitle">
             Atendimento presencial em Jardim da Penha, Vitória, e modalidade online.
-            Se você já sabe que quer avançar, a agenda online encurta o caminho.
-            Se ainda estiver em dúvida, o WhatsApp continua sendo o melhor ponto de partida.
+            Se já quiser marcar, os horários estão na agenda abaixo. Se tiver alguma dúvida, me escreva pelo WhatsApp.
         </p>
         <div class="agendar-hero__actions">
             <Button
@@ -125,7 +124,7 @@
 <Section variant="white">
     <TrustPanel
         title="Antes de abrir a agenda"
-        intro="A agenda online faz sentido quando você já quer olhar disponibilidade. Quando a dúvida ainda é sobre formato, localização ou se este é o melhor caminho, o WhatsApp ajuda a decidir sem pressa."
+        intro="A agenda mostra os horários disponíveis. Se a dúvida for sobre formato, valor ou localização, é só me chamar no WhatsApp."
         primaryHref="#agendar"
         primaryLabel="Abrir agenda nesta página"
         primaryVariant="primary"
@@ -142,7 +141,7 @@
             <Calendar size={42} />
             <h3>Escolha o horário</h3>
             <p>
-                A agenda online mostra janelas disponíveis em tempo real para facilitar a primeira marcação.
+                A agenda mostra os horários disponíveis para a primeira sessão.
             </p>
         </article>
 
@@ -197,7 +196,7 @@
 <Section variant="beige" id="faq">
     <div class="section-header">
         <h2>Perguntas frequentes sobre agendamento</h2>
-        <p>Respostas curtas para reduzir atrito antes da primeira sessão.</p>
+        <p>O que costumam me perguntar antes de marcar.</p>
     </div>
 
     <div class="faq-container">
@@ -261,9 +260,9 @@
 <!-- CTA Final -->
 <Section variant="gradient" id="cta">
     <div class="cta-content">
-        <h2>Quando fizer sentido, escolha o primeiro horário possível</h2>
+        <h2>Quando fizer sentido, escolha um horário</h2>
         <p>
-            A agenda online ajuda a transformar uma vontade vaga em um compromisso concreto com o cuidado.
+            Se preferir combinar por mensagem, me escreva pelo WhatsApp.
         </p>
         <Button href="#agendar" variant="secondary" size="lg">
             <Calendar size={20} />

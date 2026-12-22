@@ -6,7 +6,7 @@
         experienceNavItems,
         serviceNavItems,
     } from "$lib/data/siteNavigation";
-    import { buildWhatsAppUrl } from "$lib/data/siteProfile";
+    import { buildWhatsAppUrl, whatsappMessages } from "$lib/data/siteProfile";
 
     let isMenuOpen = $state(false);
     let servicesOpen = $state(false);
@@ -158,7 +158,7 @@
 
         <div class="nav-cta">
             <Button
-                href={buildWhatsAppUrl("Olá, vi seu site e gostaria de saber mais sobre a terapia.")}
+                href={buildWhatsAppUrl(whatsappMessages.default)}
                 variant="primary"
                 size="sm">Enviar mensagem</Button
             >
@@ -301,7 +301,7 @@
 
         <div class="mobile-cta">
             <Button
-                href={buildWhatsAppUrl("Olá, vi seu site e gostaria de saber mais sobre a terapia.")}
+                href={buildWhatsAppUrl(whatsappMessages.default)}
                 variant="primary"
                 onclick={closeMenu}>Enviar mensagem</Button
             >

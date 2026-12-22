@@ -1,6 +1,6 @@
 ﻿<script lang="ts">
     import { organizationNode, personFullNode, websiteNode } from "$lib/seo/entities";
-    import { Section, Button, Card, Breadcrumb, SEO, buildWhatsAppUrl, getFullStreetAddress, schemaIds, siteProfile } from "$lib";
+    import { Section, Button, Card, Breadcrumb, SEO, buildWhatsAppUrl, whatsappMessages, getFullStreetAddress, schemaIds, siteProfile } from "$lib";
     import {
         Heart,
         Clock,
@@ -379,6 +379,25 @@
             <p class="timeline-org">UFES</p>
         </div>
     </div>
+
+    <div class="ia-note" id="inteligencia-artificial">
+        <h3>Inteligência artificial</h3>
+        <p>
+            Em 2026, fui palestrante no 1º Congresso On-line do Conexão Formativa, com o tema
+            "O Interlocutor Sem Organismo: Rastros da IA sobre Formatividade na ACP". Também
+            ensino profissionais a usar inteligência artificial na gestão do trabalho e na
+            tomada de decisões.
+        </p>
+        <p>
+            A inteligência artificial não participa das sessões. Quando a uso para organizar
+            registros, é com a sua autorização, sem dados que identifiquem você e com a minha
+            revisão. <a
+                href="https://arranjospsicologia.com.br/ia-nos-registros"
+                target="_blank"
+                rel="noopener">Ler o termo sobre IA nos registros</a
+            >.
+        </p>
+    </div>
 </Section>
 
 <!-- Formação -->
@@ -590,20 +609,47 @@
     <div class="cta-content">
         <h2>Vamos conversar?</h2>
         <p>
-            Se você identificou alguma necessidade ou simplesmente quer saber
-            mais sobre como posso te ajudar, entre em contato.
+            Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.
         </p>
         <Button
-            href={buildWhatsAppUrl("Olá, gostaria de agendar uma consulta.")}
+            href={buildWhatsAppUrl(whatsappMessages.default)}
             variant="secondary"
             size="lg"
         >
-            Agendar Consulta
+            Falar pelo WhatsApp
         </Button>
     </div>
 </Section>
 
 <style>
+    .ia-note {
+        max-width: 800px;
+        margin: 2.5rem auto 0;
+        padding: 1.5rem 1.75rem;
+        border-radius: var(--radius-md);
+        border: 1px solid rgba(8, 186, 156, 0.16);
+        background: rgba(8, 186, 156, 0.05);
+    }
+
+    .ia-note h3 {
+        margin-bottom: 0.75rem;
+    }
+
+    .ia-note p {
+        margin: 0 0 0.9rem;
+        line-height: 1.7;
+    }
+
+    .ia-note p:last-child {
+        margin-bottom: 0;
+    }
+
+    .ia-note a {
+        color: var(--primary-dark);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+
     /* ================================
        SOBRE PAGE HERO - Upgraded
        ================================ */

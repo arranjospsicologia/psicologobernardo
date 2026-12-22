@@ -1,6 +1,6 @@
 <script lang="ts">
     import { entityNodes, vitoriaCity } from "$lib/seo/entities";
-    import { Section, Button, Breadcrumb, SEO, TrustPanel, buildWhatsAppUrl, schemaIds, siteProfile } from "$lib";
+    import { Section, Button, Breadcrumb, SEO, TrustPanel, buildWhatsAppUrl, whatsappMessages, schemaIds, siteProfile } from "$lib";
     import { Phone, ChevronDown } from "lucide-svelte";
 
     // Dynamic import to prevent CSS from being bundled in shared chunks
@@ -11,27 +11,32 @@
     let faqItems = $state([
         {
             question: "Como funciona a psicoterapia individual?",
-            answer: "A psicoterapia individual é um espaço de escuta e elaboração da sua experiência. As sessões costumam acontecer uma vez por semana, com cerca de 60 minutos, e o processo é construído a partir do que faz sentido para você.",
-            open: false,
-        },
-        {
-            question: "Preciso estar em crise para começar?",
-            answer: "Não. Muitas pessoas procuram terapia antes de uma crise mais aguda, quando percebem ansiedade frequente, cansaço emocional, conflitos recorrentes ou dificuldade de sustentar decisões importantes.",
+            answer: "As sessões acontecem uma vez por semana e duram cerca de 60 minutos. Você traz o que estiver vivo para você naquele dia, e é a partir disso que conversamos. Não há um roteiro definido antes.",
             open: false,
         },
         {
             question: "O que esperar da primeira sessão?",
-            answer: "A primeira sessão, às vezes, é uma conversa inicial para entender o que está te trazendo, esclarecer dúvidas e perceber se esse espaço faz sentido para você. Ela pode ser também um ambiente terapêutico muito profundo. Não há obrigação de continuidade se você não se sentir à vontade.",
+            answer: "A primeira sessão já é um encontro de terapia. Você conta o que quiser contar, no seu tempo, e pode tirar dúvidas. No fim, vemos juntos se faz sentido continuar.",
+            open: false,
+        },
+        {
+            question: "Preciso estar em crise para começar?",
+            answer: "Não. Muitas pessoas procuram terapia quando percebem que algo se repete, que o cansaço não passa ou que uma decisão importante está difícil de tomar.",
+            open: false,
+        },
+        {
+            question: "Quais são os horários de atendimento?",
+            answer: "Atendo de segunda a sexta, das 13h30 às 21h. No consultório, há sessões à tarde e à noite. O horário é combinado pelo WhatsApp.",
             open: false,
         },
         {
             question: "Atende presencial e online?",
-            answer: "Sim. O atendimento pode acontecer presencialmente em Jardim da Penha, Vitória, ou online. A escolha depende da sua rotina, deslocamento e preferência.",
+            answer: "Sim. O atendimento presencial é em Jardim da Penha, Vitória, em frente à UFES. O atendimento online é por videochamada.",
             open: false,
         },
         {
-            question: "A terapia dá respostas prontas?",
-            answer: "Não. O trabalho não é oferecer fórmulas, mas construir um espaço de compreensão mais profunda do que você vive, para que suas escolhas fiquem mais claras e sustentáveis.",
+            question: "Você vai me dizer o que fazer?",
+            answer: "Não. As decisões são suas. O meu trabalho é escutar com atenção e acompanhar você enquanto entende melhor o que sente e o que quer.",
             open: false,
         },
     ]);
@@ -51,7 +56,7 @@
                 "@type": "WebPage",
                 "@id": "https://psicologobernardo.com.br/servicos/psicoterapia-individual/#webpage",
                 url: "https://psicologobernardo.com.br/servicos/psicoterapia-individual/",
-                name: "Psicoterapia Individual em Vitória — Quando Faz Sentido e Como Começar",
+                name: "Psicoterapia individual em Vitória ES | Bernardo Carielo",
                 isPartOf: {
                     "@id": schemaIds.website,
                 },
@@ -94,8 +99,8 @@
 </script>
 
 <SEO
-    title="Psicoterapia Individual em Vitória — Quando Faz Sentido e Como Começar"
-    description="Entenda quando a psicoterapia individual faz sentido, o que esperar da primeira sessão e como agendar. Consultório em Jardim da Penha, Vitória, e online."
+    title="Psicoterapia individual em Vitória ES | Bernardo Carielo"
+    description="Psicoterapia individual para adultos em Jardim da Penha, Vitória, em frente à UFES, e online. Relacionamentos, ansiedade e decisões difíceis. Sessões a partir das 13h30."
     canonical="https://psicologobernardo.com.br/servicos/psicoterapia-individual/"
     jsonLd={serviceSchema}
     preloadImage="/images/servicos/psicoterapia-individual-sala-800w.webp"
@@ -115,21 +120,21 @@
     <div class="container">
         <h1>Psicoterapia Individual em Vitória</h1>
         <p class="hero-subtitle">
-            Quando ansiedade, desânimo ou conflitos começam a pesar demais, a terapia pode
-            ser o espaço para entender o que está acontecendo e decidir o próximo passo.
+            Talvez você esteja dando conta de tudo por fora, com um cansaço grande por dentro.
+            Ou algo mudou e ficou difícil seguir como antes. A psicoterapia é um tempo semanal
+            para olhar para isso com alguém ao lado.
         </p>
         <div class="service-hero-actions">
-            <Button
-                href={buildWhatsAppUrl("Olá, gostaria de agendar uma primeira conversa sobre psicoterapia individual.")}
-                variant="primary"
-            >
+            <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
                 <Phone size={20} />
-                Iniciar pelo WhatsApp
+                Falar pelo WhatsApp
             </Button>
-            <Button href="/psicologo-vitoria-es/" variant="outline">
-                Ver consultório em Vitória
-            </Button>
+            <Button href="#agenda" variant="outline">Ver horários na agenda</Button>
         </div>
+        <p class="service-hero-note">
+            Consultório em Jardim da Penha, em frente à UFES. Segunda a sexta, das 13h30 às 21h.
+            Também online.
+        </p>
         <div class="hero-image room-photo">
             <img
                 src="/images/servicos/psicoterapia-individual-sala-800w.webp"
@@ -147,175 +152,102 @@
     </div>
 </section>
 
-<!-- TrustPanel -->
-<Section variant="white">
-    <TrustPanel
-        title="Informações práticas para decidir com calma"
-        intro="Tudo o que vale saber antes de entrar em contato."
-        primaryHref={buildWhatsAppUrl("Olá, gostaria de agendar uma primeira conversa sobre psicoterapia individual.")}
-        primaryLabel="Agendar primeira conversa"
-        secondaryHref="/agendar/"
-        secondaryLabel="Ver agenda online"
-    />
-</Section>
-
 <!-- Content -->
-<Section variant="beige">
+<Section variant="white">
     <article class="service-content">
-        <!-- Answer Box -->
-        <div class="answer-box">
-            <p>
-                Se você procura psicoterapia individual em Vitória, o atendimento pode fazer sentido
-                quando ansiedade, desânimo, conflitos recorrentes, dúvidas importantes ou sensação de
-                esgotamento começam a ocupar espaço demais. O processo acontece em Jardim da Penha,
-                Vitória, ou online, com sessões de {siteProfile.sessionMinutes.individual} minutos e uma
-                condução centrada na sua experiência real.
-            </p>
+        <h2 id="temas">O que costuma trazer as pessoas até aqui</h2>
+        <p>
+            Atendo adultos. Cada pessoa chega com a sua história, e alguns assuntos aparecem
+            com mais frequência no consultório.
+        </p>
+        <div class="theme-list">
+            <section class="theme-card" id="relacionamentos">
+                <h3>Relacionamentos</h3>
+                <p>
+                    Conflitos que se repetem, um término, a dúvida entre ficar e sair, a
+                    dificuldade de dizer o que sente. Na terapia, olhamos com calma para o que
+                    acontece com você nas suas relações.
+                </p>
+                <a href="/experiencia/relacionamento/">Ler sobre relacionamentos</a>
+            </section>
+            <section class="theme-card" id="ansiedade">
+                <h3>Ansiedade</h3>
+                <p>
+                    A preocupação que não descansa, o corpo tenso, o sono ruim. Em vez de só
+                    brigar com a ansiedade, podemos tentar entender o que ela diz sobre o que
+                    você está vivendo.
+                </p>
+                <a href="/experiencia/ansiedade/">Ler sobre ansiedade</a>
+            </section>
+            <section class="theme-card" id="decisoes">
+                <h3>Decisões difíceis</h3>
+                <p>
+                    Mudar de trabalho ou de cidade, terminar ou começar uma relação, ter filhos.
+                    Decisões grandes trazem incerteza e medo. Eu não digo o que você deve fazer.
+                    Acompanho você enquanto descobre o que faz sentido para a sua vida.
+                </p>
+            </section>
         </div>
-
-        <!-- Decision Grid -->
-        <div class="decision-grid">
-            <article class="decision-card">
-                <h3>Quando costuma ajudar</h3>
-                <p>Quando algo pesa demais, se repete demais ou fica difícil demais de sustentar sozinho.</p>
-            </article>
-            <article class="decision-card">
-                <h3>Como começa</h3>
-                <p>Primeiro contato breve, primeira sessão para entender a demanda e alinhamento honesto sobre formato e frequência.</p>
-            </article>
-            <article class="decision-card">
-                <h3>O que não precisa acontecer antes</h3>
-                <p>Você não precisa chegar em crise extrema, nem saber explicar tudo com clareza perfeita.</p>
-            </article>
-        </div>
-
-        <h2>Quando a psicoterapia individual costuma fazer sentido</h2>
         <p>
-            A psicoterapia individual é um espaço de escuta e autoconhecimento,
-            voltado a quem deseja compreender melhor suas emoções, relações e
-            escolhas. É comum buscar terapia em momentos de ansiedade, tristeza, estresse,
-            indecisão ou quando a vida parece sem sentido.
-        </p>
-        <ul>
-            <li>
-                <strong>Ansiedade e estresse</strong> — sentimentos de tensão constante,
-                preocupação excessiva
-            </li>
-            <li>
-                <strong>Tristeza e falta de sentido</strong> — sensação de vazio,
-                desmotivação
-            </li>
-            <li>
-                <strong>Dificuldades nos relacionamentos</strong> — conflitos recorrentes,
-                problemas de comunicação
-            </li>
-            <li>
-                <strong>Transições de vida</strong> — mudanças de carreira, términos,
-                luto
-            </li>
-            <li>
-                <strong>Busca por autoconhecimento</strong> — desejo de viver de
-                forma mais autêntica
-            </li>
-        </ul>
-
-        <h2>Como funciona, na prática</h2>
-        <p>
-            Na <strong>Abordagem Centrada na Pessoa</strong> (ACP), o processo acontece
-            no ritmo de cada pessoa, sem julgamentos ou imposições. A terapia se baseia em
-            três pilares fundamentais: <strong>empatia, aceitação incondicional e autenticidade</strong>.
-            Isso significa que você encontrará um espaço onde pode ser quem realmente é, sem máscaras.
-        </p>
-        <p>
-            Cada sessão dura aproximadamente <strong>{siteProfile.sessionMinutes.individual} minutos</strong> e acontece
-            semanalmente, embora a frequência possa ser ajustada. O processo terapêutico
-            não segue um roteiro pré-definido — ele se desenrola naturalmente a partir
-            do que você traz para o encontro.
+            Também recebo pessoas que chegam por causa de
+            <a href="/experiencia/depressao/">depressão</a>,
+            <a href="/experiencia/burnout/">burnout</a> ou
+            <a href="/experiencia/autoestima/">autoestima</a>. Você não precisa saber dar um nome
+            ao que sente para começar.
         </p>
 
-        <!-- Mid-CTA -->
-        <div class="mid-cta-box">
-            <h3>Não tem certeza se é o momento certo? Começamos por essa conversa.</h3>
-            <p>
-                Basta resumir em poucas linhas o que está vivendo. A partir daí, alinhamos se
-                faz sentido, qual formato e como funciona.
-            </p>
-            <div class="mid-cta-actions">
-                <Button
-                    href={buildWhatsAppUrl("Olá, gostaria de entender se a psicoterapia individual faz sentido para mim agora.")}
-                    variant="primary"
-                >
-                    Falar pelo WhatsApp
-                </Button>
-                <Button href="/psicologo-vitoria-es/" variant="outline">
-                    Ver consultório em Vitória
-                </Button>
-            </div>
-        </div>
-
-        <h2>O que esperar da primeira sessão</h2>
+        <h2>Como começamos</h2>
         <p>
-            A primeira sessão, às vezes, é uma conversa inicial para entender o que está te trazendo, 
-            esclarecer dúvidas e perceber se esse espaço faz sentido para você. Ela pode ser também 
-            um ambiente terapêutico muito profundo. Não há obrigação de continuidade se você não se sentir à vontade.
+            Você me escreve, combinamos um horário e nos encontramos por {siteProfile.sessionMinutes.individual}
+            minutos. No fim, vemos juntos se faz sentido continuar.
         </p>
         <p>
-            Não é uma prova de que você precisa "falar certo" ou chegar
-            sabendo exatamente o que quer dizer.
-        </p>
-        <p>
-            Também é o momento de alinhar aspectos práticos, como frequência, modalidade
-            presencial ou online e expectativas iniciais sobre o acompanhamento.
+            Não é preciso preparar nada nem saber por onde começar. Se der vontade de ficar em
+            silêncio por um tempo, também cabe.
         </p>
 
-        <h2>Dúvidas comuns e objeções honestas</h2>
-        <ul>
-            <li><strong>Não preciso estar em crise</strong> para começar.</li>
-            <li><strong>Não é necessário saber se expressar perfeitamente</strong> para a terapia fazer sentido.</li>
-            <li><strong>O processo não acelera por obrigação</strong>; ele precisa respeitar o seu tempo.</li>
-            <li><strong>A terapia não substitui decisões por você</strong>, mas pode tornar essas decisões mais claras.</li>
-        </ul>
-
-        <h2>Por que escolher a Abordagem Centrada na Pessoa?</h2>
+        <h2>Como é o trabalho</h2>
         <p>
-            A <strong>Abordagem Centrada na Pessoa</strong> foi desenvolvida
-            pelo psicólogo humanista
-            <strong>Carl Rogers</strong> e se baseia em uma visão positiva do
-            ser humano. Ela parte do princípio de que cada pessoa possui uma
-            <strong>tendência natural ao crescimento e à autorrealização</strong>.
+            As sessões costumam ser semanais, e podemos rever a frequência ao longo do caminho.
+            Você traz o que estiver vivo naquele dia, e é a partir disso que conversamos.
         </p>
         <p>
-            Na prática, isso significa que o terapeuta não se coloca como um
-            especialista que vai "consertar" você ou te dizer o que fazer. Em
-            vez disso, o terapeuta oferece um ambiente seguro e acolhedor onde
-            você pode explorar livremente seus pensamentos e sentimentos.
+            Trabalho com a <strong>Abordagem Centrada na Pessoa</strong>, criada pelo psicólogo
+            Carl Rogers. Ela confia que cada pessoa tem recursos próprios para se compreender e
+            encontrar outras direções. Para isso, a relação importa muito: que você se sinta
+            escutado com empatia, aceito sem julgamento, e que eu esteja ali de verdade, sem
+            personagem.
+        </p>
+        <p>
+            Se quiser saber mais, escrevi sobre
+            <a href="/acp/relacao-principal-ferramenta-terapia/">por que a relação é a principal ferramenta da terapia</a>
+            e sobre <a href="/sobre/">a minha trajetória</a>.
         </p>
 
-        <h2>Atendimento em Vitória e online</h2>
+        <h2>No consultório à tarde e à noite, ou online</h2>
         <p>
-            Atendo presencialmente em <strong
-                ><a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">Jardim da Penha (Vitória - ES)</a></strong>
-            e também
-            <a href="/servicos/terapia-online/">online</a>, acolhendo pessoas de
-            Praia do Canto, Mata da Praia, Enseada do Suá, Barro Vermelho, Bento
-            Ferreira, Vila Velha e Serra.
+            Atendo em <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">Jardim da Penha</a>,
+            em frente à UFES, de segunda a sexta, a partir das 13h30. Para quem estuda ou trabalha
+            por perto, uma sessão à tarde pode caber entre um compromisso e outro.
         </p>
         <p>
-            Se a sua busca começou por uma dor específica, você também pode explorar páginas como
-            <a href="/experiencia/ansiedade/">ansiedade</a>,
-            <a href="/experiencia/depressao/">depressão</a> e
-            <a href="/experiencia/burnout/">burnout</a>.
+            Se vier ao consultório for difícil na sua rotina, também atendo
+            <a href="/servicos/terapia-online/">online</a>, por videochamada.
         </p>
     </article>
 </Section>
 
-<!-- CTA Box -->
-<Section variant="white">
+<!-- TrustPanel -->
+<Section variant="beige">
+    <TrustPanel title="O que vale saber antes de marcar" intro="Local, horário, formato e nota fiscal." />
+</Section>
+
+<!-- Agenda -->
+<Section variant="white" id="agenda">
     <div class="cta-box">
-        <h3>Agende sua primeira conversa</h3>
+        <h2>Marque sua primeira sessão</h2>
         <p>
-            Se quiser, me escreva brevemente o que está te trazendo. A partir daí, alinhamos se este é
-            o melhor formato para você neste momento.
+            Escolha um horário na agenda ou me escreva pelo WhatsApp para combinarmos.
         </p>
         <div class="widget-container">
             {#await LazyDoctoraliaWidgetPromise then module}
@@ -329,13 +261,9 @@
                 </a>
             {/await}
         </div>
-        <p>Ou fale comigo diretamente pelo WhatsApp:</p>
-        <Button
-            href={buildWhatsAppUrl("Olá, gostaria de agendar uma primeira conversa sobre psicoterapia individual.")}
-            variant="primary"
-        >
+        <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
             <Phone size={20} />
-            Falar no WhatsApp
+            Falar pelo WhatsApp
         </Button>
     </div>
 </Section>
@@ -395,17 +323,15 @@
 <!-- CTA Final -->
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Se chegou até aqui, talvez o próximo passo seja uma conversa</h2>
-        <p>
-            Você não precisa ter certeza de tudo para começar. Uma mensagem curta já é suficiente.
-        </p>
+        <h2>Basta me escrever</h2>
+        <p>Combinamos o horário e conversamos com calma no nosso encontro.</p>
         <Button
-            href={buildWhatsAppUrl("Olá, gostaria de agendar uma primeira conversa sobre psicoterapia individual.")}
+            href={buildWhatsAppUrl(whatsappMessages.default)}
             variant="secondary"
             size="lg"
         >
             <Phone size={20} />
-            Agendar Consulta
+            Falar pelo WhatsApp
         </Button>
     </div>
 </Section>
@@ -416,78 +342,57 @@
         gap: 1rem;
         justify-content: center;
         flex-wrap: wrap;
-        margin-bottom: 2rem;
+        margin-bottom: 1rem;
     }
 
-    .answer-box {
-        margin-bottom: 2rem;
+    .service-hero-note {
+        margin: 0 auto 2rem;
+        max-width: 620px;
+        color: var(--text-light);
+        font-size: 0.95rem;
+    }
+
+    /* links do texto visíveis sem depender só da cor */
+    .service-content p a,
+    .theme-card a {
+        color: var(--primary-dark);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+
+    .theme-list {
+        display: grid;
+        gap: 1rem;
+        margin: 1.5rem 0;
+    }
+
+    .theme-card {
         padding: 1.4rem 1.6rem;
         border-radius: var(--radius-md);
-        background: rgba(255, 255, 255, 0.92);
+        background: #fff;
+        border: 1px solid rgba(8, 186, 156, 0.16);
         border-left: 4px solid var(--primary-color);
         box-shadow: var(--shadow-sm);
+        /* espaço para o cabeçalho fixo ao chegar pela âncora */
+        scroll-margin-top: calc(var(--header-height) + 1rem);
     }
 
-    .answer-box p {
+    .theme-card h3 {
+        margin: 0 0 0.5rem;
+    }
+
+    .theme-card p {
         margin: 0;
-        line-height: 1.75;
-        color: var(--text-color);
     }
 
-    .decision-grid {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 1rem;
-        margin-bottom: 2rem;
-    }
-
-    .decision-card {
-        padding: 1.25rem;
-        border-radius: var(--radius-md);
-        background: rgba(255, 255, 255, 0.9);
-        border: 1px solid rgba(8, 186, 156, 0.1);
-        box-shadow: var(--shadow-sm);
-    }
-
-    .decision-card h3 {
-        margin-bottom: 0.5rem;
-        font-size: 1.02rem;
-    }
-
-    .decision-card p {
-        margin: 0;
-        color: var(--text-light);
-        line-height: 1.65;
-    }
-
-    .mid-cta-box {
-        margin: 2rem 0;
-        padding: 1.6rem;
-        border-radius: var(--radius-lg);
-        background: linear-gradient(135deg, rgba(8, 186, 156, 0.08), rgba(249, 236, 232, 0.7));
-        border: 1px solid rgba(8, 186, 156, 0.14);
-    }
-
-    .mid-cta-box h3 {
-        margin-bottom: 0.75rem;
-    }
-
-    .mid-cta-actions {
-        display: flex;
-        gap: 1rem;
-        flex-wrap: wrap;
-        margin-top: 1rem;
-    }
-
-    @media (max-width: 900px) {
-        .decision-grid {
-            grid-template-columns: 1fr;
-        }
+    .theme-card a {
+        display: inline-block;
+        margin-top: 0.75rem;
+        font-weight: 600;
     }
 
     @media (max-width: 640px) {
-        .service-hero-actions,
-        .mid-cta-actions {
+        .service-hero-actions {
             flex-direction: column;
         }
     }

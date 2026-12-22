@@ -1,6 +1,6 @@
 <script lang="ts">
     import { ExternalLink, Mail, MapPin, Phone } from "lucide-svelte";
-    import { buildWhatsAppUrl, getFullStreetAddress, siteProfile } from "$lib/data/siteProfile";
+    import { buildWhatsAppUrl, whatsappMessages, getFullStreetAddress, siteProfile } from "$lib/data/siteProfile";
     import {
         experienceNavItems,
         primaryServiceItems,
@@ -18,11 +18,11 @@
             <span>Confira fotos do consultório, endereço e a logística para encaixar o cuidado na sua rotina.</span>
         </a>
         <a
-            href={buildWhatsAppUrl("Olá, vi seu site e gostaria de conversar.")}
+            href={buildWhatsAppUrl(whatsappMessages.default)}
             class="footer-action-card footer-action-card--primary"
         >
             <strong>Quero iniciar pelo WhatsApp</strong>
-            <span>Escreva em poucas linhas o que está vivendo e receba orientação sobre o melhor próximo passo.</span>
+            <span>Basta me escrever. Combinamos o horário e o formato por mensagem.</span>
         </a>
     </div>
 

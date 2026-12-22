@@ -151,7 +151,7 @@
                 </ul>
             </li>
 
-            <li><a href="/psicologo-vitoria-es/" class="nav-link">Localização</a></li>
+            <li><a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/" class="nav-link">Localização</a></li>
             <li><a href="/artigos/" class="nav-link">Artigos</a></li>
             <li><a href="/contato/" class="nav-link">Contato</a></li>
         </ul>
@@ -282,7 +282,7 @@
                 </li>
 
                 <li>
-                    <a href="/psicologo-vitoria-es/" class="mobile-link" onclick={closeMenu}>
+                    <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/" class="mobile-link" onclick={closeMenu}>
                         <span>Localização</span>
                     </a>
                 </li>

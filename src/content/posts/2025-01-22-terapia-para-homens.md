@@ -3,7 +3,7 @@ slug: "terapia-para-homens"
 title: "Por que é tão difícil para muitos homens falar sobre o que sentem"
 description: "Entenda como a terapia pode ajudar homens a lidarem com emoções, relacionamentos e pressões sem precisar dar conta de tudo sozinho."
 category: "homens"
-categoryLabel: "Terapia para Homens"
+categoryLabel: "Masculinidades"
 date: "2025-01-22"
 dateLabel: "22 Jan 2025"
 publishedOrder: 2
@@ -101,7 +101,7 @@ Se você está cansado de carregar tudo sozinho, a terapia pode ser um lugar par
 </p>
 
 <p>
-<a href="/servicos/psicoterapia-para-homens/">Psicoterapia para homens em Vitória</a> ·
+<a href="/servicos/psicologo-para-homens/">Psicoterapia para homens em Vitória</a> ·
 <a href="/sobre/">Conheça meu trabalho</a> ·
 <a href="/servicos/grupos-e-rodas/">Grupos e Rodas</a> ·
 <a href="/contato/">Entrar em contato</a>

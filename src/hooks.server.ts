@@ -62,17 +62,17 @@ const blogRedirects: Record<string, string> = {
 // All entries point directly to final URLs (no redirect chains).
 const locationRedirects: Record<string, string> = {
     // Hub page
-    '/localizacao': '/psicologo-vitoria-es',
+    '/localizacao': '/psicologo-vitoria-es/psicologo-jardim-da-penha',
 
     // City and neighborhood pages (old structure → new root paths)
-    '/localizacao/psicologo-vitoria-es': '/psicologo-vitoria-es',
+    '/localizacao/psicologo-vitoria-es': '/',
     '/localizacao/psicologo-jardim-da-penha': '/psicologo-vitoria-es/psicologo-jardim-da-penha',
 
     // Previously removed pages — redirect directly to final destination (no intermediate hop)
     '/localizacao/psicologo-mata-da-praia': '/psicologo-vitoria-es/psicologo-jardim-da-penha',
-    '/localizacao/psicologo-praia-do-canto': '/psicologo-vitoria-es',
-    '/localizacao/psicologo-vila-velha': '/psicologo-vitoria-es',
-    '/localizacao/psicologo-serra-es': '/psicologo-vitoria-es',
+    '/localizacao/psicologo-praia-do-canto': '/',
+    '/localizacao/psicologo-vila-velha': '/',
+    '/localizacao/psicologo-serra-es': '/',
 };
 
 // Redirects for removed geographic category archive pages
@@ -85,7 +85,8 @@ export const handle: Handle = async ({ event, resolve }) => {
 
     // Location redirects (removed pages → main hubs)
     if (locationRedirects[pathnameWithoutSlash]) {
-        throw redirect(301, locationRedirects[pathnameWithoutSlash] + trailingSlash);
+        const target = locationRedirects[pathnameWithoutSlash];
+        throw redirect(301, target === '/' ? target : target + trailingSlash);
     }
 
     // Geographic category archive index redirects → /artigos/

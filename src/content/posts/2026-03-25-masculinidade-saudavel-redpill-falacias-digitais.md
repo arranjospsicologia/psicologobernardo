@@ -3,7 +3,7 @@ slug: "masculinidade-saudavel-redpill-falacias-digitais"
 title: "Masculinidade e Redpill: Por que Discursos Fáceis Seduzem (e o que a Psicologia Real Diz)"
 description: "Entenda por que discursos 'Redpill' seduzem homens em sofrimento e como a psicologia, através do memorando de Moynihan e diretrizes da APA, desmascara falácias como a 'negligência benigna'."
 category: "homens"
-categoryLabel: "Terapia para Homens"
+categoryLabel: "Masculinidades"
 date: "2026-03-25"
 dateLabel: "25 Mar 2026"
 publishedOrder: 1

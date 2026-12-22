@@ -25,7 +25,7 @@ export const serviceNavItems: NavigationItem[] = [
     },
     {
         name: "Psicoterapia para Homens",
-        href: "/servicos/psicoterapia-para-homens/",
+        href: "/servicos/psicologo-para-homens/",
         description:
             "Um lugar para homens falarem do que vivem, no próprio ritmo, em Vitória ou online.",
     },

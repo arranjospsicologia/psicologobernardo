@@ -105,7 +105,7 @@
         intro="Pelo WhatsApp combinamos horário e formato, presencial ou online."
         primaryHref={buildWhatsAppUrl(whatsappMessages.default)}
         primaryLabel="Começar pelo WhatsApp"
-        secondaryHref="/psicologo-vitoria-es/"
+        secondaryHref="/psicologo-vitoria-es/psicologo-jardim-da-penha/"
         secondaryLabel="Ver localização"
     />
 </Section>

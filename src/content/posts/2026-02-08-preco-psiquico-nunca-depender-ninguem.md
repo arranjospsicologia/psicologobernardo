@@ -3,7 +3,7 @@ slug: "preco-psiquico-nunca-depender-ninguem"
 title: "O preço psíquico de nunca depender de ninguém"
 description: "Você aprendeu que homem de verdade resolve tudo sozinho. Mas a autossuficiência radical tem um custo: solidão, exaustão e a sensação de nunca ser realmente conhecido."
 category: "homens"
-categoryLabel: "Terapia para Homens"
+categoryLabel: "Masculinidades"
 date: "2026-02-08"
 dateLabel: "08 Fev 2026"
 publishedOrder: 1

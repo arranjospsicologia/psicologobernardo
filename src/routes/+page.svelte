@@ -366,6 +366,7 @@
 		{/each}
 	</div>
 	<div class="section-link-row">
+		<a href="/servicos/psicologo-para-homens/" class="section-link">Psicoterapia para homens →</a>
 		<a href="/servicos/" class="section-link">Ver todos os serviços →</a>
 	</div>
 </Section>
@@ -388,9 +389,7 @@
 				<a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">
 					Conhecer o consultório em Jardim da Penha →
 				</a>
-				<a href="/psicologo-vitoria-es/">
-					Ver atendimento em Vitória →
-				</a>
+				
 			</div>
 		</div>
 		<ImageCarousel images={officeImages} />
@@ -752,6 +751,10 @@
 
 	/* ── Section link row ── */
 	.section-link-row {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 0.75rem 2rem;
 		margin-top: 1.5rem;
 		text-align: center;
 	}

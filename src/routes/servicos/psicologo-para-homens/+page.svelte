@@ -13,7 +13,7 @@
     } from "$lib";
     import { Phone, ChevronDown } from "lucide-svelte";
 
-    const pageUrl = `${siteProfile.siteUrl}/servicos/psicoterapia-para-homens/`;
+    const pageUrl = `${siteProfile.siteUrl}/servicos/psicologo-para-homens/`;
 
     let faqItems = $state([
         {
@@ -93,7 +93,7 @@
 </script>
 
 <SEO
-    title="Psicoterapia para homens em Vitória ES | Bernardo Carielo"
+    title="Psicólogo para homens em Vitória ES | Bernardo Carielo"
     description="Psicoterapia para homens em Jardim da Penha, Vitória, em frente à UFES, e online. Um lugar para falar de relações, trabalho, paternidade e decisões, no seu ritmo."
     canonical={pageUrl}
     {jsonLd}
@@ -111,7 +111,7 @@
 <!-- Hero -->
 <section class="service-hero">
     <div class="container">
-        <h1>Psicoterapia para homens em Vitória</h1>
+        <h1>Psicólogo para homens em Vitória</h1>
         <p class="hero-subtitle">
             Às vezes passa muito tempo sem que ninguém pergunte como você está. Ou perguntam, e você
             responde que está tudo bem porque não sabe por onde começar. Aqui há tempo para essa
@@ -147,7 +147,7 @@
 <!-- Conteúdo -->
 <Section variant="white">
     <article class="service-content service-content--links">
-        <h2>O que alguns homens trazem</h2>
+        <h2>O que alguns homens trazem para a terapia</h2>
         <p>
             Cada homem chega com a própria história. Estes são alguns assuntos que aparecem, e o seu
             pode ser outro.
@@ -224,7 +224,8 @@
             minutos. No fim, vemos juntos se faz sentido continuar. As sessões costumam ser semanais.
         </p>
         <p>
-            Trabalho com a <strong>Abordagem Centrada na Pessoa</strong>, criada pelo psicólogo Carl
+            A terapia para homens não é uma técnica à parte. É psicoterapia individual, com atenção ao
+            que ser homem significou na sua história. Trabalho com a <strong>Abordagem Centrada na Pessoa</strong>, criada pelo psicólogo Carl
             Rogers. Nela, a relação importa muito: que você seja escutado com empatia, aceito sem
             julgamento, e que eu esteja ali de verdade. Se quiser saber mais, veja
             <a href="/servicos/psicoterapia-individual/">como funciona a psicoterapia individual</a>.

@@ -73,7 +73,7 @@
                 <Phone size={20} />
                 Conversar pelo WhatsApp
             </Button>
-            <Button href="/psicologo-vitoria-es/" variant="outline">
+            <Button href="/psicologo-vitoria-es/psicologo-jardim-da-penha/" variant="outline">
                 Ver atendimento em Vitória
             </Button>
         </div>

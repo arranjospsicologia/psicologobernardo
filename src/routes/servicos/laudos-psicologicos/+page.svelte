@@ -299,7 +299,7 @@
                 >
             </li>
             <li>
-                <a href="/psicologo-vitoria-es/"
+                <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/"
                     >→ Consultório em Jardim da Penha</a
                 >
             </li>

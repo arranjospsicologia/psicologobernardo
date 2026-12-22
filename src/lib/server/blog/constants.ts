@@ -17,9 +17,9 @@ export const BLOG_CATEGORIES = [
     },
     {
         slug: "homens",
-        label: "Terapia para Homens",
+        label: "Masculinidades",
         description:
-            "Artigos sobre masculinidades, emoções e saúde mental masculina",
+            "Artigos sobre masculinidades, emoções e saúde mental dos homens",
     },
     {
         slug: "psicoterapia",

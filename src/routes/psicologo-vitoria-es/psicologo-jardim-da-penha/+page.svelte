@@ -110,7 +110,6 @@
 <Breadcrumb
     items={[
         { name: "Início", href: "/" },
-        { name: "Psicólogo em Vitória ES", href: "/psicologo-vitoria-es/" },
         { name: "Psicólogo em Jardim da Penha" },
     ]}
 />
@@ -191,6 +190,10 @@
             O consultório fica na <strong>Rua Darcy Grijó, 50, Sala 409</strong>, no
             Ed. Madison Office Tower, em frente à UFES. Um espaço reservado e silencioso,
             pensado para que a conversa aconteça com privacidade e calma.
+        </p>
+        <p>
+            Para quem vem de outros bairros de Vitória, o acesso é pela Reta da Penha ou pela
+            Av. Fernando Ferrari. Há vagas na rua, ao redor do prédio.
         </p>
         <p>
             Atendo psicoterapia individual e terapia de casal presencialmente, de segunda

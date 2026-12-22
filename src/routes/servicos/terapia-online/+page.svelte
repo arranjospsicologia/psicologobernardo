@@ -340,7 +340,7 @@
                 >
             </li>
             <li>
-                <a href="/psicologo-vitoria-es/"
+                <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/"
                     >→ Psicólogo em Vitória ES</a
                 >
             </li>

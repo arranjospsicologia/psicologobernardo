@@ -3,7 +3,7 @@ slug: "vicio-trabalho-workaholic-burnout"
 title: "Vício em trabalho: quando o sucesso vira prisão"
 description: "O vício em trabalho (workaholism) é mais do que trabalhar muito. É uma compulsão que afeta saúde, relacionamentos e identidade. Entenda os sinais e como sair desse ciclo."
 category: "homens"
-categoryLabel: "Terapia para Homens"
+categoryLabel: "Masculinidades"
 date: "2026-01-27"
 dateLabel: "27 Jan 2026"
 publishedOrder: 2

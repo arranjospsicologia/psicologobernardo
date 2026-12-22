@@ -225,7 +225,7 @@
         <p>
             No grupo, a relação com os outros também faz parte da experiência. Alguém conta algo seu, e
             outra pessoa se reconhece ali. Essa vivência acompanha a minha escuta no consultório,
-            inclusive na <a href="/servicos/psicoterapia-para-homens/">psicoterapia para homens</a>.
+            inclusive na <a href="/servicos/psicologo-para-homens/">psicoterapia para homens</a>.
         </p>
         <p>
             Os grupos acontecem pela Arranjos.

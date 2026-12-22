@@ -84,8 +84,8 @@
 </script>
 
 <SEO
-    title="Terapia de Casal em Vitória ES | Bernardo Carielo"
-    description="Terapia de casal em Vitória ES e online. Entenda quando procurar, como funciona e o que esperar das primeiras sessões."
+    title="Terapia de casal em Vitória ES | Psicólogo de casal"
+    description="Terapia de casal com o psicólogo Bernardo Carielo em Jardim da Penha, Vitória ES, e online. Veja quando procurar, como funciona e o que esperar das sessões."
     canonical="https://psicologobernardo.com.br/servicos/terapia-de-casal/"
     jsonLd={serviceSchema}
     preloadImage="/images/servicos/terapia-de-casal-sala-800w.webp"
@@ -105,8 +105,7 @@
     <div class="container">
         <h1>Terapia de Casal em Vitória</h1>
         <p class="hero-subtitle">
-            Um lugar para fortalecer o diálogo, lidar com conflitos e
-            reconstruir o vínculo entre vocês, no ritmo de cada um.
+            Sou psicólogo e atendo casais em Jardim da Penha, em frente à UFES, e online. Um lugar para vocês conversarem sobre o que está difícil, no ritmo de cada um.
         </p>
         <div class="service-hero-actions">
             <Button
@@ -116,8 +115,8 @@
                 <Phone size={20} />
                 Conversar pelo WhatsApp
             </Button>
-            <Button href="/psicologo-vitoria-es/" variant="outline">
-                Ver atendimento em Vitória
+            <Button href="/psicologo-vitoria-es/psicologo-jardim-da-penha/" variant="outline">
+                Conhecer o consultório
             </Button>
         </div>
         <div class="hero-image room-photo">
@@ -299,7 +298,7 @@
             <li><a href="/servicos/psicoterapia-individual/">→ Psicoterapia individual</a></li>
             <li><a href="/servicos/terapia-online/">→ Terapia online</a></li>
             <li><a href="/experiencia/relacionamento/">→ Dificuldades nos relacionamentos</a></li>
-            <li><a href="/psicologo-vitoria-es/">→ Psicólogo em Vitória ES</a></li>
+            <li><a href="/">→ Psicólogo em Vitória ES</a></li>
         </ul>
     </div>
 </Section>

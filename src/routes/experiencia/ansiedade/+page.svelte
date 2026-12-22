@@ -269,7 +269,7 @@
                 <a href="/experiencia/burnout/">→ Psicólogo para Burnout</a>
             </li>
             <li>
-                <a href="/psicologo-vitoria-es/">→ Atendimento presencial em Vitória</a>
+                <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">→ Consultório em Jardim da Penha, Vitória</a>
             </li>
             <li>
                 <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">→ Consultório em Jardim da Penha</a>

@@ -94,7 +94,7 @@
 </script>
 
 <SEO
-    title="Psicoterapia individual em Vitória ES | Bernardo Carielo"
+    title="Psicoterapia individual em Vitória ES | Terapia para adultos"
     description="Psicoterapia individual para adultos em Jardim da Penha, Vitória, em frente à UFES, e online. Relacionamentos, ansiedade e decisões difíceis. Segunda a sexta, das 13h30 às 21h."
     canonical="https://psicologobernardo.com.br/servicos/psicoterapia-individual/"
     jsonLd={serviceSchema}
@@ -258,7 +258,7 @@
     <div class="related-links">
         <h3>Veja também</h3>
         <ul>
-            <li><a href="/psicologo-vitoria-es/">→ Psicólogo em Vitória ES</a></li>
+            <li><a href="/">→ Psicólogo em Vitória ES</a></li>
             <li>
                 <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/"
                     >→ Consultório em Jardim da Penha</a
@@ -270,7 +270,7 @@
                 >
             </li>
             <li>
-                <a href="/servicos/psicoterapia-para-homens/">→ Psicoterapia para homens</a>
+                <a href="/servicos/psicologo-para-homens/">→ Psicoterapia para homens</a>
             </li>
             <li>
                 <a href="/servicos/terapia-de-casal/">→ Terapia de Casal</a>

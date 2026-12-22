@@ -114,7 +114,7 @@ Quando você percebe que está deixando de viver partes importantes da rotina po
 </p>
 
 <p>
-A <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a> pode ajudar a recalibrar esse alarme interno sem infantilizar sua experiência nem tratar prudência como exagero. Se a sua busca estiver mais ampla, a página de <a href="/psicologo-vitoria-es/">atendimento em Vitória</a> organiza esse contexto.
+A <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a> pode ajudar a recalibrar esse alarme interno sem infantilizar sua experiência nem tratar prudência como exagero. Se a sua busca estiver mais ampla, a página de <a href="/">atendimento em Vitória</a> organiza esse contexto.
 </p>
 </section>
 

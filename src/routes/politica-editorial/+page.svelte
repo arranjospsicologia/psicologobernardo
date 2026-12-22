@@ -22,7 +22,7 @@
         <span class="editorial-badge"><BookOpen size={16} /> Transparência editorial</span>
         <h1>Como este blog é escrito e revisado</h1>
         <p class="editorial-lead">
-            Cada texto publicado aqui passa por um processo editorial com autoria humana,
+            Cada texto publicado aqui passa por um processo editorial com
             revisão clínica e cuidado com os limites éticos da psicologia.
             Esta página explica como esse processo funciona.
         </p>
@@ -41,7 +41,7 @@
             <div>
                 <h2>Quem escreve</h2>
                 <p>
-                    Os artigos são escritos por mim, <a href="/sobre/">Bernardo Carielo</a>,
+                    Os artigos são de minha autoria e responsabilidade. Sou <a href="/sobre/">Bernardo Carielo</a>,
                     psicólogo clínico (CRP 16/5527), formado pela Universidade Federal do
                     Espírito Santo (UFES) e orientado pela Abordagem Centrada na Pessoa
                     (ACP) de Carl Rogers.

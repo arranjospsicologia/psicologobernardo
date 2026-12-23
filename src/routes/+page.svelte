@@ -17,6 +17,7 @@
 		themeItems,
 	} from "$lib";
 	import BuscaArtigos from "$lib/components/BuscaArtigos.svelte";
+	import Seta from "$lib/components/Seta.svelte";
 
 	const whatsapp = buildWhatsAppUrl(whatsappMessages.default);
 
@@ -146,7 +147,7 @@
 		nome="hero"
 		larguras={[1600, 2560, 3400]}
 		sizes="max(100vw, 1240px)"
-		menor={{ nome: "hero-m", larguras: [780, 1170, 1560], ate: 980 }}
+		menor={{ nome: "abertura-cel", larguras: [780, 1170, 1560], ate: 980 }}
 		alt="Bernardo Carielo, psicólogo em Vitória ES, sentado no consultório"
 		width={2560}
 		height={1252}
@@ -173,11 +174,14 @@
 <!-- Informações práticas logo abaixo do topo -->
 <div class="fatos">
 	<div class="container">
-		<ul>
-			<li>Bernardo Carielo · CRP-16/5527</li>
-			<li>{siteProfile.address.streetAddress}, {siteProfile.address.neighborhood}</li>
-			<li>Sessões de {siteProfile.sessionMinutes.individual} minutos</li>
-			<li>Nota fiscal para reembolso</li>
+		<ul class="quadro">
+			<li><b>Bernardo Carielo</b> <span>CRP-16/5527</span></li>
+			<li>
+				<b>{siteProfile.address.streetAddress.replace(", ", ",\u00a0")}</b>
+				<span>{siteProfile.address.neighborhood}</span>
+			</li>
+			<li><b>Sessões</b> <span>de {siteProfile.sessionMinutes.individual} minutos</span></li>
+			<li><b>Nota fiscal</b> <span>para reembolso</span></li>
 		</ul>
 	</div>
 </div>
@@ -218,12 +222,15 @@
 		<div class="servicos__texto">
 			<h2>Como posso <b>atender você</b></h2>
 			<p>Meu trabalho principal é a psicoterapia individual. Também atendo casais e faço atendimento online.</p>
-			<ul>
+			<ul class="quadro">
 				{#each primaryServiceItems as item}
 					<li>
 						<a href={item.href}>
-							<h3><At texto={item.name} /></h3>
-							<p>{item.description}</p>
+							<div>
+								<h3>{item.name}</h3>
+								<p>{item.description}</p>
+							</div>
+							<Seta />
 						</a>
 					</li>
 				{/each}
@@ -465,12 +472,35 @@
 		background: var(--claro);
 	}
 
+	/* Um painel só, apoiado na borda da abertura */
 	.fatos ul {
-		display: flex;
-		flex-wrap: wrap;
-		justify-content: space-between;
-		gap: 6px 32px;
-		padding-block: 22px;
+		position: relative;
+		display: grid;
+		grid-template-columns: repeat(4, auto);
+		margin-top: -46px;
+		padding-block: 24px;
+	}
+
+	.fatos li {
+		padding-inline: clamp(18px, 2vw, 32px);
+		line-height: 1.4;
+	}
+
+	.fatos li + li {
+		border-left: 1px solid var(--fio);
+	}
+
+	.fatos b,
+	.fatos span {
+		display: block;
+	}
+
+	.fatos b {
+		font-weight: 600;
+		letter-spacing: -0.012em;
+	}
+
+	.fatos span {
 		font-size: 0.97rem;
 		color: var(--tinta-2);
 	}
@@ -549,31 +579,48 @@
 		margin-top: 1.8rem;
 	}
 
+	.servicos li + li {
+		border-top: 1px solid var(--fio);
+	}
+
 	.servicos li a {
-		display: block;
-		padding-block: 14px;
+		display: grid;
+		grid-template-columns: 1fr auto;
+		gap: 18px;
+		align-items: center;
+		margin-inline: 24px;
+		padding-block: 19px;
 		text-decoration: none;
 	}
 
-	.servicos li :global(.at) {
-		font-size: 1.3rem;
-		font-weight: 400;
-		letter-spacing: -0.018em;
+	.servicos li h3 {
+		font-size: 1.28rem;
+		font-weight: 600;
+		letter-spacing: -0.02em;
 		line-height: 1.3;
 	}
 
-	.servicos li a:hover :global(.at),
-	.servicos li:first-child :global(.at) {
-		font-weight: 600;
-	}
-
-	.servicos li:first-child :global(.at) {
-		font-size: 1.6rem;
-	}
-
 	.servicos li p {
+		margin-top: 0.2rem;
 		font-size: 1rem;
 		line-height: 1.5;
+		color: var(--tinta-2);
+	}
+
+	.servicos li :global(svg) {
+		rotate: -90deg;
+		transition: translate 0.25s;
+	}
+
+	.servicos li a:hover h3 {
+		text-decoration: underline;
+		text-decoration-color: var(--turquesa);
+		text-decoration-thickness: 2px;
+		text-underline-offset: 0.24em;
+	}
+
+	.servicos li a:hover :global(svg) {
+		translate: 4px 0;
 	}
 
 	.consultorio .container {
@@ -726,13 +773,6 @@
 		}
 	}
 
-	@media (max-width: 1100px) {
-		.fatos ul {
-			display: grid;
-			grid-template-columns: 1fr 1fr;
-		}
-	}
-
 	@media (max-width: 1000px) {
 		.consultorio .container,
 		.sobre__grade,
@@ -777,14 +817,14 @@
 
 		.hero > :global(picture img) {
 			height: auto;
-			aspect-ratio: 16 / 9;
-			object-position: 50% 24%;
+			aspect-ratio: 4 / 3;
+			object-position: 50% 40%;
 		}
 
 		.hero .container {
 			display: block;
 			min-height: 0;
-			padding-block: 40px 52px;
+			padding-block: 40px 88px;
 		}
 
 		.hero__texto {
@@ -794,12 +834,12 @@
 
 	@media (max-width: 760px) {
 		.hero > :global(picture img) {
-			aspect-ratio: 1170 / 810;
-			object-position: 50% 10%;
+			aspect-ratio: 1170 / 1070;
+			object-position: 50% 52%;
 		}
 
 		.hero .container {
-			padding-block: 28px 40px;
+			padding-block: 26px 84px;
 		}
 
 		.hero h1 {
@@ -820,9 +860,25 @@
 		}
 
 		.fatos ul {
-			grid-template-columns: 1fr;
-			gap: 4px;
-			padding-block: 20px;
+			grid-template-columns: auto 1fr;
+			margin-top: -52px;
+			padding: 4px 16px;
+		}
+
+		.fatos li {
+			padding: 16px 14px 16px 0;
+		}
+
+		.fatos li:nth-child(even) {
+			padding-inline: 14px 0;
+		}
+
+		.fatos li + li:nth-child(odd) {
+			border-left: 0;
+		}
+
+		.fatos li:nth-child(n + 3) {
+			border-top: 1px solid var(--fio);
 		}
 
 		.consultorio > :global(picture img) {

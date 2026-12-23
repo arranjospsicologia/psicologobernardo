@@ -56,7 +56,7 @@ export const experienceNavItems: NavigationItem[] = [
         name: "Relacionamentos",
         href: "/experiencia/relacionamento/",
         description:
-            "Para conflitos, términos, repetições de padrão e dúvidas importantes na vida afetiva.",
+            "Para brigas que sempre voltam, ciúme, o fim de uma relação ou a dúvida entre ficar e sair.",
     },
     {
         name: "Ansiedade",

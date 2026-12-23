@@ -772,6 +772,16 @@ summary:hover .at,
 	margin-top: 2.2rem;
 }
 
+/* ---------- Quadro: reúne informações que formam um conjunto ---------- */
+
+.quadro {
+	background: #fff;
+	border-radius: 16px;
+	box-shadow:
+		0 0 0 1px #10353d14,
+		0 14px 34px -18px #10353d40;
+}
+
 /* ---------- Dúvidas ---------- */
 
 .faq-item {

@@ -41,7 +41,9 @@ const has = (text: string, term: string) =>
 let index: Promise<Prepared[]> | undefined;
 
 export function loadIndex(): Promise<Prepared[]> {
-    index ??= fetch("/busca.json")
+    // Os arquivos do site ficam guardados por semanas no navegador. "no-cache"
+    // confere se há versão nova, para a busca incluir os artigos recentes.
+    index ??= fetch("/busca.json", { cache: "no-cache" })
         .then((response) => {
             if (!response.ok) throw new Error(String(response.status));
             return response.json() as Promise<SearchEntry[]>;

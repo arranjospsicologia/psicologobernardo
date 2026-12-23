@@ -10,48 +10,37 @@
         whatsappMessages,
         schemaIds,
         siteProfile,
+        Faq,
+        Foto,
     } from "$lib";
-    import { Phone, ChevronDown } from "lucide-svelte";
 
     const pageUrl = `${siteProfile.siteUrl}/experiencia/ansiedade/`;
     const pageTitle = "Psicólogo para ansiedade em Vitória";
     const pageDescription =
         "Psicoterapia para quem convive com ansiedade, em Jardim da Penha, Vitória, em frente à UFES, e online. Um tempo para entender o que você está vivendo, no seu ritmo.";
 
-    let faqItems = $state([
+    const faqItems = [
         {
             question: "A terapia ajuda na ansiedade?",
             answer: "Pode ajudar, sim. Muitas pessoas passam a entender melhor o que dispara a ansiedade e como respondem a ela. Isso não acontece igual para todo mundo, e eu não tenho como prometer um resultado. Ao longo das sessões, vamos percebendo juntos se está fazendo sentido para você.",
-            open: false,
         },
         {
             question: "Preciso ter um diagnóstico para começar?",
             answer: "Não. Você pode vir porque anda preocupado demais, porque dorme mal ou porque sente que algo não vai bem. Se em algum momento uma avaliação médica puder ajudar, conversamos sobre isso.",
-            open: false,
         },
         {
             question: "Quanto tempo leva?",
             answer: "Depende de você e do que está vivendo. Não trabalho com um número fechado de sessões. De tempos em tempos, conversamos sobre como está sendo e sobre o que faz sentido dali para a frente.",
-            open: false,
         },
         {
             question: "A terapia substitui o remédio?",
             answer: "São cuidados diferentes, e podem andar juntos. Quem avalia a necessidade de remédio é o médico. Se você já toma algum, não pare por conta própria: converse com quem receitou.",
-            open: false,
         },
         {
             question: "Dá para fazer online?",
             answer: "Sim. O atendimento online é regulamentado pelo Conselho Federal de Psicologia. Você só precisa de uma boa conexão e de um lugar onde possa falar com privacidade.",
-            open: false,
         },
-    ]);
-
-    function toggleFaq(index: number) {
-        faqItems = faqItems.map((item, i) => ({
-            ...item,
-            open: i === index ? !item.open : false,
-        }));
-    }
+    ];
 
     const jsonLd = $derived({
         "@context": "https://schema.org",
@@ -107,7 +96,6 @@
     description={pageDescription}
     canonical={pageUrl}
     {jsonLd}
-    preloadImage="/images/experiencia/ansiedade-350.avif"
 />
 
 <Breadcrumb
@@ -118,53 +106,41 @@
     ]}
 />
 
-<section class="experience-hero">
+<section class="topo topo--foto">
     <div class="container">
-        <h1>Psicólogo para ansiedade em Vitória</h1>
-        <p class="hero-subtitle">
-            Quando a cabeça não para e o corpo fica em alerta, até descansar vira esforço. A terapia
-            é um tempo na semana para olhar para isso com calma, com alguém ao lado.
-        </p>
-        <div class="hero-buttons">
-            <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
-                <Phone size={20} />
-                Falar pelo WhatsApp
-            </Button>
-            <Button href="/agendar/" variant="outline">Ver agenda online</Button>
+        <div class="topo__texto">
+            <h1>Psicólogo para <b>ansiedade</b> em Vitória</h1>
+            <p>
+                Quando a cabeça não para e o corpo fica em alerta, até descansar vira esforço. A terapia
+                é um tempo na semana para olhar para isso com calma, com alguém ao lado.
+            </p>
+            <div class="botoes">
+                <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
+                    Falar pelo WhatsApp
+                </Button>
+                <Button href="/agendar/" variant="outline">Ver agenda online</Button>
+            </div>
+            <p class="nota">
+                Consultório em Jardim da Penha, em frente à UFES. Segunda a sexta, das 13h30 às 21h.
+                Também online.
+            </p>
         </div>
-        <p class="service-hero-note">
-            Consultório em Jardim da Penha, em frente à UFES. Segunda a sexta, das 13h30 às 21h.
-            Também online.
-        </p>
-        <div class="hero-image">
-            <picture>
-                <source
-                    srcset="/images/experiencia/ansiedade-200.avif 200w,
-                            /images/experiencia/ansiedade-350.avif 350w"
-                    sizes="(max-width: 480px) 200px, 350px"
-                    type="image/avif"
-                />
-                <source
-                    srcset="/images/experiencia/ansiedade-200.webp 200w,
-                            /images/experiencia/ansiedade-350.webp 350w"
-                    sizes="(max-width: 480px) 200px, 350px"
-                    type="image/webp"
-                />
-                <img
-                    src="/images/experiencia/ansiedade-350.webp"
-                    alt="Ilustração da página sobre ansiedade"
-                    width="350"
-                    height="350"
-                    loading="eager"
-                    fetchpriority="high"
-                />
-            </picture>
-        </div>
+    </div>
+    <div class="topo__foto">
+        <Foto
+            nome="ansiedade"
+            larguras={[780, 1200, 1800]}
+            sizes="(max-width: 900px) 100vw, 45vw"
+            alt="Janela do consultório com cortina de macramê e luz suave, ao lado do sofá"
+            width={1800}
+            height={1500}
+            prioridade
+        />
     </div>
 </section>
 
 <Section variant="white">
-    <article class="experience-content service-content--links">
+    <article class="conversa">
         <h2>Como a ansiedade aparece no dia a dia</h2>
         <p>
             Sentir ansiedade faz parte da vida. Ela vem antes de uma prova, de uma conversa importante
@@ -227,72 +203,33 @@
 </Section>
 
 <Section variant="white" id="faq">
-    <div class="section-header">
-        <h2>Perguntas frequentes sobre terapia e ansiedade</h2>
+    <div class="duas">
+        <div class="section-header">
+        <h2>Perguntas frequentes sobre <b>terapia e ansiedade</b></h2>
     </div>
-    <div class="faq-container">
-        {#each faqItems as item, index}
-            <details class="faq-item" bind:open={item.open}>
-                <summary
-                    class="faq-question"
-                    onclick={(e) => {
-                        e.preventDefault();
-                        toggleFaq(index);
-                    }}
-                >
-                    <span>{item.question}</span>
-                    <ChevronDown size={20} class={item.open ? "chevron open" : "chevron"} />
-                </summary>
-                <div class="faq-answer">
-                    <p>{item.answer}</p>
-                </div>
-            </details>
-        {/each}
+        <Faq items={faqItems} />
     </div>
 </Section>
 
-<Section variant="beige">
-    <div class="related-links">
+<Section variant="white">
+    <div class="related-links duas">
         <h3>Veja também</h3>
         <ul>
-            <li><a href="/servicos/psicoterapia-individual/">→ Psicoterapia individual</a></li>
-            <li><a href="/servicos/terapia-online/">→ Terapia online</a></li>
-            <li><a href="/experiencia/burnout/">→ Burnout e esgotamento no trabalho</a></li>
-            <li><a href="/experiencia/depressao/">→ Depressão e tristeza que não passa</a></li>
-            <li><a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">→ Consultório em Jardim da Penha</a></li>
+            <li><a href="/servicos/psicoterapia-individual/">Psicoterapia individual</a></li>
+            <li><a href="/servicos/terapia-online/">Terapia online</a></li>
+            <li><a href="/experiencia/burnout/">Burnout e esgotamento no trabalho</a></li>
+            <li><a href="/experiencia/depressao/">Depressão e tristeza que não passa</a></li>
+            <li><a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">Consultório em Jardim da Penha</a></li>
         </ul>
     </div>
 </Section>
 
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Basta me escrever</h2>
+        <h2 class="curto">Basta <b class="sub">me escrever</b></h2>
         <p>Combinamos o horário e conversamos com calma no nosso encontro.</p>
-        <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="secondary" size="lg">
-            <Phone size={20} />
+        <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="secondary">
             Falar pelo WhatsApp
         </Button>
     </div>
 </Section>
-
-<style>
-    .hero-buttons {
-        display: flex;
-        gap: 1rem;
-        justify-content: center;
-        flex-wrap: wrap;
-        margin: 1.5rem 0 1rem;
-    }
-
-    .hero-image {
-        width: fit-content;
-        margin: 0 auto;
-    }
-
-    @media (max-width: 560px) {
-        .hero-buttons {
-            flex-direction: column;
-            align-items: center;
-        }
-    }
-</style>

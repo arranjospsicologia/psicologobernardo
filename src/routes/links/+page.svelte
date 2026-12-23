@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { MessageCircle, ArrowRight, ArrowUpRight } from "lucide-svelte";
+    import { ArrowRight, ArrowUpRight } from "lucide-svelte";
     import { buildWhatsAppUrl, siteProfile } from "$lib";
 
     const whatsappUrl = buildWhatsAppUrl(
@@ -113,12 +113,12 @@
         <header class="profile">
             <img
                 class="profile-logo"
-                src="/images/logo.svg"
-                width="96"
-                height="96"
+                src="/images/site/marca.svg"
+                width="58"
+                height="50"
                 alt="Logotipo de Bernardo Carielo, psicólogo"
             />
-            <h1 class="profile-name">Bernardo Carielo — Psicólogo</h1>
+            <h1 class="profile-name"><b>Bernardo Carielo</b> — Psicólogo</h1>
             <p class="profile-tagline">O melhor jeito de viver é autêntico.</p>
         </header>
 
@@ -136,9 +136,6 @@
                         target="_blank"
                         rel="noopener noreferrer"
                     >
-                        <span class="hero-cta-icon" aria-hidden="true">
-                            <MessageCircle size={26} strokeWidth={2.2} />
-                        </span>
                         <span class="hero-cta-text">
                             <span class="hero-cta-title">Vamos conversar?</span>
                             <span class="hero-cta-sub">Atendimento pelo WhatsApp</span>
@@ -189,241 +186,105 @@
 
 <style>
     .links-page {
-        min-height: 100vh;
         min-height: 100dvh;
-        background: linear-gradient(
-            170deg,
-            var(--secondary-light) 0%,
-            var(--secondary-color) 55%,
-            #f3e3dc 100%
-        );
-        padding: 2.5rem 1.25rem 3rem;
-        display: flex;
-        justify-content: center;
+        padding: 2.5rem 20px 3rem;
+        background: var(--creme);
     }
 
     .links-shell {
-        width: 100%;
+        display: grid;
+        gap: 2.2rem;
         max-width: 30rem;
-        display: flex;
-        flex-direction: column;
-        gap: 1.75rem;
-    }
-
-    /* ---- Perfil ---- */
-    .profile {
-        text-align: center;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 0.4rem;
+        margin-inline: auto;
     }
 
     .profile-logo {
-        width: 96px;
-        height: 96px;
-        border-radius: 50%;
-        background: var(--white);
-        box-shadow: var(--shadow-md);
-        padding: 0.35rem;
-        object-fit: contain;
+        width: 58px;
+        height: 50px;
     }
 
     .profile-name {
-        font-size: 1.3rem;
-        font-weight: 600;
-        color: var(--black);
-        margin: 0.25rem 0 0;
-        letter-spacing: -0.01em;
+        margin-top: 1rem;
+        font-size: 1.9rem;
+        line-height: 1.12;
     }
 
     .profile-tagline {
-        font-size: 0.95rem;
-        color: var(--text-light);
-        margin: 0;
-        font-style: italic;
-    }
-
-    /* ---- CTA principal (WhatsApp) ---- */
-    .hero-cta {
-        display: flex;
-        align-items: center;
-        gap: 1rem;
-        min-height: 4.25rem;
-        padding: 0.9rem 1.25rem;
-        border-radius: var(--radius-md);
-        background: linear-gradient(
-            135deg,
-            var(--primary-color) 0%,
-            var(--primary-dark) 100%
-        );
-        color: var(--white);
-        text-decoration: none;
-        box-shadow: 0 6px 20px rgba(8, 186, 156, 0.35);
-        transition:
-            transform 0.2s ease,
-            box-shadow 0.2s ease;
-    }
-
-    .hero-cta:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 10px 28px rgba(8, 186, 156, 0.45);
-        color: var(--white);
-    }
-
-    .hero-cta-icon {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        width: 3rem;
-        height: 3rem;
-        flex-shrink: 0;
-        border-radius: 50%;
-        background: rgba(255, 255, 255, 0.18);
-    }
-
-    .hero-cta-text {
-        display: flex;
-        flex-direction: column;
-        line-height: 1.25;
-    }
-
-    .hero-cta-title {
-        font-size: 1.15rem;
-        font-weight: 600;
-    }
-
-    .hero-cta-sub {
-        font-size: 0.9rem;
-        opacity: 0.92;
-    }
-
-    /* ---- Seções ---- */
-    .link-section {
-        display: flex;
-        flex-direction: column;
-        gap: 0.6rem;
+        margin-top: 0.5rem;
+        color: var(--tinta-foto);
     }
 
     .section-title {
-        font-size: 0.78rem;
+        margin-bottom: 0.7rem;
+        font-size: 1.0625rem;
         font-weight: 600;
-        text-transform: uppercase;
-        letter-spacing: 0.08em;
-        color: var(--text-lighter);
-        margin: 0 0 0.1rem 0.25rem;
+        letter-spacing: -0.012em;
     }
 
-    .link-list {
-        list-style: none;
-        margin: 0;
-        padding: 0;
-        display: flex;
-        flex-direction: column;
-        gap: 0.6rem;
+    .hero-cta {
+        display: block;
+        margin-bottom: 0.9rem;
+        padding: 1.05rem 1.3rem;
+        border-radius: 12px;
+        background: var(--petroleo);
+        color: #fff;
+        line-height: 1.35;
+        text-decoration: none;
+        transition: background 0.2s;
     }
 
-    /* ---- Cartões ---- */
+    .hero-cta:hover {
+        background: var(--petroleo-2);
+    }
+
+    .hero-cta-title,
+    .hero-cta-sub,
+    .link-label,
+    .link-sub {
+        display: block;
+    }
+
+    .hero-cta-title {
+        font-size: 1.2rem;
+        font-weight: 600;
+    }
+
+    .link-list li {
+        border-top: 1px solid var(--fio);
+    }
+
+    .link-list li:last-child {
+        border-bottom: 1px solid var(--fio);
+    }
+
     .link-card {
         display: flex;
         align-items: center;
-        gap: 0.75rem;
-        min-height: 3.5rem;
-        padding: 0.85rem 1.1rem;
-        background: var(--white);
-        border-radius: var(--radius-sm);
-        border-left: 4px solid var(--primary-color);
-        box-shadow: var(--shadow-sm);
-        color: var(--text-color);
+        justify-content: space-between;
+        gap: 1rem;
+        min-height: 64px;
+        padding-block: 0.8rem;
+        line-height: 1.4;
         text-decoration: none;
-        transition:
-            transform 0.2s ease,
-            box-shadow 0.2s ease;
-    }
-
-    .link-card:hover {
-        transform: translateY(-2px);
-        box-shadow: var(--shadow-md);
-        color: var(--text-color);
-    }
-
-    .link-text {
-        display: flex;
-        flex-direction: column;
-        gap: 0.1rem;
-        flex: 1;
-        min-width: 0;
     }
 
     .link-label {
-        font-size: 1rem;
+        font-size: 1.1rem;
+        transition: font-weight 0.3s var(--curva);
+    }
+
+    .link-card:hover .link-label {
         font-weight: 600;
-        color: var(--black);
-        line-height: 1.3;
     }
 
     .link-sub {
-        font-size: 0.85rem;
-        color: var(--text-light);
-        line-height: 1.35;
-    }
-
-    .link-icon {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        flex-shrink: 0;
-        color: var(--primary-color);
-        transition: transform 0.2s ease;
-    }
-
-    .link-card:hover .link-icon {
-        transform: translateX(2px);
-    }
-
-    /* ---- Rodapé ---- */
-    .links-footer {
-        margin-top: 0.75rem;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 0.6rem;
-        text-align: center;
+        font-size: 0.95rem;
+        color: var(--tinta-foto);
     }
 
     .footer-site {
-        font-size: 0.9rem;
-        font-weight: 500;
-        color: var(--text-light);
-        text-decoration: none;
-    }
-
-    .footer-site:hover {
-        color: var(--primary-dark);
-    }
-
-    /* ---- Acessibilidade ---- */
-    .hero-cta:focus-visible,
-    .link-card:focus-visible,
-    .footer-site:focus-visible {
-        outline: 2px solid var(--primary-dark);
-        outline-offset: 3px;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-        .hero-cta,
-        .link-card,
-        .link-icon {
-            transition: none;
-        }
-
-        .hero-cta:hover,
-        .link-card:hover {
-            transform: none;
-        }
-
-        .link-card:hover .link-icon {
-            transform: none;
-        }
+        display: inline-block;
+        padding-block: 0.6rem;
+        text-underline-offset: 0.3em;
     }
 </style>

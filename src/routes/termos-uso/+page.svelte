@@ -1,13 +1,5 @@
 <script lang="ts">
     import { Section, Button, Breadcrumb, buildWhatsAppUrl, whatsappMessages } from "$lib";
-    import {
-        Phone,
-        List,
-        ChevronRight,
-        AlertTriangle,
-        AlertCircle,
-        Mail,
-    } from "lucide-svelte";
 </script>
 
 <svelte:head>
@@ -24,61 +16,61 @@
     items={[{ name: "Início", href: "/" }, { name: "Termos de Uso" }]}
 />
 
-<section class="legal-hero">
-    <div class="container">
-        <h1>Termos de Uso</h1>
+<section class="topo">
+    <div class="container topo__texto">
+        <h1>Termos <b>de Uso</b></h1>
         <p>Última atualização: 25 de outubro de 2025</p>
     </div>
 </section>
 
 <Section variant="white">
-    <div class="legal-content">
+    <div class="secoes">
         <!-- Índice -->
-        <nav class="legal-toc">
-            <h3><List size={20} /> Índice</h3>
-            <ul>
+        <nav class="conversa" aria-label="Índice">
+            <h2>Índice</h2>
+            <ul class="indice">
                 <li>
                     <a href="#aceitacao"
-                        ><ChevronRight size={16} /> 1. Aceitação dos Termos</a
+                        >1. Aceitação dos Termos</a
                     >
                 </li>
                 <li>
                     <a href="#descricao"
-                        ><ChevronRight size={16} /> 2. Descrição do Serviço</a
+                        >2. Descrição do Serviço</a
                     >
                 </li>
                 <li>
                     <a href="#uso-apropriado"
-                        ><ChevronRight size={16} /> 3. Uso Apropriado</a
+                        >3. Uso Apropriado</a
                     >
                 </li>
                 <li>
                     <a href="#propriedade"
-                        ><ChevronRight size={16} /> 4. Propriedade Intelectual</a
+                        >4. Propriedade Intelectual</a
                     >
                 </li>
                 <li>
                     <a href="#isencao"
-                        ><ChevronRight size={16} /> 5. Isenção de Garantias</a
+                        >5. Isenção de Garantias</a
                     >
                 </li>
                 <li>
                     <a href="#relacao-terapeutica"
-                        ><ChevronRight size={16} /> 6. Relação Terapêutica</a
+                        >6. Relação Terapêutica</a
                     >
                 </li>
                 <li>
                     <a href="#emergencias"
-                        ><ChevronRight size={16} /> 7. Emergências</a
+                        >7. Emergências</a
                     >
                 </li>
                 <li>
-                    <a href="#contato"><ChevronRight size={16} /> 8. Contato</a>
+                    <a href="#contato">8. Contato</a>
                 </li>
             </ul>
         </nav>
 
-        <section id="aceitacao" class="legal-section">
+        <section id="aceitacao" class="conversa">
             <h2>1. Aceitação dos Termos</h2>
             <p>
                 Ao acessar e usar o site <strong
@@ -93,7 +85,7 @@
             </p>
         </section>
 
-        <section id="descricao" class="legal-section">
+        <section id="descricao" class="conversa">
             <h2>2. Descrição do Serviço</h2>
             <p>
                 O site <strong>psicologobernardo.com.br</strong> é um canal de
@@ -116,7 +108,7 @@
             </ul>
         </section>
 
-        <section id="uso-apropriado" class="legal-section">
+        <section id="uso-apropriado" class="conversa">
             <h2>3. Uso Apropriado do Site</h2>
             <h3>3.1. Você concorda em:</h3>
             <ul>
@@ -149,7 +141,7 @@
             </ul>
         </section>
 
-        <section id="propriedade" class="legal-section">
+        <section id="propriedade" class="conversa">
             <h2>4. Propriedade Intelectual</h2>
             <p>
                 Todo o conteúdo presente neste site, incluindo mas não se
@@ -171,7 +163,7 @@
             </p>
         </section>
 
-        <section id="isencao" class="legal-section">
+        <section id="isencao" class="conversa">
             <h2>5. Isenção de Garantias</h2>
             <p>
                 O site e seu conteúdo são fornecidos "como estão" e "conforme
@@ -191,8 +183,8 @@
                 </li>
             </ul>
 
-            <div class="legal-warning">
-                <h3><AlertTriangle size={20} /> Importante</h3>
+            <div class="aviso">
+                <h3>Importante</h3>
                 <p>
                     O conteúdo informativo do site (artigos de blog) <strong
                         >não substitui</strong
@@ -202,11 +194,11 @@
             </div>
         </section>
 
-        <section id="relacao-terapeutica" class="legal-section">
+        <section id="relacao-terapeutica" class="conversa">
             <h2>6. Relação Terapêutica</h2>
-            <div class="legal-highlight">
+            <div class="aviso">
                 <h3>
-                    <AlertCircle size={20} /> Importante - Relação Terapêutica
+                    Importante - Relação Terapêutica
                 </h3>
                 <p>
                     O uso deste site <strong>não estabelece</strong> uma relação
@@ -224,11 +216,11 @@
             </div>
         </section>
 
-        <section id="emergencias" class="legal-section">
+        <section id="emergencias" class="conversa">
             <h2>7. Emergências</h2>
-            <div class="legal-emergency">
+            <div class="aviso">
                 <h3>
-                    <AlertCircle size={20} /> EMERGÊNCIAS - NÃO USE ESTE SITE
+                    EMERGÊNCIAS - NÃO USE ESTE SITE
                 </h3>
                 <p>
                     <strong
@@ -250,11 +242,11 @@
             </div>
         </section>
 
-        <section id="contato" class="legal-section">
+        <section id="contato" class="conversa">
             <h2>8. Contato e Dúvidas</h2>
             <p>Para questões sobre estes Termos de Uso, entre em contato:</p>
-            <div class="legal-contact-box">
-                <h3><Mail size={20} /> Entre em Contato</h3>
+            <div class="aviso">
+                <h3>Entre em Contato</h3>
                 <p>
                     <strong>E-mail:</strong> contato@psicologobernardo.com.br
                 </p>
@@ -265,12 +257,11 @@
                 </p>
             </div>
 
-            <div class="legal-footer-note">
+            <div class="aviso">
                 <p>
                     Ao utilizar este site, você declara ter lido, compreendido e
                     concordado com estes Termos de Uso e com nossa <a
                         href="/politica-privacidade"
-                        style="color: var(--primary-color); font-weight: 600;"
                         >Política de Privacidade</a
                     >.
                 </p>
@@ -281,7 +272,7 @@
 
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Pronto para cuidar da sua saúde mental?</h2>
+        <h2>Pronto para cuidar da <b class="sub">sua saúde mental?</b></h2>
         <p>
             Entre em contato e vamos conversar sobre como a psicoterapia pode te
             ajudar
@@ -289,13 +280,8 @@
         <Button
             href={buildWhatsAppUrl(whatsappMessages.default)}
             variant="secondary"
-            size="lg"
         >
-            <Phone size={20} />
             Agendar Consulta
         </Button>
     </div>
 </Section>
-
-<style>
-</style>

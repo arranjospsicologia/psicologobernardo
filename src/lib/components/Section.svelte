@@ -1,28 +1,20 @@
 <script lang="ts">
 	import type { Snippet } from "svelte";
 
-	type SectionVariant = "light" | "dark" | "beige" | "gradient" | "white";
-
 	interface Props {
-		variant?: SectionVariant;
+		/** white: leitura; beige: creme; gradient: convite final, em petróleo */
+		variant?: "white" | "beige" | "gradient";
 		class?: string;
 		id?: string;
 		children: Snippet;
 	}
 
-	let {
-		variant = "white",
-		class: className = "",
-		id,
-		children,
-	}: Props = $props();
+	let { variant = "white", class: className = "", id, children }: Props = $props();
 
 	const variants = {
-		light: "bg-secondary-light text-text",
-		dark: "section-dark",
-		beige: "bg-secondary text-text",
-		gradient: "gradient-cta text-white",
-		white: "bg-white text-text",
+		white: "section--claro",
+		beige: "section--creme",
+		gradient: "section--convite",
 	};
 </script>
 

@@ -83,3 +83,14 @@ export const experienceNavItems: NavigationItem[] = [
             "Quando a autocrítica, a insegurança e a dificuldade de se sustentar aparecem com força.",
     },
 ];
+
+/** Temas do menu e do Início: os três mais frequentes no consultório vêm primeiro. */
+export const themeItems: NavigationItem[] = [
+    ...experienceNavItems.slice(0, 2),
+    {
+        name: "Decisões difíceis",
+        href: "/servicos/psicoterapia-individual/#decisoes",
+        description: "Quando uma mudança grande se aproxima e traz incerteza e medo.",
+    },
+    ...experienceNavItems.slice(2),
+];

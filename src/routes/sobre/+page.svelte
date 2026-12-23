@@ -1,7 +1,17 @@
-﻿<script lang="ts">
+<script lang="ts">
     import { organizationNode, personFullNode, websiteNode } from "$lib/seo/entities";
-    import { Citacao, Section, Button, Breadcrumb, SEO, buildWhatsAppUrl, whatsappMessages, schemaIds, siteProfile } from "$lib";
-    import { Phone } from "lucide-svelte";
+    import {
+        Citacao,
+        Section,
+        Button,
+        Breadcrumb,
+        SEO,
+        buildWhatsAppUrl,
+        whatsappMessages,
+        schemaIds,
+        siteProfile,
+        Foto,
+    } from "$lib";
 
     const aboutSchema = {
         "@context": "https://schema.org",
@@ -97,202 +107,196 @@
     type="profile"
     image="https://psicologobernardo.com.br/images/bernardo-avatar.jpg"
     jsonLd={aboutSchema}
-    preloadImage="/images/sobre/bernardo-profissional-450w.webp"
 />
 
 <!-- Breadcrumb -->
 <Breadcrumb items={[{ name: "Início", href: "/" }, { name: "Sobre" }]} />
 
 <!-- Topo -->
-<section class="sobre-hero gradient-hero">
-    <div class="sobre-hero-shapes">
-        <div class="sobre-shape sobre-shape--1"></div>
-        <div class="sobre-shape sobre-shape--2"></div>
-        <div class="sobre-shape sobre-shape--3"></div>
-    </div>
-    <div class="container hero-grid">
-        <div class="hero-content">
-            <span class="sobre-eyebrow">Psicólogo em Vitória ES</span>
-            <h1>Sobre Bernardo Carielo</h1>
-            <p class="hero-subtitle">
+<section class="topo topo--foto">
+    <div class="container">
+        <div class="topo__texto">
+            <p class="rotulo">Psicólogo em Vitória ES</p>
+            <h1>Sobre <b>Bernardo Carielo</b></h1>
+            <p>
                 Sou psicólogo clínico, formado pela UFES, e trabalho com a
                 <strong>Abordagem Centrada na Pessoa</strong>. Atendo adultos em Jardim da Penha, em
                 frente à UFES, e online.
             </p>
-            <div class="hero-badges">
-                <span class="badge badge--primary">{siteProfile.crp}</span>
-                <span class="badge">Na clínica desde 2016</span>
+            <div class="fatinhos">
+                <span>{siteProfile.crp}</span>
+                <span>Na clínica desde 2016</span>
             </div>
         </div>
-        <div class="hero-image">
-            <picture>
-                <source
-                    type="image/avif"
-                    srcset="/images/sobre/bernardo-profissional-225w.avif 225w,
-                            /images/sobre/bernardo-profissional-450w.avif 450w,
-                            /images/sobre/bernardo-profissional.avif 900w"
-                    sizes="(max-width: 480px) 225px, 450px"
-                />
-                <img
-                    src="/images/sobre/bernardo-profissional-450w.webp"
-                    srcset="/images/sobre/bernardo-profissional-225w.webp 225w,
-                            /images/sobre/bernardo-profissional-450w.webp 450w,
-                            /images/sobre/bernardo-profissional.webp 900w"
-                    sizes="(max-width: 480px) 225px, 450px"
-                    alt="Psicólogo Bernardo Carielo, clínico em Vitória ES"
-                    width="450"
-                    height="600"
-                    loading="eager"
-                    fetchpriority="high"
-                />
-            </picture>
-        </div>
+    </div>
+    <div class="topo__foto topo__foto--rosto">
+        <Foto
+            nome="bernardo"
+            larguras={[780, 1200, 1800]}
+            sizes="(max-width: 900px) 100vw, 45vw"
+            alt="Psicólogo Bernardo Carielo, clínico em Vitória ES"
+            width={1800}
+            height={2064}
+            prioridade
+        />
     </div>
 </section>
 
 <!-- Trajetória -->
 <Section variant="white" id="trajetoria">
-    <div class="sobre-text">
-        <h2>Minha trajetória</h2>
-        <p>
-            Comecei na Física, como professor. Depois, quis me aprofundar nas questões que nos tornam
-            pessoas, e fui estudar Psicologia na UFES.
-        </p>
-        <p>
-            Atendi pela primeira vez em 2016, ainda como estudante, no serviço de atenção psicológica
-            aos alunos da universidade. Me formei em 2017. Desde 2018 atendo pela
-            <a href={siteProfile.externalLinks.arranjos} target="_blank" rel="noopener">Arranjos Psicologia</a>,
-            onde sou responsável técnico.
-        </p>
-        <p>
-            Foi na Abordagem Centrada na Pessoa, criada por Carl Rogers, que encontrei o meu jeito de
-            trabalhar. Sigo em formação continuada em clínica no
-            <a href="https://encontroacp.com.br" target="_blank" rel="noopener">EncontroACP</a>.
-        </p>
+    <div class="duas">
+        <h2>Minha <b>trajetória</b></h2>
+        <div class="texto">
+            <p>
+                Comecei na Física, como professor. Depois, quis me aprofundar nas questões que nos tornam
+                pessoas, e fui estudar Psicologia na UFES.
+            </p>
+            <p>
+                Atendi pela primeira vez em 2016, ainda como estudante, no serviço de atenção psicológica
+                aos alunos da universidade. Me formei em 2017. Desde 2018 atendo pela
+                <a href={siteProfile.externalLinks.arranjos} target="_blank" rel="noopener">Arranjos Psicologia</a>,
+                onde sou responsável técnico.
+            </p>
+            <p>
+                Foi na Abordagem Centrada na Pessoa, criada por Carl Rogers, que encontrei o meu jeito de
+                trabalhar. Sigo em formação continuada em clínica no
+                <a href="https://encontroacp.com.br" target="_blank" rel="noopener">EncontroACP</a>.
+            </p>
+        </div>
     </div>
 </Section>
 
 <!-- Como trabalho -->
 <Section variant="beige" id="abordagem">
-    <div class="sobre-text">
-        <h2>Como trabalho</h2>
-        <p>
-            Acredito que cada pessoa pode encontrar caminhos próprios quando é escutada com presença e
-            consideração genuínas.
-        </p>
-        <Citacao
-            texto="[...] creio que a compreensão profunda é a dádiva mais preciosa que podemos oferecer ao outro."
-            autor="Carl Rogers"
-            obra="A pessoa como centro"
-            detalhe="1977, p. 87"
-        />
+    <div class="duas">
+        <h2>Como <b>trabalho</b></h2>
+        <div class="texto">
+            <p class="frase">
+                Acredito que cada pessoa pode encontrar <b class="sub">caminhos próprios</b> quando é escutada com
+                <b>presença e consideração genuínas.</b>
+            </p>
+            <Citacao
+                texto="[...] creio que a compreensão profunda é a dádiva mais preciosa que podemos oferecer ao outro."
+                autor="Carl Rogers"
+                obra="A pessoa como centro"
+                detalhe="1977, p. 87"
+            />
+            <ul class="colunas principios">
+                {#each approachItems as item}
+                    <li>
+                        <strong>{item.title}</strong>
+                        <span>{item.desc}</span>
+                    </li>
+                {/each}
+            </ul>
+        </div>
     </div>
-    <ul class="approach-list">
-        {#each approachItems as item}
-            <li class="approach-item">
-                <strong>{item.title}</strong>
-                <span>{item.desc}</span>
-            </li>
-        {/each}
-    </ul>
 </Section>
 
 <!-- Quem atendo -->
 <Section variant="white" id="para-quem">
-    <div class="sobre-text">
-        <h2>Quem atendo</h2>
-        <p>
-            Meu trabalho principal é a
-            <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a> com adultos e
-            idosos. As pessoas chegam sobretudo para falar de
-            <a href="/experiencia/relacionamento/">relacionamentos</a>, de
-            <a href="/experiencia/ansiedade/">ansiedade</a> e de
-            <a href="/servicos/psicoterapia-individual/#decisoes">decisões</a> que trazem incerteza e
-            medo.
-        </p>
-        <p>
-            Também acompanho quem vive um luto, uma <a href="/experiencia/depressao/">tristeza que não passa</a>,
-            o <a href="/experiencia/burnout/">esgotamento no trabalho</a> ou questões de sexualidade e
-            gênero. Atendo ainda <a href="/servicos/terapia-de-casal/">casais</a> e famílias. Se o que
-            você vive não está aqui, me escreva mesmo assim.
-        </p>
-        <p>As sessões podem ser em português ou em inglês.</p>
+    <div class="duas">
+        <h2>Quem <b>atendo</b></h2>
+        <div class="texto">
+            <p>
+                Meu trabalho principal é a
+                <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a> com adultos e
+                idosos. As pessoas chegam sobretudo para falar de
+                <a href="/experiencia/relacionamento/">relacionamentos</a>, de
+                <a href="/experiencia/ansiedade/">ansiedade</a> e de
+                <a href="/servicos/psicoterapia-individual/#decisoes">decisões</a> que trazem incerteza e
+                medo.
+            </p>
+            <p>
+                Também acompanho quem vive um luto, uma <a href="/experiencia/depressao/">tristeza que não passa</a>,
+                o <a href="/experiencia/burnout/">esgotamento no trabalho</a> ou questões de sexualidade e
+                gênero. Atendo ainda <a href="/servicos/terapia-de-casal/">casais</a> e famílias. Se o que
+                você vive não está aqui, me escreva mesmo assim.
+            </p>
+            <p>As sessões podem ser em português ou em inglês.</p>
+        </div>
     </div>
 </Section>
 
 <!-- Grupos -->
-<Section variant="beige" id="grupos">
-    <div class="sobre-text">
-        <h2>O que vivo nos grupos</h2>
-        <p>
-            Desde 2022 coordeno a Roda de Conversa Terapêutica Entre Homens, em parceria com o
-            EncontroACP. Na Arranjos, facilito a Roda de Conversa sobre Masculinidades.
-        </p>
-        <p>
-            No grupo, a relação com os outros também faz parte da experiência. Alguém conta algo seu, e
-            outra pessoa se reconhece ali. Essa vivência acompanha a minha escuta no consultório,
-            inclusive na <a href="/servicos/psicologo-para-homens/">psicoterapia para homens</a>.
-        </p>
-        <p>
-            Os grupos acontecem pela Arranjos.
-            <a href={siteProfile.externalLinks.arranjosProjects} target="_blank" rel="noopener"
-                >Ver os grupos e projetos</a
-            >.
-        </p>
+<Section variant="white" id="grupos">
+    <div class="duas">
+        <h2>O que vivo <b>nos grupos</b></h2>
+        <div class="texto">
+            <p>
+                Desde 2022 coordeno a Roda de Conversa Terapêutica Entre Homens, em parceria com o
+                EncontroACP. Na Arranjos, facilito a Roda de Conversa sobre Masculinidades.
+            </p>
+            <p>
+                No grupo, a relação com os outros também faz parte da experiência. Alguém conta algo seu, e
+                outra pessoa se reconhece ali. Essa vivência acompanha a minha escuta no consultório,
+                inclusive na <a href="/servicos/psicologo-para-homens/">psicoterapia para homens</a>.
+            </p>
+            <p>
+                Os grupos acontecem pela Arranjos.
+                <a href={siteProfile.externalLinks.arranjosProjects} target="_blank" rel="noopener"
+                    >Ver os grupos e projetos</a
+                >.
+            </p>
+        </div>
     </div>
 </Section>
 
 <!-- Formação e experiência -->
 <Section variant="white" id="formacao">
-    <div class="sobre-text">
-        <h2>Formação e experiência</h2>
-        <dl class="history">
-            {#each history as item}
-                <div>
-                    <dt>{item.when}</dt>
-                    <dd>
-                        <strong>{item.what}</strong>
-                        <span>{item.where}</span>
-                    </dd>
-                </div>
-            {/each}
-        </dl>
-        <p class="registro">
-            {siteProfile.fullName}, {siteProfile.crp}. Trabalho sob o Código de Ética do psicólogo, com
-            sigilo e respeito à sua autonomia. Quando outro cuidado for necessário, converso com você
-            sobre um encaminhamento.
-        </p>
+    <div class="duas">
+        <h2>Formação <b>e experiência</b></h2>
+        <div class="texto">
+            <dl class="history">
+                {#each history as item}
+                    <div>
+                        <dt>{item.when}</dt>
+                        <dd>
+                            <strong>{item.what}</strong>
+                            <span>{item.where}</span>
+                        </dd>
+                    </div>
+                {/each}
+            </dl>
+            <p class="registro">
+                {siteProfile.fullName}, {siteProfile.crp}. Trabalho sob o Código de Ética do psicólogo, com
+                sigilo e respeito à sua autonomia. Quando outro cuidado for necessário, converso com você
+                sobre um encaminhamento.
+            </p>
+        </div>
     </div>
 </Section>
 
 <!-- Palestras, estudo e IA -->
-<Section variant="beige" id="palestras">
-    <div class="sobre-text">
-        <h2>Palestras e estudo</h2>
-        <ul class="talks">
-            {#each talks as talk}
-                <li>
-                    <strong>{talk.what}</strong>
-                    <span>{talk.where}{#if talk.when}, {talk.when}{/if}</span>
-                </li>
-            {/each}
-        </ul>
-
-        <div class="ia-note" id="inteligencia-artificial">
-            <h3>Inteligência artificial</h3>
-            <p>
-                Também ensino profissionais a usar inteligência artificial na gestão do trabalho e na
-                tomada de decisões.
-            </p>
-            <p>
-                A inteligência artificial não participa das sessões. Quando a uso para organizar
-                registros, é com a sua autorização, sem dados que identifiquem você e com a minha
-                revisão. <a
-                    href="https://arranjospsicologia.com.br/ia-nos-registros"
-                    target="_blank"
-                    rel="noopener">Ler o termo sobre IA nos registros</a
-                >.
-            </p>
+<Section variant="white" id="palestras">
+    <div class="duas">
+        <h2>Palestras <b>e estudo</b></h2>
+        <div class="texto">
+            <ul class="linhas talks">
+                {#each talks as talk}
+                    <li>
+                        <strong>{talk.what}</strong>
+                        <span>{talk.where}{#if talk.when}, {talk.when}{/if}</span>
+                    </li>
+                {/each}
+            </ul>
+    
+            <div class="ia-note" id="inteligencia-artificial">
+                <h3>Inteligência artificial</h3>
+                <p>
+                    Também ensino profissionais a usar inteligência artificial na gestão do trabalho e na
+                    tomada de decisões.
+                </p>
+                <p>
+                    A inteligência artificial não participa das sessões. Quando a uso para organizar
+                    registros, é com a sua autorização, sem dados que identifiquem você e com a minha
+                    revisão. <a
+                        href="https://arranjospsicologia.com.br/ia-nos-registros"
+                        target="_blank"
+                        rel="noopener">Ler o termo sobre IA nos registros</a
+                    >.
+                </p>
+            </div>
         </div>
     </div>
 </Section>
@@ -300,278 +304,79 @@
 <!-- CTA -->
 <Section variant="gradient" id="cta">
     <div class="cta-content">
-        <h2>Vamos conversar?</h2>
+        <h2 class="curto">Vamos <b class="sub">conversar?</b></h2>
         <p>Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.</p>
-        <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="secondary" size="lg">
-            <Phone size={20} />
+        <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="secondary">
             Falar pelo WhatsApp
         </Button>
     </div>
 </Section>
 
 <style>
-    .sobre-text {
-        max-width: 760px;
-        margin: 0 auto;
+    .frase {
+        font-size: clamp(1.7rem, 3vw, 2.75rem);
+        font-weight: 300;
+        letter-spacing: -0.032em;
+        line-height: 1.16;
+        text-wrap: pretty;
     }
 
-    .sobre-text h2 {
-        margin-bottom: 1rem;
+    .principios {
+        margin-top: clamp(40px, 4.4vw, 64px);
     }
 
-    .sobre-text p {
-        margin: 0 0 1rem;
-        line-height: 1.75;
-    }
-
-    .sobre-text p:last-child {
-        margin-bottom: 0;
-    }
-
-    .sobre-text p a {
-        color: var(--primary-dark);
-        text-decoration: underline;
-        text-underline-offset: 3px;
-    }
-
-    .ia-note {
-        margin-top: 2rem;
-        padding: 1.5rem 1.75rem;
-        border-radius: var(--radius-md);
-        border: 1px solid rgba(8, 186, 156, 0.16);
-        background: var(--white);
-    }
-
-    .ia-note h3 {
-        margin-bottom: 0.75rem;
-    }
-
-    /* ================================
-       SOBRE PAGE HERO - Upgraded
-       ================================ */
-    .sobre-hero {
-        padding: calc(var(--header-height) + 3rem) 0 4rem;
-        position: relative;
-        overflow: hidden;
-    }
-
-    .sobre-hero-shapes {
-        position: absolute;
-        inset: 0;
-        pointer-events: none;
-        overflow: hidden;
-    }
-
-    .sobre-shape {
-        position: absolute;
-        opacity: 0.12;
-    }
-
-    .sobre-shape--1 {
-        top: 15%;
-        right: 10%;
-        width: 50px;
-        height: 50px;
-        background: linear-gradient(
-            135deg,
-            var(--primary-color),
-            var(--primary-light)
-        );
-        border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
-    }
-
-    .sobre-shape--2 {
-        bottom: 25%;
-        left: 5%;
-        width: 35px;
-        height: 35px;
-        background: linear-gradient(
-            135deg,
-            var(--primary-light),
-            rgba(8, 186, 156, 0.4)
-        );
-        border-radius: 50%;
-    }
-
-    .sobre-shape--3 {
-        top: 50%;
-        right: 25%;
-        width: 25px;
-        height: 25px;
-        border: 3px solid var(--primary-light);
-        border-radius: 50%;
-        background: transparent;
-    }
-
-    .sobre-eyebrow {
-        display: inline-block;
-        width: fit-content;
-        background: linear-gradient(
-            135deg,
-            var(--primary-color),
-            var(--primary-dark)
-        );
-        color: var(--white);
-        padding: 0.625rem 1.25rem;
-        border-radius: var(--radius-full);
-        font-size: 0.9rem;
-        font-weight: 500;
-        margin-bottom: 1rem;
-        box-shadow: 0 4px 15px rgba(8, 186, 156, 0.3);
-    }
-
-    .sobre-hero h1 {
-        font-size: var(--text-4xl);
-        margin-bottom: 1rem;
-        position: relative;
-        padding-left: 1.25rem;
-    }
-
-    .sobre-hero h1::before {
-        content: "";
-        position: absolute;
-        left: 0;
-        top: 0;
-        width: 4px;
-        height: 100%;
-        background: linear-gradient(
-            180deg,
-            var(--primary-color),
-            var(--primary-light)
-        );
-        border-radius: 2px;
-    }
-
-    .badge--primary {
-        background: linear-gradient(
-            135deg,
-            var(--primary-color),
-            var(--primary-dark)
-        );
-        color: var(--white);
-        box-shadow: 0 2px 8px rgba(8, 186, 156, 0.25);
-    }
-
-    /* Como trabalho */
-    .approach-list {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 1rem;
-        list-style: none;
-        max-width: 900px;
-        margin: 1.75rem auto 0;
-        padding: 0;
-    }
-
-    .approach-item {
-        display: flex;
-        flex-direction: column;
-        gap: 0.35rem;
-        background: var(--white);
-        padding: 1.25rem 1.5rem;
-        border-radius: var(--radius-md);
-        border-left: 4px solid var(--primary-color);
-        box-shadow: var(--shadow-sm);
-    }
-
-    .approach-item strong {
-        font-size: 1.0625rem;
-    }
-
-    .approach-item span {
-        color: var(--text-light);
-        line-height: 1.6;
-    }
-
-    /* Palestras */
-    .talks {
-        list-style: none;
+    .texto .principios > li {
         margin: 0;
-        padding: 0;
+        padding-left: 0;
+    }
+
+    .texto .principios > li::before {
+        content: none;
+    }
+
+    .principios strong,
+    .principios span,
+    .talks strong,
+    .talks span,
+    .history strong,
+    .history span {
+        display: block;
+    }
+
+    .principios span,
+    .talks span,
+    .history span,
+    .history dt {
+        color: var(--tinta-2);
+    }
+
+    .principios span {
+        margin-top: 0.4rem;
     }
 
     .talks li {
-        padding: 0.8rem 0;
-        border-top: 1px solid rgba(0, 0, 0, 0.08);
-        line-height: 1.5;
-    }
-
-    .talks strong {
-        display: block;
-        font-weight: 600;
-    }
-
-    .talks span {
-        color: var(--text-light);
-        font-size: 0.95rem;
-    }
-
-    /* Formação e experiência */
-    .history {
-        margin: 0;
+        padding-block: 1.1rem;
     }
 
     .history > div {
         display: grid;
-        grid-template-columns: 8.5rem 1fr;
-        gap: 1rem;
-        padding: 0.8rem 0;
-        border-top: 1px solid rgba(0, 0, 0, 0.08);
-    }
-
-    .history dt {
-        color: var(--primary-dark);
-        font-weight: 600;
-        font-size: 0.95rem;
-    }
-
-    .history dd {
-        margin: 0;
-        line-height: 1.5;
-    }
-
-    .history dd strong {
-        display: block;
-        font-weight: 600;
-    }
-
-    .history dd span {
-        color: var(--text-light);
-        font-size: 0.95rem;
+        grid-template-columns: 10rem minmax(0, 1fr);
+        gap: 2px 24px;
+        padding-block: 1.1rem;
+        border-top: 1px solid var(--fio);
     }
 
     .registro {
-        padding-top: 1.25rem;
-        border-top: 1px solid rgba(0, 0, 0, 0.08);
-        color: var(--text-light);
-        font-size: 0.95rem;
+        margin-top: 1.6rem;
     }
 
-    @media (max-width: 768px) {
-        .sobre-hero {
-            padding: calc(var(--header-height) + 1.5rem) 0 2.5rem;
-        }
+    .ia-note {
+        margin-top: 2.6rem;
+    }
 
-        .sobre-hero h1 {
-            font-size: var(--text-3xl);
-        }
-
-        .sobre-shape--1 {
-            display: none;
-        }
-
-        .sobre-hero .hero-image {
-            width: fit-content;
-            margin: 0 auto;
-        }
-
-        .approach-list {
-            grid-template-columns: 1fr;
-        }
-
+    @media (max-width: 760px) {
         .history > div {
             grid-template-columns: 1fr;
-            gap: 0.15rem;
         }
     }
 </style>

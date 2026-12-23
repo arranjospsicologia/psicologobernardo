@@ -1,14 +1,5 @@
 <script lang="ts">
     import { Section, Button, Breadcrumb, buildWhatsAppUrl } from "$lib";
-    import {
-        Phone,
-        Shield,
-        Lock,
-        Mail,
-        List,
-        ChevronRight,
-        AlertTriangle,
-    } from "lucide-svelte";
 </script>
 
 <svelte:head>
@@ -27,74 +18,74 @@
     items={[{ name: "Início", href: "/" }, { name: "Política de Privacidade" }]}
 />
 
-<section class="legal-hero">
-    <div class="container">
-        <h1>Política de Privacidade</h1>
+<section class="topo">
+    <div class="container topo__texto">
+        <h1>Política de <b>Privacidade</b></h1>
         <p>Última atualização: 22 de dezembro de 2026</p>
     </div>
 </section>
 
 <Section variant="white">
-    <div class="legal-content">
+    <div class="secoes">
         <!-- Índice -->
-        <nav class="legal-toc">
-            <h3><List size={20} /> Índice</h3>
-            <ul>
+        <nav class="conversa" aria-label="Índice">
+            <h2>Índice</h2>
+            <ul class="indice">
                 <li>
-                    <a href="#intro"><ChevronRight size={16} /> 1. Introdução</a
+                    <a href="#intro">1. Introdução</a
                     >
                 </li>
                 <li>
                     <a href="#responsavel"
-                        ><ChevronRight size={16} /> 2. Responsável pelo Tratamento</a
+                        >2. Responsável pelo Tratamento</a
                     >
                 </li>
                 <li>
                     <a href="#dados-coletados"
-                        ><ChevronRight size={16} /> 3. Dados Coletados</a
+                        >3. Dados Coletados</a
                     >
                 </li>
                 <li>
                     <a href="#finalidade"
-                        ><ChevronRight size={16} /> 4. Finalidade do Uso</a
+                        >4. Finalidade do Uso</a
                     >
                 </li>
                 <li>
                     <a href="#base-legal"
-                        ><ChevronRight size={16} /> 5. Base Legal</a
+                        >5. Base Legal</a
                     >
                 </li>
                 <li>
                     <a href="#compartilhamento"
-                        ><ChevronRight size={16} /> 6. Compartilhamento</a
+                        >6. Compartilhamento</a
                     >
                 </li>
                 <li>
-                    <a href="#cookies"><ChevronRight size={16} /> 7. Cookies</a>
+                    <a href="#cookies">7. Cookies</a>
                 </li>
                 <li>
                     <a href="#seguranca"
-                        ><ChevronRight size={16} /> 8. Segurança</a
+                        >8. Segurança</a
                     >
                 </li>
                 <li>
                     <a href="#direitos"
-                        ><ChevronRight size={16} /> 9. Seus Direitos</a
+                        >9. Seus Direitos</a
                     >
                 </li>
                 <li>
                     <a href="#retencao"
-                        ><ChevronRight size={16} /> 10. Retenção de Dados</a
+                        >10. Retenção de Dados</a
                     >
                 </li>
                 <li>
-                    <a href="#contato"><ChevronRight size={16} /> 11. Contato</a
+                    <a href="#contato">11. Contato</a
                     >
                 </li>
             </ul>
         </nav>
 
-        <section id="intro" class="legal-section">
+        <section id="intro" class="conversa">
             <h2>1. Introdução</h2>
             <p>
                 A presente Política de Privacidade tem por finalidade demonstrar
@@ -111,10 +102,10 @@
             </p>
         </section>
 
-        <section id="responsavel" class="legal-section">
+        <section id="responsavel" class="conversa">
             <h2>2. Responsável pelo Tratamento de Dados</h2>
-            <div class="legal-contact-box">
-                <h3><Shield size={20} /> Dados do Controlador</h3>
+            <div class="aviso">
+                <h3>Dados do Controlador</h3>
                 <p><strong>Nome:</strong> Bernardo Carielo</p>
                 <p><strong>CRP:</strong> 16/5527</p>
                 <p>
@@ -128,7 +119,7 @@
             </div>
         </section>
 
-        <section id="dados-coletados" class="legal-section">
+        <section id="dados-coletados" class="conversa">
             <h2>3. Dados Coletados</h2>
             <h3>3.1. Dados fornecidos voluntariamente</h3>
             <p>
@@ -161,7 +152,7 @@
             </p>
 
             <h3>3.3. Dados clínicos (pacientes em atendimento)</h3>
-            <div class="legal-highlight">
+            <div class="aviso">
                 <p>
                     Os dados clínicos de pacientes são coletados durante o
                     processo terapêutico e armazenados de forma segura e
@@ -173,7 +164,7 @@
             </div>
         </section>
 
-        <section id="finalidade" class="legal-section">
+        <section id="finalidade" class="conversa">
             <h2>4. Finalidade do Uso dos Dados</h2>
             <h3>4.1. Dados de contato do site</h3>
             <ul>
@@ -193,7 +184,7 @@
             </ul>
         </section>
 
-        <section id="base-legal" class="legal-section">
+        <section id="base-legal" class="conversa">
             <h2>5. Base Legal para o Tratamento</h2>
             <p>
                 O tratamento dos dados pessoais é realizado com base nas
@@ -215,7 +206,7 @@
             </ul>
         </section>
 
-        <section id="compartilhamento" class="legal-section">
+        <section id="compartilhamento" class="conversa">
             <h2>6. Compartilhamento de Dados</h2>
             <p>
                 <strong
@@ -231,8 +222,8 @@
                 </li>
             </ul>
 
-            <div class="legal-highlight">
-                <h3><Lock size={20} /> Sigilo Profissional</h3>
+            <div class="aviso">
+                <h3>Sigilo Profissional</h3>
                 <p>
                     Todos os dados clínicos são mantidos em <strong
                         >absoluto sigilo</strong
@@ -242,7 +233,7 @@
             </div>
         </section>
 
-        <section id="cookies" class="legal-section">
+        <section id="cookies" class="conversa">
             <h2>7. Cookies e Tecnologias Similares</h2>
             <p>
                 Este site utiliza <strong>cookies de análise de tráfego</strong> do Google
@@ -270,7 +261,7 @@
             </p>
         </section>
 
-        <section id="seguranca" class="legal-section">
+        <section id="seguranca" class="conversa">
             <h2>8. Segurança dos Dados</h2>
             <p>
                 Adotamos medidas de segurança técnicas e organizacionais para
@@ -289,7 +280,7 @@
             </ul>
         </section>
 
-        <section id="direitos" class="legal-section">
+        <section id="direitos" class="conversa">
             <h2>9. Direitos do Titular dos Dados</h2>
             <p>De acordo com a LGPD, você tem os seguintes direitos:</p>
             <ul>
@@ -328,8 +319,8 @@
                 >
             </p>
 
-            <div class="legal-warning">
-                <h3><AlertTriangle size={20} /> Importante - Dados Clínicos</h3>
+            <div class="aviso">
+                <h3>Importante - Dados Clínicos</h3>
                 <p>
                     Dados clínicos devem ser mantidos por pelo menos <strong
                         >5 anos</strong
@@ -339,7 +330,7 @@
             </div>
         </section>
 
-        <section id="retencao" class="legal-section">
+        <section id="retencao" class="conversa">
             <h2>10. Retenção de Dados</h2>
             <ul>
                 <li>
@@ -353,14 +344,14 @@
             </ul>
         </section>
 
-        <section id="contato" class="legal-section">
+        <section id="contato" class="conversa">
             <h2>11. Contato e Dúvidas</h2>
             <p>
                 Em caso de dúvidas sobre esta Política de Privacidade ou sobre o
                 tratamento de seus dados pessoais, entre em contato:
             </p>
-            <div class="legal-contact-box">
-                <h3><Mail size={20} /> Entre em Contato</h3>
+            <div class="aviso">
+                <h3>Entre em Contato</h3>
                 <p>
                     <strong>E-mail:</strong> contato@psicologobernardo.com.br
                 </p>
@@ -371,9 +362,8 @@
                 </p>
             </div>
 
-            <div class="legal-footer-note">
+            <div class="aviso">
                 <p>
-                    <Shield size={20} />
                     Esta Política de Privacidade foi elaborada em conformidade com
                     a
                     <strong
@@ -389,18 +379,13 @@
 
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Alguma dúvida sobre nossa política de privacidade?</h2>
+        <h2>Alguma dúvida sobre nossa <b class="sub">política de privacidade?</b></h2>
         <p>Entre em contato e teremos prazer em esclarecer</p>
         <Button
             href={buildWhatsAppUrl("Olá, tenho dúvidas sobre a política de privacidade")}
             variant="secondary"
-            size="lg"
         >
-            <Phone size={20} />
             Falar no WhatsApp
         </Button>
     </div>
 </Section>
-
-<style>
-</style>

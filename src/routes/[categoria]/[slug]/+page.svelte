@@ -1,5 +1,4 @@
 <script lang="ts">
-    import "$lib/styles/blog.css";
     import {
         Section,
         Button,
@@ -9,24 +8,8 @@
         schemaIds,
         siteProfile,
     } from "$lib";
-    import {
-        organizationNode,
-        personNode,
-        websiteNode,
-    } from "$lib/seo/entities";
-    import {
-        Phone,
-        Calendar,
-        Clock,
-        ArrowRight,
-        Facebook,
-        Twitter,
-        Linkedin,
-        MessageCircle,
-        MapPin,
-        BookOpen,
-        PenLine,
-    } from "lucide-svelte";
+    import { organizationNode, personNode, websiteNode } from "$lib/seo/entities";
+    import { Facebook, Twitter, Linkedin, MessageCircle } from "lucide-svelte";
     import type { PageData } from "./$types";
 
     let { data }: { data: PageData } = $props();
@@ -262,24 +245,23 @@
     ]}
 />
 
-<section class="post-hero">
+<section class="topo post-hero">
     <div class="container">
         <div class="post-header">
-            <span class="blog-category">{post.categoryLabel}</span>
+            <p class="rotulo">{post.categoryLabel}</p>
             <h1>{post.title}</h1>
             <div class="post-meta">
-                <span><Calendar size={16} /> {post.dateLabel}</span>
-                <span><Clock size={16} /> {post.readTime}</span>
+                <span>{post.dateLabel}</span>
+                <span>{post.readTime}</span>
                 {#if post.lastReviewed}
                     <span title="Revisão Clínica"
-                        ><BookOpen size={16} /> Revisado: {formatDateBR(
+                        >Revisado: {formatDateBR(
                             post.lastReviewed,
                         )}</span
                     >
                 {/if}
             </div>
             <p class="post-byline">
-                <PenLine size={14} aria-hidden="true" />
                 Escrito e revisado por
                 <a href="/sobre" rel="author">
                     {siteProfile.personName}
@@ -291,7 +273,6 @@
             <img
                 src={post.image}
                 alt={post.altText || post.title}
-                loading="eager"
                 fetchpriority="high"
                 width="800"
                 height="450"
@@ -425,19 +406,16 @@
                         "Olá, Bernardo. Li um artigo no seu site e gostaria de saber sobre horários para psicoterapia.",
                     )}
                     variant="primary"
-                    size="sm"
                 >
-                    <Phone size={18} />
                     Conversar
                 </Button>
                 {#if isLocalContent}
                     <Button
                         href={siteProfile.externalLinks.googleMapsPlace}
                         variant="outline"
-                        size="sm"
+                       
                         target="_blank"
                     >
-                        <MapPin size={18} />
                         Como Chegar
                     </Button>
                 {/if}
@@ -448,35 +426,21 @@
 
 {#if relatedPosts.length > 0}
     <Section variant="beige">
-        <div class="related-posts">
-            <h2 style="text-align: center; margin-bottom: 2rem;">
-                Artigos Relacionados
-            </h2>
-            <div class="related-grid">
-                {#each relatedPosts as relatedPost}
-                    <a
-                        href="/{relatedPost.categorySlug}/{relatedPost.slug}/"
-                        class="blog-card"
-                    >
-                        <div class="blog-image">
-                            <img
-                                src={relatedPost.image}
-                                alt={relatedPost.altText || relatedPost.title}
-                                loading="lazy"
-                                width="350"
-                                height="233"
-                            />
-                            <div class="blog-category">
-                                {relatedPost.categoryLabel}
+        <div class="duas">
+            <h2>Artigos <b>Relacionados</b></h2>
+            <div class="artigos-lista">
+                {#each relatedPosts as relatedPost (relatedPost.slug)}
+                    <article class="linha-artigo">
+                        <a href="/{relatedPost.categorySlug}/{relatedPost.slug}/">
+                            <div>
+                                <h3>{relatedPost.title}</h3>
+                                <p>{relatedPost.description}</p>
                             </div>
-                        </div>
-                        <div class="blog-content">
-                            <h3>{relatedPost.title}</h3>
-                            <span class="blog-link">
-                                Ler mais <ArrowRight size={16} />
-                            </span>
-                        </div>
-                    </a>
+                            <div class="linha-artigo__meta">
+                                <span>{relatedPost.categoryLabel}</span>
+                            </div>
+                        </a>
+                    </article>
                 {/each}
             </div>
         </div>
@@ -485,7 +449,7 @@
 
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Se algo deste texto ressoou, o próximo passo pode ser uma conversa</h2>
+        <h2>Se algo deste texto ressoou, o próximo passo pode ser <b class="sub">uma conversa</b></h2>
         <p>
             Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.
         </p>
@@ -494,190 +458,8 @@
                 `Olá, Bernardo. Li o artigo "${post.title}" no seu site e gostaria de saber sobre horários para psicoterapia.`,
             )}
             variant="secondary"
-            size="lg"
         >
-            <Phone size={20} />
             Falar pelo WhatsApp
         </Button>
     </div>
 </Section>
-
-<style>
-    .post-byline {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 0.5rem;
-        margin: 0.75rem 0 0;
-        font-size: 0.9rem;
-        color: var(--text-muted);
-        font-style: italic;
-    }
-
-    .post-byline a {
-        color: var(--primary-color);
-        text-decoration: none;
-        font-weight: 600;
-        font-style: normal;
-        transition: var(--transition);
-    }
-
-    .post-byline a:hover {
-        text-decoration: underline;
-    }
-
-    .byline-crp {
-        display: inline-flex;
-        align-items: center;
-        background: var(--primary-color);
-        color: var(--white);
-        padding: 0.15rem 0.55rem;
-        border-radius: var(--radius-sm);
-        font-size: 0.75rem;
-        font-weight: 600;
-        font-style: normal;
-        letter-spacing: 0.025em;
-    }
-
-    .post-footer {
-        margin-top: 3rem;
-        padding-top: 2rem;
-        border-top: 1px solid var(--border-light);
-        display: flex;
-        justify-content: space-between;
-        flex-wrap: wrap;
-        gap: 1.5rem;
-        max-width: 700px;
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    .post-tags {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.5rem;
-        align-items: center;
-    }
-
-    .tag {
-        background: var(--secondary-color);
-        padding: 0.25rem 0.75rem;
-        border-radius: var(--radius-sm);
-        font-size: 0.875rem;
-        color: var(--text-color);
-    }
-
-    .post-share {
-        display: flex;
-        align-items: center;
-        gap: 0.75rem;
-    }
-
-    .post-share a {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        width: 36px;
-        height: 36px;
-        border-radius: 50%;
-        background: var(--secondary-color);
-        color: var(--primary-color);
-        transition: var(--transition);
-    }
-
-    .post-share a:hover {
-        background: var(--primary-color);
-        color: var(--white);
-    }
-
-    .author-bio {
-        display: flex;
-        gap: 1.5rem;
-        background: var(--secondary-color);
-        padding: 2rem;
-        border-radius: var(--radius-md);
-        margin-top: 3rem;
-        max-width: 700px;
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    .author-avatar {
-        width: 100px;
-        height: 100px;
-        border-radius: 50%;
-        object-fit: cover;
-        flex-shrink: 0;
-    }
-
-    .author-header {
-        display: flex;
-        align-items: center;
-        gap: 1rem;
-        flex-wrap: wrap;
-        margin-bottom: 0.75rem;
-    }
-
-    .author-info h3 {
-        margin: 0;
-        font-size: 1.25rem;
-    }
-
-    .author-crp {
-        display: inline-flex;
-        align-items: center;
-        background: var(--primary-color);
-        color: var(--white);
-        padding: 0.25rem 0.75rem;
-        border-radius: var(--radius-sm);
-        font-size: 0.8rem;
-        font-weight: 600;
-        letter-spacing: 0.025em;
-    }
-
-    .author-description {
-        color: var(--text-muted);
-        font-size: 0.95rem;
-        line-height: 1.6;
-        margin-bottom: 1rem;
-    }
-
-    .author-description a {
-        color: var(--primary-color);
-        text-decoration: none;
-        font-weight: 500;
-        transition: var(--transition);
-    }
-
-    .author-description a:hover {
-        text-decoration: underline;
-        color: var(--primary-color-dark, #069b82);
-    }
-
-    .related-grid .blog-card .blog-content h3 {
-        font-size: 1.125rem;
-        margin-bottom: 0.5rem;
-    }
-
-    @media screen and (max-width: 768px) {
-        .author-bio {
-            flex-direction: column;
-            text-align: center;
-        }
-
-        .author-header {
-            justify-content: center;
-        }
-
-        .author-avatar {
-            margin: 0 auto;
-        }
-
-        .post-footer {
-            flex-direction: column;
-        }
-    }
-
-
-</style>

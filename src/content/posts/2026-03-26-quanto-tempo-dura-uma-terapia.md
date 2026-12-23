@@ -1,7 +1,7 @@
 ---
 slug: "quanto-tempo-dura-uma-terapia"
 title: "Quanto tempo dura uma terapia? O que realmente define a duração do processo"
-description: "Entenda quanto tempo uma terapia costuma durar, o que influencia esse percurso e como construir expectativas realistas ao começar psicoterapia em Vitória or online."
+description: "Entenda quanto tempo uma terapia costuma durar, o que influencia esse percurso e como construir expectativas realistas ao começar psicoterapia em Vitória ou online."
 category: "psicoterapia"
 categoryLabel: "Psicoterapia"
 date: "2026-03-26"

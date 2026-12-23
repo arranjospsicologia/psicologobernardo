@@ -10,48 +10,37 @@
         whatsappMessages,
         schemaIds,
         siteProfile,
+        Faq,
+        Foto,
     } from "$lib";
-    import { Phone, ChevronDown } from "lucide-svelte";
 
     const pageUrl = `${siteProfile.siteUrl}/experiencia/relacionamento/`;
     const pageTitle = "Psicólogo para relacionamentos em Vitória";
     const pageDescription =
         "Psicoterapia individual para quem vive conflitos, ciúme, um término ou a dúvida entre ficar e sair. Em Jardim da Penha, Vitória, em frente à UFES, e online.";
 
-    let faqItems = $state([
+    const faqItems = [
         {
             question: "Preciso vir com meu parceiro ou minha parceira?",
             answer: "Não. Na psicoterapia individual, você vem sozinho e o tempo é todo seu. Se os dois quiserem conversar juntos, existe a terapia de casal, que é outro atendimento.",
-            open: false,
         },
         {
             question: "A terapia vai me dizer se devo terminar?",
             answer: "Não. Essa decisão é sua. O que podemos fazer é olhar com calma para o que você sente e para o que o relacionamento tem sido para você, até a escolha ficar mais clara.",
-            open: false,
         },
         {
             question: "Terminei há pouco tempo. É cedo para começar?",
             answer: "Não é cedo. Algumas pessoas vêm nos primeiros dias, porque dói muito. Outras vêm meses depois, quando percebem que ainda não passou. Você escolhe o momento.",
-            open: false,
         },
         {
             question: "E se o problema for com a minha família?",
             answer: "Também cabe aqui. Muita gente vem falar da relação com a mãe, com o pai ou com um filho. Você não precisa estar em um relacionamento amoroso para procurar terapia por esse motivo.",
-            open: false,
         },
         {
             question: "Dá para fazer online?",
             answer: "Sim. O atendimento online é regulamentado pelo Conselho Federal de Psicologia. Você só precisa de uma boa conexão e de um lugar onde possa falar com privacidade.",
-            open: false,
         },
-    ]);
-
-    function toggleFaq(index: number) {
-        faqItems = faqItems.map((item, i) => ({
-            ...item,
-            open: i === index ? !item.open : false,
-        }));
-    }
+    ];
 
     const jsonLd = $derived({
         "@context": "https://schema.org",
@@ -107,7 +96,6 @@
     description={pageDescription}
     canonical={pageUrl}
     {jsonLd}
-    preloadImage="/images/experiencia/relacionamento-350.avif"
 />
 
 <Breadcrumb
@@ -118,53 +106,41 @@
     ]}
 />
 
-<section class="experience-hero">
+<section class="topo topo--foto">
     <div class="container">
-        <h1>Psicólogo para relacionamentos em Vitória</h1>
-        <p class="hero-subtitle">
-            A mesma briga de novo, um término que ainda dói, a dúvida entre ficar e sair. Aqui você
-            pode falar disso com calma, sem ninguém dizendo o que você deveria fazer.
-        </p>
-        <div class="hero-buttons">
-            <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
-                <Phone size={20} />
-                Falar pelo WhatsApp
-            </Button>
-            <Button href="/servicos/terapia-de-casal/" variant="outline">Ver terapia de casal</Button>
+        <div class="topo__texto">
+            <h1>Psicólogo para <b>relacionamentos</b> em Vitória</h1>
+            <p>
+                A mesma briga de novo, um término que ainda dói, a dúvida entre ficar e sair. Aqui você
+                pode falar disso com calma, sem ninguém dizendo o que você deveria fazer.
+            </p>
+            <div class="botoes">
+                <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
+                    Falar pelo WhatsApp
+                </Button>
+                <Button href="/servicos/terapia-de-casal/" variant="outline">Ver terapia de casal</Button>
+            </div>
+            <p class="nota">
+                Consultório em Jardim da Penha, em frente à UFES. Segunda a sexta, das 13h30 às 21h.
+                Também online.
+            </p>
         </div>
-        <p class="service-hero-note">
-            Consultório em Jardim da Penha, em frente à UFES. Segunda a sexta, das 13h30 às 21h.
-            Também online.
-        </p>
-        <div class="hero-image">
-            <picture>
-                <source
-                    srcset="/images/experiencia/relacionamento-200.avif 200w,
-                            /images/experiencia/relacionamento-350.avif 350w"
-                    sizes="(max-width: 480px) 200px, 350px"
-                    type="image/avif"
-                />
-                <source
-                    srcset="/images/experiencia/relacionamento-200.webp 200w,
-                            /images/experiencia/relacionamento-350.webp 350w"
-                    sizes="(max-width: 480px) 200px, 350px"
-                    type="image/webp"
-                />
-                <img
-                    src="/images/experiencia/relacionamento-350.webp"
-                    alt="Ilustração da página sobre relacionamentos"
-                    width="350"
-                    height="350"
-                    loading="eager"
-                    fetchpriority="high"
-                />
-            </picture>
-        </div>
+    </div>
+    <div class="topo__foto">
+        <Foto
+            nome="relacionamento"
+            larguras={[780, 1200, 1800]}
+            sizes="(max-width: 900px) 100vw, 45vw"
+            alt="Sofá do consultório com almofadas e uma manta"
+            width={1800}
+            height={1460}
+            prioridade
+        />
     </div>
 </section>
 
 <Section variant="white">
-    <article class="experience-content service-content--links">
+    <article class="conversa">
         <h2>O que costuma aparecer</h2>
         <p>
             Relacionamento não é só namoro ou casamento. Pode ser com a mãe, um filho, uma amiga ou
@@ -249,72 +225,33 @@
 </Section>
 
 <Section variant="white" id="faq">
-    <div class="section-header">
-        <h2>Perguntas frequentes sobre terapia e relacionamentos</h2>
+    <div class="duas">
+        <div class="section-header">
+        <h2>Perguntas frequentes sobre <b>terapia e relacionamentos</b></h2>
     </div>
-    <div class="faq-container">
-        {#each faqItems as item, index}
-            <details class="faq-item" bind:open={item.open}>
-                <summary
-                    class="faq-question"
-                    onclick={(e) => {
-                        e.preventDefault();
-                        toggleFaq(index);
-                    }}
-                >
-                    <span>{item.question}</span>
-                    <ChevronDown size={20} class={item.open ? "chevron open" : "chevron"} />
-                </summary>
-                <div class="faq-answer">
-                    <p>{item.answer}</p>
-                </div>
-            </details>
-        {/each}
+        <Faq items={faqItems} />
     </div>
 </Section>
 
-<Section variant="beige">
-    <div class="related-links">
+<Section variant="white">
+    <div class="related-links duas">
         <h3>Veja também</h3>
         <ul>
-            <li><a href="/servicos/psicoterapia-individual/">→ Psicoterapia individual</a></li>
-            <li><a href="/servicos/terapia-de-casal/">→ Terapia de casal</a></li>
-            <li><a href="/servicos/psicologo-para-homens/">→ Psicoterapia para homens</a></li>
-            <li><a href="/experiencia/ansiedade/">→ Ansiedade</a></li>
-            <li><a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">→ Consultório em Jardim da Penha</a></li>
+            <li><a href="/servicos/psicoterapia-individual/">Psicoterapia individual</a></li>
+            <li><a href="/servicos/terapia-de-casal/">Terapia de casal</a></li>
+            <li><a href="/servicos/psicologo-para-homens/">Psicoterapia para homens</a></li>
+            <li><a href="/experiencia/ansiedade/">Ansiedade</a></li>
+            <li><a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">Consultório em Jardim da Penha</a></li>
         </ul>
     </div>
 </Section>
 
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Basta me escrever</h2>
+        <h2 class="curto">Basta <b class="sub">me escrever</b></h2>
         <p>Combinamos o horário e conversamos com calma no nosso encontro.</p>
-        <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="secondary" size="lg">
-            <Phone size={20} />
+        <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="secondary">
             Falar pelo WhatsApp
         </Button>
     </div>
 </Section>
-
-<style>
-    .hero-buttons {
-        display: flex;
-        gap: 1rem;
-        justify-content: center;
-        flex-wrap: wrap;
-        margin: 1.5rem 0 1rem;
-    }
-
-    .hero-image {
-        width: fit-content;
-        margin: 0 auto;
-    }
-
-    @media (max-width: 560px) {
-        .hero-buttons {
-            flex-direction: column;
-            align-items: center;
-        }
-    }
-</style>

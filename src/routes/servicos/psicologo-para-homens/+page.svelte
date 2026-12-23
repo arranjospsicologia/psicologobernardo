@@ -10,55 +10,42 @@
         whatsappMessages,
         schemaIds,
         siteProfile,
+        Faq,
+        Foto,
     } from "$lib";
-    import { Phone, ChevronDown } from "lucide-svelte";
 
     const pageUrl = `${siteProfile.siteUrl}/servicos/psicologo-para-homens/`;
 
-    let faqItems = $state([
+    const faqItems = [
         {
             question: "Preciso saber falar do que sinto para começar?",
             answer: "Não. Você pode começar por algo que aconteceu na semana, por uma briga ou por uma decisão parada. Também pode dizer que não sabe por onde começar. A conversa segue a partir daí.",
-            open: false,
         },
         {
             question: "Psicólogo atende disfunção erétil e ejaculação precoce?",
             answer: "Sim. Atendo homens com dificuldades sexuais em psicoterapia individual, o que inclui também a falta de desejo e a sensação de não ter controle sobre ele. Quem investiga as causas físicas é o médico, em geral o urologista, e essa avaliação é importante quando a dificuldade se repete. As duas coisas podem ser feitas ao mesmo tempo.",
-            open: false,
         },
         {
             question: "Você atende só homens?",
             answer: "Não. Atendo adultos em psicoterapia individual, e também casais. Esta página existe porque alguns homens me procuram querendo falar do que é ser homem na vida deles, e outros nunca fizeram terapia e têm dúvidas sobre como é.",
-            open: false,
         },
         {
             question: "Esse espaço é para todos os homens?",
             answer: "Sim, para homens de qualquer idade adulta, história ou orientação sexual, cis ou trans. Não parto de uma ideia pronta de como um homem deve ser.",
-            open: false,
         },
         {
             question: "Qual é a diferença entre a psicoterapia individual e a roda de conversa?",
             answer: "Na psicoterapia individual, o tempo é todo seu e os encontros são regulares. Na roda, a conversa é entre vários homens, e escutar os outros também faz parte da experiência. Uma não substitui a outra, e é possível participar das duas.",
-            open: false,
         },
         {
             question: "Procuro terapia para meu companheiro, filho ou amigo. Como faço?",
             answer: "Você pode compartilhar esta página com ele. É importante que a vontade de vir seja dele, então o melhor é que ele mesmo me escreva para combinar o horário.",
-            open: false,
         },
         {
             question: "O que eu disser fica entre nós?",
             answer: "Sim. O sigilo é um dever do psicólogo, previsto no Código de Ética. As poucas exceções previstas em lei e no Código existem para proteger pessoas em risco, e posso explicar isso na primeira sessão.",
-            open: false,
         },
-    ]);
-
-    function toggleFaq(index: number) {
-        faqItems = faqItems.map((item, i) => ({
-            ...item,
-            open: i === index ? !item.open : false,
-        }));
-    }
+    ];
 
     const jsonLd = $derived({
         "@context": "https://schema.org",
@@ -102,7 +89,6 @@
     description="Psicoterapia para homens em Jardim da Penha, Vitória, em frente à UFES, e online. Relações, trabalho, vida sexual, paternidade e decisões, no seu ritmo."
     canonical={pageUrl}
     {jsonLd}
-    preloadImage="/images/sobre/bernardo-profissional-450w.webp"
 />
 
 <Breadcrumb
@@ -114,44 +100,43 @@
 />
 
 <!-- Hero -->
-<section class="service-hero">
+<section class="topo topo--foto">
     <div class="container">
-        <h1>Psicólogo para homens em Vitória</h1>
-        <p class="hero-subtitle">
-            Dar conta de tudo e não deixar ninguém ver que algo pesa. Muitos homens passam anos
-            performando um papel que não pertence a eles. Aqui você pode falar sem precisar sustentar
-            esse papel.
-        </p>
-        <div class="service-hero-actions">
-            <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
-                <Phone size={20} />
-                Falar pelo WhatsApp
-            </Button>
-            <Button href="/agendar/" variant="outline">Ver agenda online</Button>
+        <div class="topo__texto">
+            <h1><b>Psicólogo para homens</b> em Vitória</h1>
+            <p>
+                Dar conta de tudo e não deixar ninguém ver que algo pesa. Muitos homens passam anos
+                performando um papel que não pertence a eles. Aqui você pode falar sem precisar sustentar
+                esse papel.
+            </p>
+            <div class="botoes">
+                <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
+                    Falar pelo WhatsApp
+                </Button>
+                <Button href="/agendar/" variant="outline">Ver agenda online</Button>
+            </div>
+            <p class="nota">
+                Consultório em Jardim da Penha, em frente à UFES. Segunda a sexta, das 13h30 às 21h.
+                Também online.
+            </p>
         </div>
-        <p class="service-hero-note">
-            Consultório em Jardim da Penha, em frente à UFES. Segunda a sexta, das 13h30 às 21h.
-            Também online.
-        </p>
-        <div class="hero-image room-photo portrait">
-            <img
-                src="/images/sobre/bernardo-profissional-450w.webp"
-                srcset="/images/sobre/bernardo-profissional-225w.webp 225w,
-                        /images/sobre/bernardo-profissional-450w.webp 450w,
-                        /images/sobre/bernardo-profissional.webp 900w"
-                sizes="(max-width: 480px) 280px, 320px"
-                alt="Bernardo Carielo, psicólogo em Vitória ES"
-                loading="eager"
-                width="450"
-                height="600"
-            />
-        </div>
+    </div>
+    <div class="topo__foto topo__foto--rosto">
+        <Foto
+            nome="retrato"
+            larguras={[780, 1200, 1800]}
+            sizes="(max-width: 900px) 100vw, 45vw"
+            alt="Bernardo Carielo, psicólogo em Vitória ES"
+            width={1800}
+            height={2064}
+            prioridade
+        />
     </div>
 </section>
 
 <!-- Conteúdo -->
 <Section variant="white">
-    <article class="service-content service-content--links">
+    <article class="conversa">
         <h2>Performar algo que não é seu</h2>
         <p>
             Em geral, a terapia dos homens passa por isto: precisar performar algo que não pertence a
@@ -279,40 +264,24 @@
 
 <!-- FAQ -->
 <Section variant="white" id="faq">
-    <div class="section-header">
-        <h2>Perguntas frequentes</h2>
+    <div class="duas">
+        <div class="section-header">
+        <h2>Perguntas <b>frequentes</b></h2>
     </div>
-    <div class="faq-container">
-        {#each faqItems as item, index}
-            <details class="faq-item" bind:open={item.open}>
-                <summary
-                    class="faq-question"
-                    onclick={(e) => {
-                        e.preventDefault();
-                        toggleFaq(index);
-                    }}
-                >
-                    <span>{item.question}</span>
-                    <ChevronDown size={20} class={item.open ? "chevron open" : "chevron"} />
-                </summary>
-                <div class="faq-answer">
-                    <p>{item.answer}</p>
-                </div>
-            </details>
-        {/each}
+        <Faq items={faqItems} />
     </div>
 </Section>
 
-<Section variant="beige">
-    <div class="related-links">
+<Section variant="white">
+    <div class="related-links duas">
         <h3>Veja também</h3>
         <ul>
-            <li><a href="/servicos/psicoterapia-individual/">→ Psicoterapia individual</a></li>
-            <li><a href="/servicos/terapia-de-casal/">→ Terapia de casal</a></li>
-            <li><a href="/servicos/grupos-e-rodas/">→ Grupos e rodas</a></li>
+            <li><a href="/servicos/psicoterapia-individual/">Psicoterapia individual</a></li>
+            <li><a href="/servicos/terapia-de-casal/">Terapia de casal</a></li>
+            <li><a href="/servicos/grupos-e-rodas/">Grupos e rodas</a></li>
             <li>
                 <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/"
-                    >→ Consultório em Jardim da Penha</a
+                    >Consultório em Jardim da Penha</a
                 >
             </li>
         </ul>
@@ -322,35 +291,10 @@
 <!-- CTA Final -->
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Basta me escrever</h2>
+        <h2 class="curto">Basta <b class="sub">me escrever</b></h2>
         <p>Combinamos o horário e conversamos com calma no nosso encontro.</p>
-        <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="secondary" size="lg">
-            <Phone size={20} />
+        <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="secondary">
             Falar pelo WhatsApp
         </Button>
     </div>
 </Section>
-
-<style>
-    .service-hero-actions {
-        display: flex;
-        gap: 1rem;
-        justify-content: center;
-        flex-wrap: wrap;
-        margin-bottom: 1rem;
-    }
-
-    .portrait {
-        max-width: 320px !important;
-    }
-
-    @media (max-width: 640px) {
-        .service-hero-actions {
-            flex-direction: column;
-        }
-
-        .portrait {
-            max-width: 280px !important;
-        }
-    }
-</style>

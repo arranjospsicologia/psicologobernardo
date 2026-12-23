@@ -8,9 +8,9 @@ date: "2026-02-24"
 dateLabel: "24 Fev 2026"
 publishedOrder: 1
 readTime: "8 min de leitura"
-image: "/images/blog/relacao-principal-ferramenta-terapia.webp"
+image: "/images/blog/relacao-sombras.webp"
 published: true
-altText: "Ilustração abstrata de duas formas orgânicas em turquesa e bege se aproximando com um espaço iluminado entre elas, representando conexão genuína e vínculo terapêutico"
+altText: "Dois pufes vazios e, na parede iluminada, a sombra de duas pessoas sentadas, uma de frente para a outra"
 schemaType: "Article"
 lastReviewed: "2026-03-25"
 tags:

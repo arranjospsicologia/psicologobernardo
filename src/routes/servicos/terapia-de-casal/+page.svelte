@@ -1,37 +1,37 @@
 <script lang="ts">
     import { entityNodes, vitoriaCity } from "$lib/seo/entities";
-    import { Section, Button, Breadcrumb, SEO, TrustPanel, buildWhatsAppUrl, whatsappMessages, schemaIds, siteProfile } from "$lib";
-    import { Phone, ChevronDown } from "lucide-svelte";
+    import {
+        Section,
+        Button,
+        Breadcrumb,
+        SEO,
+        TrustPanel,
+        buildWhatsAppUrl,
+        whatsappMessages,
+        schemaIds,
+        siteProfile,
+        Faq,
+        Foto,
+    } from "$lib";
 
-    let faqItems = $state([
+    const faqItems = [
         {
             question: "Quando a terapia de casal costuma fazer sentido?",
             answer: "Ela costuma fazer sentido quando o casal percebe conflitos recorrentes, dificuldade de diálogo, afastamento emocional, quebra de confiança ou decisões importantes que não conseguem atravessar sozinhos.",
-            open: false,
         },
         {
             question: "É preciso que os dois estejam convencidos?",
             answer: "Nem sempre. O ideal é que ambos estejam minimamente disponíveis para o processo, mas é comum que um chegue mais convencido que o outro no início.",
-            open: false,
         },
         {
             question: "A terapia de casal serve para evitar separação?",
             answer: "O objetivo não é manter a relação a qualquer custo. O foco é ajudar o casal a enxergar melhor sua dinâmica e tomar decisões mais conscientes e respeitosas.",
-            open: false,
         },
         {
             question: "Existe atendimento online?",
             answer: "Sim. Casais que preferem mais flexibilidade ou vivem em cidades diferentes também podem fazer terapia de casal online para todo o Brasil e brasileiros no exterior.",
-            open: false,
         },
-    ]);
-
-    function toggleFaq(index: number) {
-        faqItems = faqItems.map((item, i) => ({
-            ...item,
-            open: i === index ? !item.open : false,
-        }));
-    }
+    ];
 
     const serviceSchema = $derived({
         "@context": "https://schema.org",
@@ -88,7 +88,6 @@
     description="Terapia de casal com o psicólogo Bernardo Carielo em Jardim da Penha, Vitória ES, e online. Veja quando procurar, como funciona e o que esperar das sessões."
     canonical="https://psicologobernardo.com.br/servicos/terapia-de-casal/"
     jsonLd={serviceSchema}
-    preloadImage="/images/servicos/terapia-de-casal-sala-800w.webp"
 />
 
 <!-- Breadcrumb -->
@@ -101,38 +100,36 @@
 />
 
 <!-- Hero -->
-<section class="service-hero">
+<section class="topo topo--foto">
     <div class="container">
-        <h1>Terapia de Casal em Vitória</h1>
-        <p class="hero-subtitle">
-            Sou psicólogo e atendo casais em Jardim da Penha, em frente à UFES, e online. Um lugar para vocês conversarem sobre o que está difícil, no ritmo de cada um.
-        </p>
-        <div class="service-hero-actions">
-            <Button
-                href={buildWhatsAppUrl(whatsappMessages.couple)}
-                variant="primary"
-            >
-                <Phone size={20} />
-                Conversar pelo WhatsApp
-            </Button>
-            <Button href="/psicologo-vitoria-es/psicologo-jardim-da-penha/" variant="outline">
-                Conhecer o consultório
-            </Button>
+        <div class="topo__texto">
+            <h1><b>Terapia de Casal</b> em Vitória</h1>
+            <p>
+                Sou psicólogo e atendo casais em Jardim da Penha, em frente à UFES, e online. Um lugar para vocês conversarem sobre o que está difícil, no ritmo de cada um.
+            </p>
+            <div class="botoes">
+                <Button
+                    href={buildWhatsAppUrl(whatsappMessages.couple)}
+                    variant="primary"
+                >
+                    Conversar pelo WhatsApp
+                </Button>
+                <Button href="/psicologo-vitoria-es/psicologo-jardim-da-penha/" variant="outline">
+                    Conhecer o consultório
+                </Button>
+            </div>
         </div>
-        <div class="hero-image room-photo">
-            <img
-                src="/images/servicos/terapia-de-casal-sala-800w.webp"
-                srcset="/images/servicos/terapia-de-casal-sala-400w.webp 400w,
-                        /images/servicos/terapia-de-casal-sala-800w.webp 800w,
-                        /images/servicos/terapia-de-casal-sala-1200w.webp 1200w"
-                sizes="(max-width: 600px) calc(100vw - 2.5rem), 560px"
-                alt="Sala de atendimento do consultório em Jardim da Penha, com sofá de dois lugares, plantas na parede e cortina de macramê"
-                loading="eager"
-                fetchpriority="high"
-                width="800"
-                height="800"
-            />
-        </div>
+    </div>
+    <div class="topo__foto">
+        <Foto
+            nome="casal"
+            larguras={[780, 1200]}
+            sizes="(max-width: 900px) 100vw, 45vw"
+            alt="Sala de atendimento do consultório em Jardim da Penha, com sofá de dois lugares, plantas na parede e cortina de macramê"
+            width={1200}
+            height={1200}
+            prioridade
+        />
     </div>
 </section>
 
@@ -150,8 +147,8 @@
 </Section>
 
 <!-- Content -->
-<Section variant="beige">
-    <article class="service-content">
+<Section variant="white">
+    <article class="conversa">
         <!-- Answer Box -->
         <div class="answer-box">
             <p>
@@ -163,16 +160,16 @@
         </div>
 
         <!-- Decision Grid -->
-        <div class="decision-grid">
-            <article class="decision-card">
+        <div class="colunas">
+            <article>
                 <h3>Quando procurar</h3>
                 <p>Quando as conversas travam, os mesmos conflitos voltam e o casal começa a se perder na própria dinâmica.</p>
             </article>
-            <article class="decision-card">
+            <article>
                 <h3>Como funciona</h3>
                 <p>Um enquadre para falar e ouvir de forma menos reativa, sem arbitragem simplista nem busca de culpados.</p>
             </article>
-            <article class="decision-card">
+            <article>
                 <h3>Quando pode não bastar sozinho</h3>
                 <p>Em alguns casos, uma das pessoas também precisa de cuidado individual para sustentar o processo.</p>
             </article>
@@ -211,7 +208,7 @@
             <p>
                 Na primeira sessão conversamos sobre o momento da relação e vemos juntos se a terapia de casal é o melhor caminho agora.
             </p>
-            <div class="mid-cta-actions">
+            <div class="botoes">
                 <Button
                     href={buildWhatsAppUrl(whatsappMessages.couple)}
                     variant="primary"
@@ -271,9 +268,9 @@
 </Section>
 
 <!-- CTA Box -->
-<Section variant="white">
+<Section variant="beige">
     <div class="cta-box">
-        <h3>Agendem a primeira sessão</h3>
+        <h3>Agendem a <b>primeira sessão</b></h3>
         <p>
             Basta me escreverem. Combinamos o horário e conversamos com calma no nosso encontro.
         </p>
@@ -281,7 +278,6 @@
             href={buildWhatsAppUrl(whatsappMessages.couple)}
             variant="primary"
         >
-            <Phone size={20} />
             Falar no WhatsApp
         </Button>
         <p class="cta-box__alt">
@@ -291,144 +287,40 @@
 </Section>
 
 <!-- Related Links -->
-<Section variant="beige">
-    <div class="related-links">
+<Section variant="white">
+    <div class="related-links duas">
         <h3>Veja também</h3>
         <ul>
-            <li><a href="/servicos/psicoterapia-individual/">→ Psicoterapia individual</a></li>
-            <li><a href="/servicos/terapia-online/">→ Terapia online</a></li>
-            <li><a href="/experiencia/relacionamento/">→ Dificuldades nos relacionamentos</a></li>
-            <li><a href="/">→ Psicólogo em Vitória ES</a></li>
+            <li><a href="/servicos/psicoterapia-individual/">Psicoterapia individual</a></li>
+            <li><a href="/servicos/terapia-online/">Terapia online</a></li>
+            <li><a href="/experiencia/relacionamento/">Dificuldades nos relacionamentos</a></li>
+            <li><a href="/">Psicólogo em Vitória ES</a></li>
         </ul>
     </div>
 </Section>
 
 <!-- FAQ -->
 <Section variant="white" id="faq">
-    <div class="section-header">
-        <h2>Perguntas frequentes sobre terapia de casal</h2>
+    <div class="duas">
+        <div class="section-header">
+        <h2>Perguntas frequentes sobre <b>terapia de casal</b></h2>
     </div>
-    <div class="faq-container">
-        {#each faqItems as item, index}
-            <details class="faq-item" bind:open={item.open}>
-                <summary
-                    class="faq-question"
-                    onclick={(e) => {
-                        e.preventDefault();
-                        toggleFaq(index);
-                    }}
-                >
-                    <span>{item.question}</span>
-                    <ChevronDown
-                        size={20}
-                        class={item.open ? "chevron open" : "chevron"}
-                    />
-                </summary>
-                <div class="faq-answer">
-                    <p>{item.answer}</p>
-                </div>
-            </details>
-        {/each}
+        <Faq items={faqItems} />
     </div>
 </Section>
 
 <!-- CTA Final -->
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Quando fizer sentido, o primeiro passo pode ser simples</h2>
+        <h2>Quando fizer sentido, <b>o primeiro passo pode ser <span class="sub">simples</span></b></h2>
         <p>
             Basta me escreverem. Combinamos o horário e conversamos com calma no nosso encontro.
         </p>
         <Button
             href={buildWhatsAppUrl(whatsappMessages.couple)}
             variant="secondary"
-            size="lg"
         >
-            <Phone size={20} />
             Agendar Consulta
         </Button>
     </div>
 </Section>
-
-<style>
-    .service-hero-actions {
-        display: flex;
-        gap: 1rem;
-        justify-content: center;
-        flex-wrap: wrap;
-        margin-bottom: 2rem;
-    }
-
-    .answer-box {
-        margin-bottom: 2rem;
-        padding: 1.4rem 1.6rem;
-        border-radius: var(--radius-md);
-        background: rgba(255, 255, 255, 0.92);
-        border-left: 4px solid var(--primary-color);
-        box-shadow: var(--shadow-sm);
-    }
-
-    .answer-box p {
-        margin: 0;
-        line-height: 1.75;
-        color: var(--text-color);
-    }
-
-    .decision-grid {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 1rem;
-        margin-bottom: 2rem;
-    }
-
-    .decision-card {
-        padding: 1.25rem;
-        border-radius: var(--radius-md);
-        background: rgba(255, 255, 255, 0.9);
-        border: 1px solid rgba(8, 186, 156, 0.1);
-        box-shadow: var(--shadow-sm);
-    }
-
-    .decision-card h3 {
-        margin-bottom: 0.5rem;
-        font-size: 1.02rem;
-    }
-
-    .decision-card p {
-        margin: 0;
-        color: var(--text-light);
-        line-height: 1.65;
-    }
-
-    .mid-cta-box {
-        margin: 2rem 0;
-        padding: 1.6rem;
-        border-radius: var(--radius-lg);
-        background: linear-gradient(135deg, rgba(8, 186, 156, 0.08), rgba(249, 236, 232, 0.7));
-        border: 1px solid rgba(8, 186, 156, 0.14);
-    }
-
-    .mid-cta-box h3 {
-        margin-bottom: 0.75rem;
-    }
-
-    .mid-cta-actions {
-        display: flex;
-        gap: 1rem;
-        flex-wrap: wrap;
-        margin-top: 1rem;
-    }
-
-    @media (max-width: 900px) {
-        .decision-grid {
-            grid-template-columns: 1fr;
-        }
-    }
-
-    @media (max-width: 640px) {
-        .service-hero-actions,
-        .mid-cta-actions {
-            flex-direction: column;
-        }
-    }
-</style>

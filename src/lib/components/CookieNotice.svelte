@@ -57,83 +57,38 @@
 		left: 50%;
 		bottom: 1rem;
 		transform: translateX(-50%);
-		z-index: 1000;
+		z-index: 30;
 		display: flex;
 		align-items: center;
 		gap: 1rem;
 		width: max-content;
-		max-width: calc(100% - 2rem);
-		padding: 0.75rem 0.75rem 0.75rem 1.25rem;
-		background: var(--white, #fff);
-		color: var(--text-color, #333);
-		border: 1px solid var(--border-light, #e5e5e5);
-		border-radius: 999px;
-		box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12);
+		max-width: calc(100% - 24px);
+		padding: 0.6rem 0.6rem 0.6rem 1.2rem;
+		background: var(--claro);
+		border-radius: 14px;
+		box-shadow:
+			0 18px 50px -18px #10353d59,
+			0 0 0 1px #10353d1f;
 		font-size: 0.95rem;
 		line-height: 1.4;
-		animation: cookie-in 0.35s ease-out;
-	}
-
-	p {
-		margin: 0;
 	}
 
 	.cookie-emoji {
-		font-size: 1.2rem;
 		margin-right: 0.25rem;
 	}
 
 	a {
-		color: var(--primary-dark, #047c82);
-		text-decoration: underline;
+		text-underline-offset: 0.25em;
 		white-space: nowrap;
 	}
 
 	button {
 		flex-shrink: 0;
-		padding: 0.5rem 1.4rem;
-		border: none;
-		border-radius: 999px;
-		background: var(--primary-dark, #047c82);
-		color: var(--white, #fff);
-		font: inherit;
+		min-height: 44px;
+		padding: 0 1.3rem;
+		border-radius: 10px;
+		background: var(--tinta);
+		color: #fff;
 		font-weight: 600;
-		cursor: pointer;
-		transition: background 0.2s;
-	}
-
-	button:hover,
-	button:focus-visible {
-		background: var(--primary-color, #08ba9c);
-	}
-
-	button:focus-visible {
-		outline: 2px solid var(--primary-dark, #047c82);
-		outline-offset: 2px;
-	}
-
-	@media (max-width: 560px) {
-		.cookie-notice {
-			border-radius: 1rem;
-			padding: 0.85rem 1rem;
-			font-size: 0.9rem;
-		}
-	}
-
-	@keyframes cookie-in {
-		from {
-			opacity: 0;
-			transform: translate(-50%, 0.75rem);
-		}
-		to {
-			opacity: 1;
-			transform: translate(-50%, 0);
-		}
-	}
-
-	@media (prefers-reduced-motion: reduce) {
-		.cookie-notice {
-			animation: none;
-		}
 	}
 </style>

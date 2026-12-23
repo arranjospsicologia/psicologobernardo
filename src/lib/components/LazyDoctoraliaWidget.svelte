@@ -64,7 +64,6 @@
 {#if status !== "ready"}
     <div class="widget-status" role="status">
         {#if status === "loading"}
-            <div class="loading-spinner" aria-hidden="true"></div>
             <p>
                 Carregando a agenda da Doctoralia. Pode levar alguns segundos. Se preferir, combine
                 o horário <a href={buildWhatsAppUrl(whatsappMessages.default)}>pelo WhatsApp</a>.
@@ -84,25 +83,12 @@
 
 <style>
     .widget-status {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 1rem;
-        max-width: 520px;
-        margin: 0 auto;
-        padding: 2rem 1rem;
-        text-align: center;
-        color: var(--text-light);
+        max-width: 34em;
+        color: var(--tinta-2);
     }
 
     .widget-status a {
-        color: var(--primary-dark);
-        text-decoration: underline;
-        text-underline-offset: 3px;
-    }
-
-    .widget-wrapper {
-        min-height: 0;
+        text-underline-offset: 0.25em;
     }
 
     .widget-wrapper--ready {

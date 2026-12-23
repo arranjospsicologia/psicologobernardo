@@ -1,15 +1,6 @@
 <script lang="ts">
     import { entityNodes } from "$lib/seo/entities";
-    import { Section, Button, Breadcrumb, SEO, TrustPanel } from "$lib";
-    import {
-        CalendarDays,
-        Clock,
-        Mail,
-        MapPin,
-        MessageCircleMore,
-        Phone,
-        ShieldCheck,
-    } from "lucide-svelte";
+    import { Section, Button, Breadcrumb, SEO, TrustPanel, Foto } from "$lib";
     import {
         buildWhatsAppUrl,
         whatsappMessages,
@@ -68,33 +59,41 @@
 <Breadcrumb items={[{ name: "Início", href: "/" }, { name: "Contato" }]} />
 
 <!-- Page Hero - Contato -->
-<section class="contact-hero gradient-hero">
-    <div class="container contact-hero__content">
-        <span class="contact-hero__eyebrow">Fale comigo</span>
-        <h1>Contato</h1>
-        <p>
-            Oi! Que bom que você está considerando falar comigo.
-            Se fizer sentido, me manda uma mensagem — posso te responder
-            com calma, entender o que você está buscando e dizer como
-            posso ajudar
-            <span class="text-subtle"
-                >(ou encaminhar, quando for o melhor caminho)</span
-            >.
-        </p>
-        <div class="contact-hero__actions">
-            <Button
-                href={buildWhatsAppUrl(whatsappMessages.default)}
-                variant="primary"
-                size="lg"
-            >
-                <Phone size={20} />
-                Falar no WhatsApp
-            </Button>
-            <Button href="/agendar/" variant="outline" size="lg">
-                <CalendarDays size={20} />
-                Ver agenda online
-            </Button>
+<section class="topo topo--foto">
+    <div class="container">
+        <div class="topo__texto">
+            <p class="rotulo">Fale comigo</p>
+            <h1><b>Contato</b></h1>
+            <p>
+                Oi! Que bom que você está considerando falar comigo.
+                Se fizer sentido, me manda uma mensagem — posso te responder
+                com calma, entender o que você está buscando e dizer como
+                posso ajudar
+                (ou encaminhar, quando for o melhor caminho).
+            </p>
+            <div class="botoes">
+                <Button
+                    href={buildWhatsAppUrl(whatsappMessages.default)}
+                    variant="primary"
+                >
+                    Falar no WhatsApp
+                </Button>
+                <Button href="/agendar/" variant="outline">
+                    Ver agenda online
+                </Button>
+            </div>
         </div>
+    </div>
+    <div class="topo__foto topo__foto--rosto">
+        <Foto
+            nome="bernardo"
+            larguras={[780, 1200, 1800]}
+            sizes="(max-width: 900px) 100vw, 45vw"
+            alt="Bernardo Carielo sentado no consultório"
+            width={1800}
+            height={2064}
+            prioridade
+        />
     </div>
 </section>
 
@@ -111,82 +110,57 @@
 </Section>
 
 <!-- Formas de Contato -->
-<Section variant="beige" id="formas-contato">
-    <div class="contact-list">
+<Section variant="white" id="formas-contato">
+    <div class="colunas">
         <!-- WhatsApp -->
-        <article class="contact-method">
-            <div class="contact-method__icon">
-                <MessageCircleMore size={28} />
-            </div>
-            <div class="contact-method__info">
-                <h2>WhatsApp (preferencial)</h2>
-                <p>
-                    O caminho mais direto e organizado. Ideal para tirar dúvidas rápidas ou alinhar os primeiros passos.
-                </p>
-            </div>
-            <div class="contact-method__action">
-                <Button
-                    href={buildWhatsAppUrl(whatsappMessages.default)}
-                    variant="primary"
-                >
-                    <Phone size={18} />
-                    {siteProfile.phoneDisplay}
-                </Button>
-            </div>
+        <article>
+            <h2>WhatsApp (preferencial)</h2>
+            <p>
+                O caminho mais direto e organizado. Ideal para tirar dúvidas rápidas ou alinhar os primeiros passos.
+            </p>
+            <Button
+                href={buildWhatsAppUrl(whatsappMessages.default)}
+                variant="primary"
+            >
+                {siteProfile.phoneDisplay}
+            </Button>
         </article>
 
         <!-- Agenda Online -->
-        <article class="contact-method">
-            <div class="contact-method__icon">
-                <CalendarDays size={28} />
-            </div>
-            <div class="contact-method__info">
-                <h2>Agenda online</h2>
-                <p>
-                    Se você já deseja ver horários disponíveis, pode acessar a agenda diretamente via Doctoralia.
-                </p>
-            </div>
-            <div class="contact-method__action">
-                <Button href="/agendar/" variant="outline">Abrir agenda</Button>
-            </div>
+        <article>
+            <h2>Agenda online</h2>
+            <p>
+                Se você já deseja ver horários disponíveis, pode acessar a agenda diretamente via Doctoralia.
+            </p>
+            <Button href="/agendar/" variant="outline">Abrir agenda</Button>
         </article>
 
         <!-- Email -->
-        <article class="contact-method">
-            <div class="contact-method__icon">
-                <Mail size={28} />
-            </div>
-            <div class="contact-method__info">
-                <h2>Email institucional</h2>
-                <p>Para contatos de parcerias, eventos ou quando preferir uma escrita mais formal e detalhada.</p>
-            </div>
-            <div class="contact-method__action">
-                <a href={`mailto:${siteProfile.officialEmail}`} class="contact-link">
-                    {siteProfile.officialEmail}
-                </a>
-            </div>
+        <article>
+            <h2>Email institucional</h2>
+            <p>Para contatos de parcerias, eventos ou quando preferir uma escrita mais formal e detalhada.</p>
+            <a href={`mailto:${siteProfile.officialEmail}`} class="lk">
+                {siteProfile.officialEmail}
+            </a>
         </article>
     </div>
 
-    <div class="contact-note">
-        <ShieldCheck size={18} />
-        <p>
-            <strong>Importante:</strong> Por sigilo e organização, não retorno ligações
-            de números desconhecidos — respondo a todas as mensagens com cuidado.
-        </p>
-    </div>
+    <p class="importante">
+        <strong>Importante:</strong> Por sigilo e organização, não retorno ligações
+        de números desconhecidos — respondo a todas as mensagens com cuidado.
+    </p>
 </Section>
 
 <!-- Como Começamos -->
 <Section variant="white">
     <div class="section-header">
-        <h2>Como começamos</h2>
+        <h2>Como <b>começamos</b></h2>
         <p>Do primeiro contato até a primeira sessão.</p>
     </div>
-    <div class="process-grid">
+    <div class="colunas">
         {#each firstMessageSteps as step, index}
-            <article class="process-card">
-                <span class="process-card__number">0{index + 1}</span>
+            <article>
+                <span class="numero">0{index + 1}</span>
                 <h3>{step.title}</h3>
                 <p>{step.description}</p>
             </article>
@@ -196,12 +170,9 @@
 
 <!-- Informações práticas e Mapa -->
 <Section variant="beige">
-    <div class="practical-grid">
-        <article class="practical-card">
-            <div class="practical-card__header">
-                <MapPin size={20} />
-                <h2>Atendimento presencial</h2>
-            </div>
+    <div class="colunas praticas">
+        <article>
+            <h2>Atendimento presencial</h2>
             <p>
                 <strong
                     >{siteProfile.address.neighborhood} - {siteProfile.address.city} ({siteProfile.address.state})</strong
@@ -212,30 +183,24 @@
             </p>
         </article>
 
-        <article class="practical-card">
-            <div class="practical-card__header">
-                <Clock size={20} />
-                <h2>Horário de atendimento</h2>
-            </div>
+        <article>
+            <h2>Horário de atendimento</h2>
             <p><strong>{siteProfile.hours.displayDays}</strong></p>
             <p>{siteProfile.hours.displayTime}</p>
             <p>Sessões individuais com {siteProfile.sessionMinutes.individual} minutos.</p>
         </article>
     </div>
 
-    <div class="map-container">
+    <div class="mapa">
         <iframe
             src={siteProfile.externalLinks.googleMapsEmbed}
-            width="100%"
-            height="450"
-            style="border:0;"
             allowfullscreen
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
             title="Localização do consultório - Bernardo Carielo"
         ></iframe>
     </div>
-    <p class="map-note">
+    <p class="depois-do-mapa">
         O consultório fica em frente à UFES, no coração de Jardim da Penha.
         <a
             href={siteProfile.externalLinks.googleMapsPlace}
@@ -250,289 +215,44 @@
 <!-- CTA Final -->
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Ainda com dúvidas?</h2>
+        <h2>Ainda com <b class="sub">dúvidas?</b></h2>
         <p>
             Pode escrever mesmo assim. Não é preciso ter tudo claro para marcar uma primeira sessão.
         </p>
         <Button
             href={buildWhatsAppUrl(whatsappMessages.default)}
             variant="secondary"
-            size="lg"
         >
-            <Phone size={20} />
             Vamos conversar?
         </Button>
     </div>
 </Section>
 
 <style>
-    /* ========================= */
-    /* Contact Hero               */
-    /* ========================= */
-    .contact-hero {
-        padding: calc(var(--header-height) + 2.5rem) 0 4rem;
-    }
-
-    .contact-hero__content {
-        max-width: 760px;
-        text-align: center;
-    }
-
-    .contact-hero__eyebrow {
-        display: inline-flex;
-        padding: 0.4rem 0.8rem;
-        border-radius: 999px;
-        background: rgba(8, 186, 156, 0.12);
-        color: var(--primary-dark);
-        font-size: 0.82rem;
-        font-weight: 700;
-        letter-spacing: 0.04em;
-        text-transform: uppercase;
-        margin-bottom: 1rem;
-    }
-
-    .contact-hero__content p {
-        max-width: 640px;
-        margin: 1rem auto 0;
-        color: var(--text-light);
-        font-size: 1.05rem;
-    }
-
-    .contact-hero__actions {
-        display: flex;
-        gap: 1rem;
-        justify-content: center;
-        flex-wrap: wrap;
-        margin-top: 1.5rem;
-    }
-
-    /* ========================= */
-    /* Contact List (Vertical)   */
-    /* ========================= */
-    .contact-list {
-        display: flex;
-        flex-direction: column;
-        gap: 1.5rem;
-        max-width: 860px;
-        margin: 0 auto;
-    }
-
-    .contact-method {
-        display: flex;
-        align-items: center;
-        gap: 2rem;
-        padding: 2rem;
-        border-radius: var(--radius-lg);
-        background: rgba(255, 255, 255, 0.86);
-        border: 1px solid rgba(8, 186, 156, 0.08);
-        box-shadow: var(--shadow-sm);
-        transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .contact-method:hover {
-        transform: translateY(-2px);
-        box-shadow: var(--shadow-md);
-        border-color: rgba(8, 186, 156, 0.15);
-    }
-
-    .contact-method__icon {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        width: 3.5rem;
-        height: 3.5rem;
-        border-radius: 1.2rem;
-        background: var(--primary-color);
-        color: var(--white);
-        flex-shrink: 0;
-    }
-
-    .contact-method__info {
-        flex: 1;
-    }
-
-    .contact-method__info h2 {
-        font-size: 1.25rem;
-        margin-bottom: 0.4rem;
-        color: var(--secondary-dark);
-    }
-
-    .contact-method__info p {
-        margin: 0;
-        color: var(--text-light);
-        line-height: 1.6;
-    }
-
-    .contact-method__action {
-        flex-shrink: 0;
-    }
-
-    .contact-link {
-        color: var(--primary-color);
-        font-weight: 700;
-        text-decoration: none;
-        border-bottom: 1px dashed var(--primary-color);
-        transition: opacity 0.2s;
-    }
-
-    .contact-link:hover {
-        opacity: 0.8;
-    }
-
-    /* ========================= */
-    /* Contact Note                */
-    /* ========================= */
-    .contact-note {
-        display: flex;
-        gap: 0.75rem;
-        align-items: center;
-        justify-content: center;
-        max-width: 780px;
-        margin: 1.5rem auto 0;
-        padding: 1rem 1.2rem;
-        border-radius: var(--radius-md);
-        background: rgba(255, 255, 255, 0.7);
-    }
-
-    .contact-note p {
-        margin: 0;
-        color: var(--text-light);
-    }
-
-    .contact-note :global(svg) {
-        color: var(--primary-color);
-        flex-shrink: 0;
-    }
-
-    /* ========================= */
-    /* Process Steps Grid          */
-    /* ========================= */
-    .process-grid {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 1rem;
-    }
-
-    .process-card {
-        padding: 1.5rem;
-        border-radius: var(--radius-lg);
-        background: var(--secondary-light);
-        border: 1px solid rgba(8, 186, 156, 0.1);
-    }
-
-    .process-card__number {
-        display: inline-flex;
-        margin-bottom: 0.9rem;
-        color: var(--primary-dark);
-        font-weight: 800;
-        font-size: 0.95rem;
-    }
-
-    .process-card h3 {
-        margin-bottom: 0.6rem;
-        font-size: 1.05rem;
-    }
-
-    .process-card p {
-        margin: 0;
-        color: var(--text-light);
-        line-height: 1.65;
-    }
-
-    /* ========================= */
-    /* Practical Info Grid          */
-    /* ========================= */
-    .practical-grid {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 1rem;
-        margin-bottom: 2rem;
-    }
-
-    .practical-card {
-        padding: 1.5rem;
-        border-radius: var(--radius-lg);
-        background: rgba(255, 255, 255, 0.82);
-        border: 1px solid rgba(8, 186, 156, 0.1);
-    }
-
-    .practical-card__header {
-        display: flex;
-        align-items: center;
-        gap: 0.65rem;
-        margin-bottom: 0.85rem;
-    }
-
-    .practical-card__header :global(svg) {
-        color: var(--primary-color);
-    }
-
-    .practical-card__header h2 {
-        font-size: 1.15rem;
-    }
-
-    .practical-card p {
-        margin-bottom: 0.6rem;
-        color: var(--text-light);
-    }
-
-    /* ========================= */
-    /* Map                         */
-    /* ========================= */
-    .map-container {
-        border-radius: var(--radius-lg);
-        overflow: hidden;
-        box-shadow: var(--shadow-md);
-    }
-
-    .map-container iframe {
-        display: block;
-    }
-
-    .map-note {
-        text-align: center;
-        margin-top: 1rem;
-        color: var(--text-light);
-    }
-
-    .map-note a {
-        color: var(--primary-color);
+    article h2 {
+        font-size: 1.35rem;
         font-weight: 600;
+        letter-spacing: -0.02em;
+        line-height: 1.25;
     }
 
-    .map-note a:hover {
-        text-decoration: underline;
+    article .lk {
+        margin-top: 1.2rem;
+        overflow-wrap: anywhere;
     }
 
-    /* ========================= */
-    /* Responsive                  */
-    /* ========================= */
-    @media (max-width: 900px) {
-        .process-grid,
-        .practical-grid {
-            grid-template-columns: 1fr;
-        }
-
-        .contact-method {
-            flex-direction: column;
-            text-align: center;
-            gap: 1rem;
-            padding: 1.5rem;
-        }
-
-        .contact-method__icon {
-            margin: 0 auto;
-        }
+    .importante {
+        max-width: 44em;
+        margin-top: 2.6rem;
+        color: var(--tinta-2);
     }
 
-    @media (max-width: 640px) {
-        .contact-hero__actions {
-            flex-direction: column;
-        }
+    .mapa {
+        margin-top: clamp(36px, 4vw, 56px);
+    }
 
-        .contact-note {
-            align-items: flex-start;
-            text-align: left;
-        }
+    .depois-do-mapa {
+        margin-top: 1.2rem;
+        color: var(--tinta-2);
     }
 </style>

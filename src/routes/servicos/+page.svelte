@@ -1,22 +1,8 @@
 <script lang="ts">
     import { entityNodes } from "$lib/seo/entities";
-    import { Breadcrumb, Button, Card, SEO, Section } from "$lib";
-    import { Heart, Monitor, Phone, Users } from "lucide-svelte";
-    import {
-        buildWhatsAppUrl,
-        schemaIds,
-        siteProfile,
-    } from "$lib/data/siteProfile";
-    import {
-        primaryServiceItems,
-        serviceNavItems,
-    } from "$lib/data/siteNavigation";
-
-    const serviceIcons = {
-        "Psicoterapia Individual": Heart,
-        "Terapia de Casal": Users,
-        "Terapia Online": Monitor,
-    } as const;
+    import { Breadcrumb, Button, SEO, Section, Foto, At } from "$lib";
+    import { buildWhatsAppUrl, schemaIds, siteProfile } from "$lib/data/siteProfile";
+    import { primaryServiceItems, serviceNavItems } from "$lib/data/siteNavigation";
 
     const jsonLd = {
         "@context": "https://schema.org",
@@ -57,31 +43,43 @@
 
 <Breadcrumb items={[{ name: "Início", href: "/" }, { name: "Serviços" }]} />
 
-<section class="service-hero">
+<section class="topo topo--foto">
     <div class="container">
-        <h1>Serviços de psicologia em Vitória e online</h1>
-        <p class="hero-subtitle">
-            Ofereço diferentes caminhos de cuidado clínico, todos baseados na escuta atenta e na
-            presença humana. Seja na terapia individual ou de casal, o foco é construir um espaço
-            seguro para o seu desenvolvimento.
-        </p>
-        <div class="hero-buttons hero-buttons--centered">
-            <Button
-                href={buildWhatsAppUrl("Olá, Bernardo. Vi seu site e gostaria de saber qual atendimento faz mais sentido para mim.")}
-                variant="primary"
-            >
-                <Phone size={20} />
-                Conversar pelo WhatsApp
-            </Button>
-            <Button href="/psicologo-vitoria-es/psicologo-jardim-da-penha/" variant="outline">
-                Ver atendimento em Vitória
-            </Button>
+        <div class="topo__texto">
+            <h1><b>Serviços de psicologia</b> em Vitória e online</h1>
+            <p>
+                Ofereço diferentes caminhos de cuidado clínico, todos baseados na escuta atenta e na
+                presença humana. Seja na terapia individual ou de casal, o foco é construir um espaço
+                seguro para o seu desenvolvimento.
+            </p>
+            <div class="botoes">
+                <Button
+                    href={buildWhatsAppUrl("Olá, Bernardo. Vi seu site e gostaria de saber qual atendimento faz mais sentido para mim.")}
+                    variant="primary"
+                >
+                    Conversar pelo WhatsApp
+                </Button>
+                <Button href="/psicologo-vitoria-es/psicologo-jardim-da-penha/" variant="outline">
+                    Ver atendimento em Vitória
+                </Button>
+            </div>
         </div>
+    </div>
+    <div class="topo__foto">
+        <Foto
+            nome="relacionamento"
+            larguras={[780, 1200, 1800]}
+            sizes="(max-width: 900px) 100vw, 45vw"
+            alt="Sofá do consultório com almofadas e uma manta"
+            width={1800}
+            height={1460}
+            prioridade
+        />
     </div>
 </section>
 
 <Section variant="white">
-    <div class="service-content">
+    <div class="conversa">
         <p class="lead-paragraph">
             Se você está buscando um psicólogo em Vitória, a forma mais simples de decidir por onde
             começar é pensar na natureza da sua demanda. Quando a questão é sua história, seus
@@ -91,59 +89,61 @@
     </div>
 </Section>
 
-<Section variant="beige">
-    <div class="section-header">
-        <h2>Serviços principais</h2>
+<Section variant="white">
+    <div class="duas">
+        <div class="section-header">
+        <h2>Serviços <b>principais</b></h2>
         <p>Hierarquia clara para facilitar a escolha e fortalecer as páginas comerciais certas.</p>
     </div>
-    <div class="cards-grid">
+        <ul class="linhas">
         {#each primaryServiceItems as item}
-            <Card
-                icon={serviceIcons[item.name as keyof typeof serviceIcons]}
-                title={item.name}
-                href={item.href}
-            >
-                <p>{item.description}</p>
-            </Card>
+            <li>
+                <a href={item.href} class="linhas__link">
+                    <h3><At texto={item.name} /></h3>
+                    <p>{item.description}</p>
+                </a>
+            </li>
         {/each}
+        </ul>
     </div>
 </Section>
 
 <Section variant="white">
-    <div class="section-header">
-        <h2>Outros atendimentos</h2>
+    <div class="duas">
+        <div class="section-header">
+        <h2>Outros <b>atendimentos</b></h2>
         <p>Serviços específicos, sem competir com a psicoterapia individual como eixo principal.</p>
     </div>
-    <div class="hub-list">
+        <ul class="linhas">
         {#each serviceNavItems.slice(3) as item}
-            <a href={item.href} class="hub-list-item">
-                <div>
-                    <h3>{item.name}</h3>
+            <li>
+                <a href={item.href} class="linhas__link">
+                    <h3><At texto={item.name} /></h3>
                     <p>{item.description}</p>
-                </div>
-                <span>Saiba mais →</span>
-            </a>
+                </a>
+            </li>
         {/each}
+        </ul>
     </div>
 </Section>
 
 <Section variant="beige">
-    <div class="related-links">
+    <div class="related-links duas">
         <h3>Como decidir por onde começar</h3>
         <ul>
             <li>
                 <a href="/servicos/psicoterapia-individual/"
-                    >→ Quero um espaço para trabalhar minhas questões de forma individual</a
+                    >Quero um espaço para trabalhar minhas questões de forma individual</a
                 >
             </li>
             <li>
                 <a href="/servicos/terapia-de-casal/"
-                    >→ A principal demanda envolve a relação e precisa ser olhada em conjunto</a
+                    >A principal demanda envolve a relação e precisa ser olhada em conjunto</a
                 >
             </li>
             <li>
                 <a href="/experiencia/"
-                    >→ Ainda não sei o tipo de serviço, mas reconheço a dor ou o contexto em que estou</a
+                    >Ainda não sei o tipo de serviço, mas reconheço a dor ou o contexto em que estou</a
                 >
             </li>
         </ul>
@@ -152,69 +152,15 @@
 
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Não sabe qual atendimento escolher?</h2>
+        <h2>Não sabe <b class="sub">qual atendimento</b> escolher?</h2>
         <p>
             Basta me escrever. Vemos juntos qual formato faz mais sentido e combinamos o horário.
         </p>
         <Button
             href={buildWhatsAppUrl("Olá, Bernardo. Vi seu site e gostaria de saber qual atendimento faz mais sentido para mim.")}
             variant="secondary"
-            size="lg"
         >
-            <Phone size={20} />
             Falar no WhatsApp
         </Button>
     </div>
 </Section>
-
-<style>
-    .lead-paragraph {
-        font-size: 1.125rem;
-        line-height: 1.9;
-    }
-
-    .hero-buttons--centered {
-        justify-content: center;
-    }
-
-    .hub-list {
-        display: grid;
-        gap: 1rem;
-        max-width: 900px;
-        margin: 0 auto;
-    }
-
-    .hub-list-item {
-        display: flex;
-        justify-content: space-between;
-        gap: 1.5rem;
-        padding: 1.5rem;
-        border-radius: var(--radius-md);
-        background: var(--secondary-light);
-        border: 1px solid var(--border-light);
-        align-items: center;
-    }
-
-    .hub-list-item h3 {
-        font-size: 1.125rem;
-        margin-bottom: 0.35rem;
-    }
-
-    .hub-list-item p {
-        color: var(--text-light);
-        margin: 0;
-    }
-
-    .hub-list-item span {
-        color: var(--primary-color);
-        font-weight: 600;
-        white-space: nowrap;
-    }
-
-    @media (max-width: 768px) {
-        .hub-list-item {
-            flex-direction: column;
-            align-items: flex-start;
-        }
-    }
-</style>

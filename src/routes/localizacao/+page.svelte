@@ -1,5 +1,4 @@
 <script lang="ts">
-    import "$lib/styles/location.css";
     import { Section, Button, Breadcrumb, SEO } from "$lib";
     import {
         Phone,

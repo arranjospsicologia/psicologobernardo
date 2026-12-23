@@ -1,7 +1,13 @@
 <script lang="ts">
-    import "$lib/styles/blog.css";
-    import { Section, Button, Breadcrumb, SEO, Pagination, buildWhatsAppUrl, whatsappMessages } from "$lib";
-    import { Phone, Calendar, Clock, ArrowRight } from "lucide-svelte";
+    import {
+        Section,
+        Button,
+        Breadcrumb,
+        SEO,
+        Pagination,
+        buildWhatsAppUrl,
+        whatsappMessages,
+    } from "$lib";
     import type { PageData } from "./$types";
 
     let { data }: { data: PageData } = $props();
@@ -21,39 +27,29 @@
 
 <Breadcrumb items={seo.breadcrumbs} />
 
-<section class="blog-hero">
-    <div class="container">
-        <h1>{category.label} — Página {page}</h1>
+<section class="topo">
+    <div class="container topo__texto">
+        <h1><b>{category.label}</b> — Página {page}</h1>
         <p>{category.description}</p>
     </div>
 </section>
 
 <Section variant="white">
-    <div class="blog-grid">
-        {#each posts as post}
-            <a href="/{post.categorySlug}/{post.slug}" class="blog-card">
-                <div class="blog-image">
-                    <img
-                        src={post.image}
-                        alt={post.altText || post.title}
-                        loading="lazy"
-                        width="350"
-                        height="233"
-                    />
-                    <div class="blog-category">{post.categoryLabel}</div>
-                </div>
-                <div class="blog-content">
-                    <div class="blog-meta">
-                        <span><Calendar size={14} /> {post.dateLabel}</span>
-                        <span><Clock size={14} /> {post.readTime}</span>
+    <div class="artigos-lista">
+        {#each posts as post (post.slug)}
+            <article class="linha-artigo">
+                <a href="/{post.categorySlug}/{post.slug}/">
+                    <div>
+                        <h2>{post.title}</h2>
+                        <p>{post.description}</p>
                     </div>
-                    <h2>{post.title}</h2>
-                    <p>{post.description}</p>
-                    <span class="blog-link">
-                        Ler mais <ArrowRight size={16} />
-                    </span>
-                </div>
-            </a>
+                    <div class="linha-artigo__meta">
+                        <span>{post.categoryLabel}</span>
+                        <span>{post.dateLabel}</span>
+                        <span>{post.readTime}</span>
+                    </div>
+                </a>
+            </article>
         {/each}
     </div>
 
@@ -62,20 +58,15 @@
 
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Se algo fez sentido, o próximo passo pode ser uma conversa</h2>
+        <h2>Se algo fez sentido, o próximo passo pode ser <b class="sub">uma conversa</b></h2>
         <p>
             Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.
         </p>
         <Button
             href={buildWhatsAppUrl(whatsappMessages.default)}
             variant="secondary"
-            size="lg"
         >
-            <Phone size={20} />
             Falar pelo WhatsApp
         </Button>
     </div>
 </Section>
-
-<style>
-</style>

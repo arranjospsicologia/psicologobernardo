@@ -1,47 +1,46 @@
 <script lang="ts">
     import { entityNodes, vitoriaCity } from "$lib/seo/entities";
-    import { Citacao, Section, Button, Breadcrumb, SEO, TrustPanel, buildWhatsAppUrl, whatsappMessages, schemaIds, siteProfile } from "$lib";
-    import { Phone, ChevronDown } from "lucide-svelte";
+    import {
+        Citacao,
+        Section,
+        Button,
+        Breadcrumb,
+        SEO,
+        TrustPanel,
+        buildWhatsAppUrl,
+        whatsappMessages,
+        schemaIds,
+        siteProfile,
+        Faq,
+        Foto,
+    } from "$lib";
 
-    let faqItems = $state([
+    const faqItems = [
         {
             question: "Como funciona a psicoterapia individual?",
             answer: "As sessões acontecem uma vez por semana e duram cerca de 60 minutos. Você traz o que estiver vivo para você naquele dia, e é a partir disso que conversamos. Não há um roteiro definido antes.",
-            open: false,
         },
         {
             question: "O que esperar da primeira sessão?",
             answer: "A primeira sessão já é um encontro de terapia. Você conta o que quiser contar, no seu tempo, e pode tirar dúvidas. No fim, vemos juntos se faz sentido continuar.",
-            open: false,
         },
         {
             question: "Preciso estar em crise para começar?",
             answer: "Não. Muitas pessoas procuram terapia quando percebem que algo se repete, que o cansaço não passa ou que uma decisão importante está difícil de tomar.",
-            open: false,
         },
         {
             question: "Quais são os horários de atendimento?",
             answer: "Atendo de segunda a sexta, das 13h30 às 21h. O horário é combinado pelo WhatsApp.",
-            open: false,
         },
         {
             question: "Atende presencial e online?",
             answer: "Sim. O atendimento presencial é em Jardim da Penha, Vitória, em frente à UFES. O atendimento online é por videochamada.",
-            open: false,
         },
         {
             question: "Você vai me dizer o que fazer?",
             answer: "Não. As decisões são suas. O meu trabalho é escutar com atenção e acompanhar você enquanto entende melhor o que sente e o que quer.",
-            open: false,
         },
-    ]);
-
-    function toggleFaq(index: number) {
-        faqItems = faqItems.map((item, i) => ({
-            ...item,
-            open: i === index ? !item.open : false,
-        }));
-    }
+    ];
 
     const serviceSchema = $derived({
         "@context": "https://schema.org",
@@ -98,7 +97,6 @@
     description="Psicoterapia individual para adultos em Jardim da Penha, Vitória, em frente à UFES, e online. Relacionamentos, ansiedade e decisões difíceis. Segunda a sexta, das 13h30 às 21h."
     canonical="https://psicologobernardo.com.br/servicos/psicoterapia-individual/"
     jsonLd={serviceSchema}
-    preloadImage="/images/servicos/psicoterapia-individual-sala-800w.webp"
 />
 
 <!-- Breadcrumb -->
@@ -111,45 +109,43 @@
 />
 
 <!-- Hero -->
-<section class="service-hero">
+<section class="topo topo--foto">
     <div class="container">
-        <h1>Psicoterapia Individual em Vitória</h1>
-        <p class="hero-subtitle">
-            Talvez você esteja cansado de precisar caber onde não cabe. Pode ser em uma relação, no
-            trabalho ou na ideia que os outros fazem de você. A psicoterapia é um tempo semanal para
-            olhar para isso com alguém ao lado.
-        </p>
-        <div class="service-hero-actions">
-            <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
-                <Phone size={20} />
-                Falar pelo WhatsApp
-            </Button>
-            <Button href="/agendar/" variant="outline">Ver agenda online</Button>
+        <div class="topo__texto">
+            <h1><b>Psicoterapia Individual</b> em Vitória</h1>
+            <p>
+                Talvez você esteja cansado de precisar caber onde não cabe. Pode ser em uma relação, no
+                trabalho ou na ideia que os outros fazem de você. A psicoterapia é um tempo semanal para
+                olhar para isso com alguém ao lado.
+            </p>
+            <div class="botoes">
+                <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
+                    Falar pelo WhatsApp
+                </Button>
+                <Button href="/agendar/" variant="outline">Ver agenda online</Button>
+            </div>
+            <p class="nota">
+                Consultório em Jardim da Penha, em frente à UFES. Segunda a sexta, das 13h30 às 21h.
+                Também online.
+            </p>
         </div>
-        <p class="service-hero-note">
-            Consultório em Jardim da Penha, em frente à UFES. Segunda a sexta, das 13h30 às 21h.
-            Também online.
-        </p>
-        <div class="hero-image room-photo">
-            <img
-                src="/images/servicos/psicoterapia-individual-sala-800w.webp"
-                srcset="/images/servicos/psicoterapia-individual-sala-400w.webp 400w,
-                        /images/servicos/psicoterapia-individual-sala-800w.webp 800w,
-                        /images/servicos/psicoterapia-individual-sala-1200w.webp 1200w"
-                sizes="(max-width: 600px) calc(100vw - 2.5rem), 560px"
-                alt="Sala de atendimento do consultório em Jardim da Penha, com poltrona azul, prateleiras de madeira e plantas"
-                loading="eager"
-                fetchpriority="high"
-                width="800"
-                height="800"
-            />
-        </div>
+    </div>
+    <div class="topo__foto">
+        <Foto
+            nome="individual"
+            larguras={[780, 1200]}
+            sizes="(max-width: 900px) 100vw, 45vw"
+            alt="Sala de atendimento do consultório em Jardim da Penha, com poltrona azul, prateleiras de madeira e plantas"
+            width={1200}
+            height={1200}
+            prioridade
+        />
     </div>
 </section>
 
 <!-- Content -->
 <Section variant="white">
-    <article class="service-content service-content--links">
+    <article class="conversa">
         <h2 id="temas">O que costuma trazer as pessoas até aqui</h2>
         <p>
             Atendo adultos. Cada pessoa chega com a sua história, e alguns assuntos aparecem
@@ -257,12 +253,11 @@
 <!-- Marcar -->
 <Section variant="white" id="marcar">
     <div class="cta-box">
-        <h2>Marque sua primeira sessão</h2>
+        <h2>Marque sua <b>primeira sessão</b></h2>
         <p>
             Me escreva pelo WhatsApp e combinamos o horário.
         </p>
         <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
-            <Phone size={20} />
             Falar pelo WhatsApp
         </Button>
         <p class="cta-box__alt">
@@ -272,26 +267,26 @@
 </Section>
 
 <!-- Related Links -->
-<Section variant="beige">
-    <div class="related-links">
+<Section variant="white">
+    <div class="related-links duas">
         <h3>Veja também</h3>
         <ul>
-            <li><a href="/">→ Psicólogo em Vitória ES</a></li>
+            <li><a href="/">Psicólogo em Vitória ES</a></li>
             <li>
                 <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/"
-                    >→ Consultório em Jardim da Penha</a
+                    >Consultório em Jardim da Penha</a
                 >
             </li>
             <li>
                 <a href="/servicos/terapia-online/"
-                    >→ Terapia Online para todo o Brasil</a
+                    >Terapia Online para todo o Brasil</a
                 >
             </li>
             <li>
-                <a href="/servicos/psicologo-para-homens/">→ Psicoterapia para homens</a>
+                <a href="/servicos/psicologo-para-homens/">Psicoterapia para homens</a>
             </li>
             <li>
-                <a href="/servicos/terapia-de-casal/">→ Terapia de Casal</a>
+                <a href="/servicos/terapia-de-casal/">Terapia de Casal</a>
             </li>
         </ul>
     </div>
@@ -299,61 +294,24 @@
 
 <!-- FAQ -->
 <Section variant="white" id="faq">
-    <div class="section-header">
-        <h2>Perguntas frequentes sobre psicoterapia individual</h2>
+    <div class="duas">
+        <div class="section-header">
+        <h2>Perguntas frequentes sobre <b>psicoterapia individual</b></h2>
     </div>
-    <div class="faq-container">
-        {#each faqItems as item, index}
-            <details class="faq-item" bind:open={item.open}>
-                <summary
-                    class="faq-question"
-                    onclick={(e) => {
-                        e.preventDefault();
-                        toggleFaq(index);
-                    }}
-                >
-                    <span>{item.question}</span>
-                    <ChevronDown
-                        size={20}
-                        class={item.open ? "chevron open" : "chevron"}
-                    />
-                </summary>
-                <div class="faq-answer">
-                    <p>{item.answer}</p>
-                </div>
-            </details>
-        {/each}
+        <Faq items={faqItems} />
     </div>
 </Section>
 
 <!-- CTA Final -->
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Basta me escrever</h2>
+        <h2 class="curto">Basta <b class="sub">me escrever</b></h2>
         <p>Combinamos o horário e conversamos com calma no nosso encontro.</p>
         <Button
             href={buildWhatsAppUrl(whatsappMessages.default)}
             variant="secondary"
-            size="lg"
         >
-            <Phone size={20} />
             Falar pelo WhatsApp
         </Button>
     </div>
 </Section>
-
-<style>
-    .service-hero-actions {
-        display: flex;
-        gap: 1rem;
-        justify-content: center;
-        flex-wrap: wrap;
-        margin-bottom: 1rem;
-    }
-
-    @media (max-width: 640px) {
-        .service-hero-actions {
-            flex-direction: column;
-        }
-    }
-</style>

@@ -1,38 +1,36 @@
 <script lang="ts">
     import { entityNodes } from "$lib/seo/entities";
-    import { Section, Button, Breadcrumb, SEO, buildWhatsAppUrl, whatsappMessages, schemaIds } from "$lib";
-    import { Phone, ChevronDown } from "lucide-svelte";
+    import {
+        Section,
+        Button,
+        Breadcrumb,
+        SEO,
+        buildWhatsAppUrl,
+        whatsappMessages,
+        schemaIds,
+        Faq,
+        Foto,
+    } from "$lib";
 
-    let faqItems = $state([
+    const faqItems = [
         {
             question: "Como sei se tenho burnout ou apenas estresse?",
             answer: "O estresse geralmente é temporário e melhora quando a situação estressante passa. O burnout é um estado crônico de esgotamento que persiste e afeta várias áreas da vida. Se você sente exaustão constante, distanciamento emocional do trabalho e queda de produtividade há semanas ou meses, pode ser burnout.",
-            open: false,
         },
         {
             question:
                 "Preciso me afastar do trabalho para lidar com o burnout?",
             answer: "Depende da gravidade. Em alguns casos, o afastamento pode ser necessário para recuperação. Em outros, é possível trabalhar o burnout na terapia enquanto mantém suas atividades. Cada caso é avaliado individualmente.",
-            open: false,
         },
         {
             question: "A terapia para burnout é diferente?",
             answer: "A abordagem terapêutica é a mesma — escuta empática, acolhimento e respeito ao seu ritmo. No entanto, trabalhamos questões específicas relacionadas ao ambiente de trabalho, limites pessoais, expectativas e o que é significativo para você.",
-            open: false,
         },
         {
             question: "Posso fazer o atendimento online?",
             answer: "Sim! O atendimento online é especialmente indicado para quem tem uma rotina agitada. A qualidade do atendimento é a mesma, e você pode fazer a terapia do conforto da sua casa.",
-            open: false,
         },
-    ]);
-
-    function toggleFaq(index: number) {
-        faqItems = faqItems.map((item, i) => ({
-            ...item,
-            open: i === index ? !item.open : false,
-        }));
-    }
+    ];
 
     let experienceSchema = $derived({
         "@context": "https://schema.org",
@@ -100,7 +98,6 @@
     description="Psicólogo para burnout em Vitória ES. Acompanhamento para esgotamento profissional com a Abordagem Centrada na Pessoa. Atendimento presencial em Jardim da Penha e online."
     canonical="https://psicologobernardo.com.br/experiencia/burnout/"
     jsonLd={experienceSchema}
-    preloadImage="/images/experiencia/burnout-350.avif"
 />
 
 <!-- Breadcrumb -->
@@ -112,55 +109,42 @@
     ]}
 />
 
-<section class="experience-hero">
+<section class="topo topo--foto">
     <div class="container">
-        <h1>Psicólogo para Burnout em Vitória ES</h1>
-        <p class="hero-subtitle">
-            Um espaço de escuta para quem enfrenta esgotamento profissional e
-            emocional
-        </p>
-        <div class="hero-buttons">
-            <Button
-                href={buildWhatsAppUrl(whatsappMessages.default)}
-                variant="primary"
-                size="lg"
-            >
-                <Phone size={20} />
-                Agendar primeira sessão
-            </Button>
-            <Button href="/servicos/psicoterapia-individual/" variant="outline" size="lg">
-                Ver psicoterapia individual
-            </Button>
+        <div class="topo__texto">
+            <h1>Psicólogo para <b>Burnout</b> em Vitória ES</h1>
+            <p>
+                Um espaço de escuta para quem enfrenta esgotamento profissional e
+                emocional
+            </p>
+            <div class="botoes">
+                <Button
+                    href={buildWhatsAppUrl(whatsappMessages.default)}
+                    variant="primary"
+                >
+                    Agendar primeira sessão
+                </Button>
+                <Button href="/servicos/psicoterapia-individual/" variant="outline">
+                    Ver psicoterapia individual
+                </Button>
+            </div>
         </div>
-        <div class="hero-image">
-            <picture>
-                <source
-                    srcset="/images/experiencia/burnout-200.avif 200w,
-                            /images/experiencia/burnout-350.avif 350w"
-                    sizes="(max-width: 480px) 200px, 350px"
-                    type="image/avif"
-                />
-                <source
-                    srcset="/images/experiencia/burnout-200.webp 200w,
-                            /images/experiencia/burnout-350.webp 350w"
-                    sizes="(max-width: 480px) 200px, 350px"
-                    type="image/webp"
-                />
-                <img
-                    src="/images/experiencia/burnout-350.webp"
-                    alt="Acompanhamento para burnout - Psicólogo em Vitória ES"
-                    width="350"
-                    height="350"
-                    loading="eager"
-                    fetchpriority="high"
-                />
-            </picture>
-        </div>
+    </div>
+    <div class="topo__foto">
+        <Foto
+            nome="burnout"
+            larguras={[780, 1200, 1800]}
+            sizes="(max-width: 900px) 100vw, 45vw"
+            alt="Poltrona vazia do consultório, com almofada de crochê"
+            width={1800}
+            height={1492}
+            prioridade
+        />
     </div>
 </section>
 
 <Section variant="white">
-    <article class="experience-content">
+    <article class="conversa">
         <div class="answer-box">
             <p>Se você busca apoio para burnout em Vitória, o atendimento acontece em consultório em Jardim da Penha, presencial, e também online. O esgotamento profissional não precisa ser enfrentado sozinho. Na Abordagem Centrada na Pessoa, trabalhamos o que está por trás do cansaço, dos limites e do que ainda faz sentido para você.</p>
         </div>
@@ -210,7 +194,7 @@
             pressões e frustrações relacionadas ao trabalho.
         </p>
         <p>A terapia pode ajudar você a:</p>
-        <ul class="benefit-list">
+        <ul>
             <li>
                 <strong>Reconhecer</strong> os limites do seu corpo e da sua mente
             </li>
@@ -235,7 +219,7 @@
 
 <Section variant="beige">
     <div class="cta-box">
-        <h3>Se você sente que é hora de cuidar disso</h3>
+        <h3>Se você sente que é hora <b>de cuidar disso</b></h3>
         <p>
             Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.
         </p>
@@ -243,193 +227,54 @@
             href={buildWhatsAppUrl(whatsappMessages.default)}
             variant="primary"
         >
-            <Phone size={20} />
             Falar no WhatsApp
         </Button>
     </div>
 </Section>
 
 <Section variant="white">
-    <div class="related-links">
+    <div class="related-links duas">
         <h3>Veja também</h3>
         <ul>
             <li>
                 <a href="/servicos/psicoterapia-individual/"
-                    >→ Psicoterapia Individual</a
+                    >Psicoterapia Individual</a
                 >
             </li>
-            <li><a href="/servicos/terapia-online/">→ Terapia Online</a></li>
+            <li><a href="/servicos/terapia-online/">Terapia Online</a></li>
             <li>
-                <a href="/experiencia/ansiedade/">→ Psicólogo para Ansiedade</a>
+                <a href="/experiencia/ansiedade/">Psicólogo para Ansiedade</a>
             </li>
             <li>
-                <a href="/experiencia/depressao/">→ Psicólogo para Depressão</a>
+                <a href="/experiencia/depressao/">Psicólogo para Depressão</a>
             </li>
             <li>
-                <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">→ Consultório em Jardim da Penha, Vitória</a>
+                <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">Consultório em Jardim da Penha, Vitória</a>
             </li>
         </ul>
     </div>
 </Section>
 
-<Section variant="beige" id="faq">
-    <div class="section-header">
-        <h2>Perguntas Frequentes sobre Burnout</h2>
+<Section variant="white" id="faq">
+    <div class="duas">
+        <div class="section-header">
+        <h2>Perguntas Frequentes <b>sobre Burnout</b></h2>
     </div>
-    <div class="faq-container">
-        {#each faqItems as item, index}
-            <details class="faq-item" bind:open={item.open}>
-                <summary
-                    class="faq-question"
-                    onclick={(e) => {
-                        e.preventDefault();
-                        toggleFaq(index);
-                    }}
-                >
-                    <span>{item.question}</span>
-                    <ChevronDown
-                        size={20}
-                        class={item.open ? "chevron open" : "chevron"}
-                    />
-                </summary>
-                <div class="faq-answer">
-                    <p>{item.answer}</p>
-                </div>
-            </details>
-        {/each}
+        <Faq items={faqItems} />
     </div>
 </Section>
 
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Quando fizer sentido, o primeiro passo pode ser simples</h2>
+        <h2>Quando fizer sentido, <b>o primeiro passo pode ser <span class="sub">simples</span></b></h2>
         <p>
             Basta me escrever. Combinamos o horário e o formato, presencial em Vitória ou online.
         </p>
         <Button
             href={buildWhatsAppUrl(whatsappMessages.default)}
             variant="secondary"
-            size="lg"
         >
-            <Phone size={20} />
             Falar no WhatsApp
         </Button>
     </div>
 </Section>
-
-<style>
-    .hero-buttons {
-        display: flex;
-        gap: 1rem;
-        justify-content: center;
-        flex-wrap: wrap;
-        margin: 1.5rem 0 2rem;
-    }
-
-    .answer-box {
-        margin-bottom: 2rem;
-        padding: 1.4rem 1.6rem;
-        border-radius: var(--radius-md);
-        background: rgba(255, 255, 255, 0.92);
-        border-left: 4px solid var(--primary-color);
-        box-shadow: var(--shadow-sm);
-    }
-
-    .answer-box p {
-        margin: 0;
-        line-height: 1.75;
-        color: var(--text-color);
-    }
-
-    .experience-content ul {
-        list-style: none;
-        margin: 1rem 0 1.5rem 0;
-        padding: 0;
-        display: flex;
-        flex-direction: column;
-        gap: 0.5rem;
-    }
-
-    .experience-content li {
-        position: relative;
-        padding: 0.75rem 1rem 0.75rem 1.25rem;
-        background: var(--secondary-light);
-        border-radius: var(--radius-sm);
-        line-height: 1.65;
-        border-left: 3px solid var(--primary-color);
-    }
-
-    .benefit-list {
-        padding: 1.5rem 1.75rem;
-        background: rgba(8, 186, 156, 0.07);
-        border-radius: var(--radius-md);
-        border: 1px solid rgba(8, 186, 156, 0.2);
-    }
-
-    .benefit-list li {
-        background: transparent;
-        border-left: none;
-        padding: 0.5rem 0 0.5rem 2.25rem;
-        border-radius: 0;
-    }
-
-    .benefit-list li::before {
-        content: "✓";
-        position: absolute;
-        left: 0.5rem;
-        color: var(--primary-color);
-        font-weight: 700;
-        font-size: 1rem;
-    }
-
-    .faq-item {
-        background: var(--white);
-        border-radius: var(--radius-md);
-        box-shadow: var(--shadow-sm);
-        overflow: hidden;
-    }
-
-    .faq-item[open] {
-        box-shadow: var(--shadow-md);
-    }
-
-    .faq-question {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 1.25rem 1.5rem;
-        cursor: pointer;
-        list-style: none;
-    }
-
-    .faq-question span {
-        flex: 1;
-        padding-right: 1.5rem;
-    }
-
-    .faq-question :global(.chevron) {
-        transition: transform 0.3s ease;
-        color: var(--primary-color);
-    }
-
-    .faq-question :global(.chevron.open) {
-        transform: rotate(180deg);
-    }
-
-    .faq-answer {
-        padding: 0 1.5rem 1.5rem;
-    }
-
-    .faq-answer p {
-        color: var(--text-light);
-        line-height: 1.75;
-        margin: 0;
-    }
-
-    @media (max-width: 560px) {
-        .hero-buttons {
-            flex-direction: column;
-            align-items: center;
-        }
-    }
-</style>

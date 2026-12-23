@@ -1,44 +1,37 @@
 <script lang="ts">
-    import { entityNodes, vitoriaCity } from "$lib/seo/entities";
-    import { Section, Button, Breadcrumb, SEO, TrustPanel, buildWhatsAppUrl, whatsappMessages, schemaIds, siteProfile } from "$lib";
+    import { entityNodes } from "$lib/seo/entities";
     import {
-        Phone,
-        ChevronDown,
-        Monitor,
-        Shield,
-        Clock,
-        Globe,
-    } from "lucide-svelte";
+        Section,
+        Button,
+        Breadcrumb,
+        SEO,
+        TrustPanel,
+        buildWhatsAppUrl,
+        whatsappMessages,
+        schemaIds,
+        siteProfile,
+        Faq,
+        Foto,
+    } from "$lib";
 
-    let faqItems = $state([
+    const faqItems = [
         {
             question: "Como funciona a terapia online?",
             answer: "O atendimento acontece via videochamada no Google Meet ou Zoom. O processo é idêntico ao presencial: escuta ativa, sigilo e o mesmo rigor ético, mas com a praticidade de ser feito de onde você estiver.",
-            open: false,
         },
         {
             question: "O atendimento online é diferente do presencial?",
             answer: "O formato muda, e o cuidado ético é o mesmo. A modalidade é regulamentada pelo Conselho Federal de Psicologia. Algumas pessoas se sentem à vontade por vídeo, outras preferem o consultório. Podemos conversar sobre o que faz mais sentido para você.",
-            open: false,
         },
         {
             question: "Quais são os requisitos para a sessão?",
             answer: "Você precisa apenas de um dispositivo com câmera e microfone, uma conexão estável e, o mais importante: um lugar privativo onde você se sinta à vontade para falar sem ser interrompido.",
-            open: false,
         },
         {
             question: "Atende brasileiros no exterior?",
             answer: "Sim. Atendo brasileiros residentes em diversos países, ajustando os horários conforme o fuso horário de cada localidade. O pagamento para quem reside fora é facilitado via transferência internacional ou cartões.",
-            open: false,
         },
-    ]);
-
-    function toggleFaq(index: number) {
-        faqItems = faqItems.map((item, i) => ({
-            ...item,
-            open: i === index ? !item.open : false,
-        }));
-    }
+    ];
 
     const serviceSchema = $derived({
         "@context": "https://schema.org",
@@ -102,7 +95,6 @@
     description="Psicoterapia online pela Abordagem Centrada na Pessoa. Mesma qualidade e ética do atendimento presencial, com flexibilidade e segurança. Autorizada pelo CFP."
     canonical="https://psicologobernardo.com.br/servicos/terapia-online/"
     jsonLd={serviceSchema}
-    preloadImage="/images/servicos/terapia-online-hero.webp"
 />
 
 <!-- Breadcrumb -->
@@ -115,41 +107,37 @@
 />
 
 <!-- Hero -->
-<section class="service-hero">
+<section class="topo topo--foto">
     <div class="container">
-        <h1>Terapia Online para todo o Brasil e Exterior</h1>
-        <p class="hero-subtitle">
-            O mesmo acolhimento e ética do atendimento presencial, com
-            flexibilidade para se conectar de onde estiver, no seu ritmo.
-        </p>
-        <div class="service-hero-actions">
-            <Button
-                href={buildWhatsAppUrl(whatsappMessages.online)}
-                variant="primary"
-            >
-                <Phone size={20} />
-                Falar no WhatsApp
-            </Button>
-            <Button href="/servicos/psicoterapia-individual/" variant="outline">
-                Ver terapia individual
-            </Button>
+        <div class="topo__texto">
+            <h1><b>Terapia Online</b> para todo o Brasil e Exterior</h1>
+            <p>
+                O mesmo acolhimento e ética do atendimento presencial, com
+                flexibilidade para se conectar de onde estiver, no seu ritmo.
+            </p>
+            <div class="botoes">
+                <Button
+                    href={buildWhatsAppUrl(whatsappMessages.online)}
+                    variant="primary"
+                >
+                    Falar no WhatsApp
+                </Button>
+                <Button href="/servicos/psicoterapia-individual/" variant="outline">
+                    Ver terapia individual
+                </Button>
+            </div>
         </div>
-        <div class="hero-image">
-            <img
-                src="/images/servicos/terapia-online-hero.webp"
-                srcset="/images/servicos/terapia-online-hero-400w.webp 400w,
-                        /images/servicos/terapia-online-hero-800w.webp 800w,
-                        /images/servicos/terapia-online-hero.webp 1600w"
-                sizes="(max-width: 480px) 400px,
-                       (max-width: 768px) 800px,
-                       900px"
-                alt="Terapia online - Psicoterapia por videochamada com segurança e conforto"
-                loading="eager"
-                fetchpriority="high"
-                width="900"
-                height="600"
-            />
-        </div>
+    </div>
+    <div class="topo__foto topo__foto--rosto">
+        <Foto
+            nome="hero-m"
+            larguras={[780, 1170, 1560]}
+            sizes="(max-width: 900px) 100vw, 45vw"
+            alt="Bernardo Carielo, psicólogo que atende por videochamada"
+            width={1560}
+            height={1418}
+            prioridade
+        />
     </div>
 </section>
 
@@ -166,8 +154,8 @@
 </Section>
 
 <!-- Content -->
-<Section variant="beige">
-    <article class="service-content">
+<Section variant="white">
+    <article class="conversa">
         <!-- Answer Box -->
         <div class="answer-box">
             <p>
@@ -179,16 +167,16 @@
         </div>
 
         <!-- Decision Grid -->
-        <div class="decision-grid">
-            <article class="decision-card">
+        <div class="colunas">
+            <article>
                 <h3>Para quem é</h3>
                 <p>Quem viaja muito, mora longe do consultório ou prefere o conforto e a privacidade do próprio ambiente.</p>
             </article>
-            <article class="decision-card">
+            <article>
                 <h3>Como acontece</h3>
                 <p>Encontros semanais por vídeo, com links criptografados e foco total na sua experiência, sem deslocamentos.</p>
             </article>
-            <article class="decision-card">
+            <article>
                 <h3>O que você precisa</h3>
                 <p>Internet estável, um dispositivo com câmera e um lugar onde você não possa ser ouvido ou interrompido.</p>
             </article>
@@ -248,7 +236,7 @@
                 A experiência clínica mostra que o vínculo se constrói na qualidade da escuta e da aceitação, 
                 o que atravessa a tela com facilidade. Se quiser experimentar, marcamos uma primeira sessão.
             </p>
-            <div class="mid-cta-actions">
+            <div class="botoes">
                 <Button
                     href={buildWhatsAppUrl(whatsappMessages.online)}
                     variant="primary"
@@ -279,24 +267,20 @@
 
 <!-- Info Grid -->
 <Section variant="white">
-    <div class="info-grid">
-        <div class="info-card">
-            <Monitor size={42} />
+    <div class="colunas">
+        <div>
             <h3>Videochamadas Seguras</h3>
             <p>Uso de Google Meet ou Zoom com criptografia de ponta a ponta para sua total privacidade.</p>
         </div>
-        <div class="info-card">
-            <Shield size={42} />
+        <div>
             <h3>Sigilo Garantido</h3>
             <p>Atendimento 100% regulamentado pelo Código de Ética do Psicólogo e normas do CFP.</p>
         </div>
-        <div class="info-card">
-            <Clock size={42} />
+        <div>
             <h3>Horários Flexíveis</h3>
             <p>Sessões organizadas para se adaptar à sua rotina e fuso horário, se você morar fora.</p>
         </div>
-        <div class="info-card">
-            <Globe size={42} />
+        <div>
             <h3>Brasil e Exterior</h3>
             <p>Acolhimento para brasileiros em qualquer lugar do mundo, sem barreiras geográficas.</p>
         </div>
@@ -306,7 +290,7 @@
 <!-- CTA Box -->
 <Section variant="beige">
     <div class="cta-box">
-        <h3>Agende sua terapia online</h3>
+        <h3>Agende sua <b>terapia online</b></h3>
         <p>
             Me escreva pelo WhatsApp e combinamos o melhor horário, considerando o seu fuso se você
             estiver fora do Brasil.
@@ -315,7 +299,6 @@
             href={buildWhatsAppUrl(whatsappMessages.online)}
             variant="primary"
         >
-            <Phone size={20} />
             Falar no WhatsApp
         </Button>
         <p class="cta-box__alt">
@@ -326,212 +309,51 @@
 
 <!-- Related Links -->
 <Section variant="white">
-    <div class="related-links">
+    <div class="related-links duas">
         <h3>Veja também</h3>
         <ul>
             <li>
                 <a href="/servicos/psicoterapia-individual/"
-                    >→ Psicoterapia Individual em Vitória</a
+                    >Psicoterapia Individual em Vitória</a
                 >
             </li>
             <li>
                 <a href="/servicos/terapia-de-casal/"
-                    >→ Terapia de Casal Online</a
+                    >Terapia de Casal Online</a
                 >
             </li>
             <li>
                 <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/"
-                    >→ Psicólogo em Vitória ES</a
+                    >Psicólogo em Vitória ES</a
                 >
             </li>
             <li>
-                <a href="/sobre/">→ Conheça a Abordagem Centrada na Pessoa</a>
+                <a href="/sobre/">Conheça a Abordagem Centrada na Pessoa</a>
             </li>
         </ul>
     </div>
 </Section>
 
 <!-- FAQ -->
-<Section variant="beige" id="faq">
-    <div class="section-header">
-        <h2>Dúvidas comuns sobre o atendimento online</h2>
+<Section variant="white" id="faq">
+    <div class="duas">
+        <div class="section-header">
+        <h2>Dúvidas comuns sobre <b>o atendimento online</b></h2>
     </div>
-    <div class="faq-container">
-        {#each faqItems as item, index}
-            <details class="faq-item" bind:open={item.open}>
-                <summary
-                    class="faq-question"
-                    onclick={(e) => {
-                        e.preventDefault();
-                        toggleFaq(index);
-                    }}
-                >
-                    <span>{item.question}</span>
-                    <ChevronDown
-                        size={20}
-                        class={item.open ? "chevron open" : "chevron"}
-                    />
-                </summary>
-                <div class="faq-answer">
-                    <p>{item.answer}</p>
-                </div>
-            </details>
-        {/each}
+        <Faq items={faqItems} />
     </div>
 </Section>
 
 <!-- CTA Final -->
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Quando quiser começar</h2>
+        <h2>Quando quiser <b class="sub">começar</b></h2>
         <p>Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.</p>
         <Button
             href={buildWhatsAppUrl(whatsappMessages.online)}
             variant="secondary"
-            size="lg"
         >
-            <Phone size={20} />
             Falar no WhatsApp
         </Button>
     </div>
 </Section>
-
-<style>
-    .service-hero-actions {
-        display: flex;
-        gap: 1rem;
-        justify-content: center;
-        flex-wrap: wrap;
-        margin-bottom: 2rem;
-    }
-
-    .answer-box {
-        margin-bottom: 2rem;
-        padding: 1.4rem 1.6rem;
-        border-radius: var(--radius-md);
-        background: rgba(255, 255, 255, 0.92);
-        border-left: 4px solid var(--primary-color);
-        box-shadow: var(--shadow-sm);
-    }
-
-    .answer-box p {
-        margin: 0;
-        line-height: 1.75;
-        color: var(--text-color);
-    }
-
-    .decision-grid {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 1rem;
-        margin-bottom: 2rem;
-    }
-
-    .decision-card {
-        padding: 1.25rem;
-        border-radius: var(--radius-md);
-        background: rgba(255, 255, 255, 0.9);
-        border: 1px solid rgba(8, 186, 156, 0.1);
-        box-shadow: var(--shadow-sm);
-    }
-
-    .decision-card h3 {
-        margin-bottom: 0.5rem;
-        font-size: 1.02rem;
-    }
-
-    .decision-card p {
-        margin: 0;
-        color: var(--text-light);
-        line-height: 1.65;
-    }
-
-    .mid-cta-box {
-        margin: 2rem 0;
-        padding: 1.6rem;
-        border-radius: var(--radius-lg);
-        background: linear-gradient(135deg, rgba(8, 186, 156, 0.08), rgba(249, 236, 232, 0.7));
-        border: 1px solid rgba(8, 186, 156, 0.14);
-    }
-
-    .mid-cta-box h3 {
-        margin-bottom: 0.75rem;
-    }
-
-    .mid-cta-actions {
-        display: flex;
-        gap: 1rem;
-        flex-wrap: wrap;
-        margin-top: 1rem;
-    }
-
-    /* FAQ */
-    .faq-container {
-        max-width: 800px;
-        margin: 0 auto;
-        display: flex;
-        flex-direction: column;
-        gap: 1rem;
-    }
-
-    .faq-item {
-        background: var(--white);
-        border-radius: var(--radius-md);
-        box-shadow: var(--shadow-sm);
-        border: 1px solid rgba(8, 186, 156, 0.08);
-        overflow: hidden;
-        transition: box-shadow 0.2s ease;
-    }
-
-    .faq-item[open] {
-        box-shadow: var(--shadow-md);
-    }
-
-    .faq-question {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 1.25rem 1.5rem;
-        cursor: pointer;
-        font-weight: 600;
-        color: var(--text-color);
-        list-style: none;
-    }
-
-    .faq-question span {
-        flex: 1;
-        padding-right: 1.5rem;
-    }
-
-    .faq-question :global(.chevron) {
-        transition: transform 0.3s ease;
-        color: var(--primary-color);
-    }
-
-    .faq-question :global(.chevron.open) {
-        transform: rotate(180deg);
-    }
-
-    .faq-answer {
-        padding: 0 1.5rem 1.5rem;
-    }
-
-    .faq-answer p {
-        color: var(--text-light);
-        line-height: 1.75;
-        margin: 0;
-    }
-
-    @media (max-width: 900px) {
-        .decision-grid {
-            grid-template-columns: 1fr;
-        }
-    }
-
-    @media (max-width: 640px) {
-        .service-hero-actions,
-        .mid-cta-actions {
-            flex-direction: column;
-        }
-    }
-</style>

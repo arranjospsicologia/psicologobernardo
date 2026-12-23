@@ -343,7 +343,7 @@
 <Section variant="beige" id="onde-encontrar">
 	<div class="duas">
 		<h2>Onde <b>me encontrar</b></h2>
-		<dl class="onde">
+		<dl class="onde quadro">
 			<div>
 				<dt>Endereço</dt>
 				<dd>
@@ -742,8 +742,16 @@
 
 	.onde {
 		display: grid;
-		grid-template-columns: repeat(3, minmax(0, 1fr));
-		gap: 28px clamp(20px, 3vw, 48px);
+		grid-template-columns: 1.5fr 1fr 1.15fr;
+		padding-block: 26px;
+	}
+
+	.onde > div {
+		padding-inline: clamp(20px, 2vw, 30px);
+	}
+
+	.onde > div + div {
+		border-left: 1px solid var(--fio);
 	}
 
 	.onde dt {
@@ -893,7 +901,16 @@
 
 		.onde {
 			grid-template-columns: 1fr;
-			gap: 20px;
+			padding: 4px 22px;
+		}
+
+		.onde > div {
+			padding: 17px 0;
+		}
+
+		.onde > div + div {
+			border-top: 1px solid var(--fio);
+			border-left: 0;
 		}
 	}
 </style>

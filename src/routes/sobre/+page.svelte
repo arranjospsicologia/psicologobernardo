@@ -123,9 +123,9 @@
                 <strong>Abordagem Centrada na Pessoa</strong>. Atendo adultos em Jardim da Penha, em
                 frente à UFES, e online.
             </p>
-            <div class="fatinhos">
-                <span>{siteProfile.crp}</span>
-                <span>Na clínica desde 2016</span>
+            <div class="fatinhos fatinhos--numeros quadro">
+                <p>CRP <b>{siteProfile.crp.replace("CRP ", "")}</b></p>
+                <p>Na clínica desde <b>2016</b></p>
             </div>
         </div>
     </div>
@@ -148,19 +148,20 @@
         <h2>Minha <b>trajetória</b></h2>
         <div class="texto">
             <p>
-                Comecei na Física, como professor. Depois, quis me aprofundar nas questões que nos tornam
-                pessoas, e fui estudar Psicologia na UFES.
-            </p>
-            <p>
-                Atendi pela primeira vez em 2016, ainda como estudante, no serviço de atenção psicológica
-                aos alunos da universidade. Me formei em 2017. Desde 2018 atendo pela
+                Atendo como psicólogo em Vitória desde 2018, pela
                 <a href={siteProfile.externalLinks.arranjos} target="_blank" rel="noopener">Arranjos Psicologia</a>,
-                onde sou responsável técnico.
+                onde sou responsável técnico. Me formei pela UFES em 2017. Meu primeiro atendimento foi
+                em 2016, ainda como estudante, no serviço de atenção psicológica aos alunos da
+                universidade.
             </p>
             <p>
                 Foi na Abordagem Centrada na Pessoa, criada por Carl Rogers, que encontrei o meu jeito de
                 trabalhar. Sigo em formação continuada em clínica no
                 <a href="https://encontroacp.com.br" target="_blank" rel="noopener">EncontroACP</a>.
+            </p>
+            <p>
+                Antes da Psicologia, fui professor de Física. Mudei de caminho porque queria me aprofundar
+                nas questões que nos tornam pessoas.
             </p>
         </div>
     </div>

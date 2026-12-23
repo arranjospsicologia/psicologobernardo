@@ -70,7 +70,7 @@
     </div>
 
     <div>
-        <div class="fatos-lista">
+        <div class="fatos-lista quadro">
             {#each signals as signal}
                 <div>
                     <h3>{signal.title}</h3>

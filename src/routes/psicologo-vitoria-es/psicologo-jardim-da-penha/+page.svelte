@@ -114,10 +114,10 @@
                 </Button>
                 <Button href="/agendar/" variant="outline">Ver agenda online</Button>
             </div>
-            <div class="fatinhos">
-                <span>Jardim da Penha</span>
-                <span>Em frente à UFES</span>
-                <span>Madison Office Tower</span>
+            <div class="fatinhos quadro">
+                <p>Jardim da Penha</p>
+                <p>Em frente à UFES</p>
+                <p>Madison Office Tower</p>
             </div>
         </div>
     </div>

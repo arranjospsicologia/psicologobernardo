@@ -490,7 +490,41 @@ summary:hover .at,
 	}
 
 	.topo__foto--rosto img {
+		aspect-ratio: 1;
 		object-position: 50% 8%;
+	}
+
+	.topo__foto--base img {
+		object-position: 50% 100%;
+	}
+
+	/* Retrato de perto: a foto aparece inteira, com ombros e mãos */
+	.topo__foto--inteira img {
+		aspect-ratio: auto;
+		height: auto;
+	}
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+	.topo__foto--rosto img {
+		aspect-ratio: 6 / 5;
+	}
+
+	.topo__foto--inteira {
+		width: min(520px, 100% - 2 * var(--margem));
+		margin: 32px auto 0;
+		padding-bottom: 56px;
+	}
+
+	.topo__foto--inteira img {
+		aspect-ratio: auto;
+		border-radius: 16px;
+	}
+}
+
+@media (max-width: 600px) {
+	.topo__foto--base img {
+		aspect-ratio: 1;
 	}
 }
 

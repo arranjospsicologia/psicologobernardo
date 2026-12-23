@@ -121,7 +121,7 @@
             </p>
         </div>
     </div>
-    <div class="topo__foto topo__foto--rosto">
+    <div class="topo__foto topo__foto--rosto topo__foto--inteira">
         <Foto
             nome="retrato"
             larguras={[780, 1200, 1800]}

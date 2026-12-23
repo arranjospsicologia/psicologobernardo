@@ -7,7 +7,7 @@
         schemaIds,
         siteProfile,
     } from "$lib/data/siteProfile";
-    import { experienceNavItems } from "$lib/data/siteNavigation";
+    import { experienceNavItems, themeItems } from "$lib/data/siteNavigation";
 
     const jsonLd = {
         "@context": "https://schema.org",
@@ -97,10 +97,15 @@
     <div class="duas">
         <div class="section-header">
         <h2>Demandas mais <b>frequentes</b></h2>
-        <p>Cada página ajuda a entender o contexto e aponta para o cuidado mais adequado.</p>
+        <p>
+            Atendo todas elas em
+            <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a>, em Jardim da Penha
+            ou online, inclusive quando o assunto é um relacionamento. Se vocês quiserem vir juntos,
+            existe a <a href="/servicos/terapia-de-casal/">terapia de casal</a>.
+        </p>
     </div>
         <ul class="linhas">
-        {#each experienceNavItems as item}
+        {#each themeItems as item}
             <li>
                 <a href={item.href} class="linhas__link">
                     <h3><At texto={item.name} /></h3>

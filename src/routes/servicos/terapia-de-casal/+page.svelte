@@ -120,7 +120,7 @@
             </div>
         </div>
     </div>
-    <div class="topo__foto">
+    <div class="topo__foto topo__foto--base">
         <Foto
             nome="casal"
             larguras={[780, 1200]}

@@ -53,16 +53,16 @@ export const primaryServiceItems = serviceNavItems.slice(0, 3);
 
 export const experienceNavItems: NavigationItem[] = [
     {
-        name: "Relacionamentos",
-        href: "/experiencia/relacionamento/",
-        description:
-            "Para brigas que sempre voltam, ciúme, o fim de uma relação ou a dúvida entre ficar e sair.",
-    },
-    {
         name: "Ansiedade",
         href: "/experiencia/ansiedade/",
         description:
             "Quando a ansiedade ocupa espaço demais e começa a afetar rotina, corpo e relações.",
+    },
+    {
+        name: "Relacionamentos",
+        href: "/experiencia/relacionamento/",
+        description:
+            "Para brigas que sempre voltam, ciúme, o fim de uma relação ou a dúvida entre ficar e sair.",
     },
     {
         name: "Depressão",

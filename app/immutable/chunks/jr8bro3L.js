@@ -1,0 +1,1 @@
+import{o as c,q as s,m as l,E as _,B as i}from"./DComLn-0.js";function p(n,a,o){c&&s();var r=new i(n);l(()=>{var e=a()??null;r.ensure(e,e&&(t=>o(t,e)))},_)}const u=Object.freeze(Object.defineProperty({__proto__:null},Symbol.toStringTag,{value:"Module"}));export{u as _,p as c};

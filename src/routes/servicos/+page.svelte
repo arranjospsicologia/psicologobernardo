@@ -93,7 +93,6 @@
     <div class="duas">
         <div class="section-header">
         <h2>Serviços <b>principais</b></h2>
-        <p>Hierarquia clara para facilitar a escolha e fortalecer as páginas comerciais certas.</p>
     </div>
         <ul class="linhas">
         {#each primaryServiceItems as item}
@@ -112,7 +111,6 @@
     <div class="duas">
         <div class="section-header">
         <h2>Outros <b>atendimentos</b></h2>
-        <p>Serviços específicos, sem competir com a psicoterapia individual como eixo principal.</p>
     </div>
         <ul class="linhas">
         {#each serviceNavItems.slice(3) as item}

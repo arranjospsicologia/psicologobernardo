@@ -148,20 +148,23 @@
         <h2>Minha <b>trajetória</b></h2>
         <div class="texto">
             <p>
-                Atendo como psicólogo em Vitória desde 2018, pela
+                Sou psicólogo clínico em Vitória. Atendo desde 2016 e sou responsável técnico na
                 <a href={siteProfile.externalLinks.arranjos} target="_blank" rel="noopener">Arranjos Psicologia</a>,
-                onde sou responsável técnico. Me formei pela UFES em 2017. Meu primeiro atendimento foi
-                em 2016, ainda como estudante, no serviço de atenção psicológica aos alunos da
-                universidade.
+                em Jardim da Penha, desde 2018. Trabalho com a Abordagem Centrada na Pessoa, de Carl
+                Rogers, e hoje também coordeno eventos de aprendizado para psicólogos da abordagem.
             </p>
             <p>
-                Foi na Abordagem Centrada na Pessoa, criada por Carl Rogers, que encontrei o meu jeito de
-                trabalhar. Sigo em formação continuada em clínica no
-                <a href="https://encontroacp.com.br" target="_blank" rel="noopener">EncontroACP</a>.
+                Me considero uma pessoa de muitos interesses. Sinto que, quando preciso, descubro
+                maneiras de facilitar a minha vida, sem receio de aprender sobre assuntos complexos.
+                Acabo ocupando mais tempo do que devia automatizando tarefas. E não me apego ao que já
+                fiz: acho que me divirto planejando algo e começando de novo.
             </p>
             <p>
-                Antes da Psicologia, fui professor de Física. Mudei de caminho porque queria me aprofundar
-                nas questões que nos tornam pessoas.
+                Acredito que o medo é uma das coisas que nos impedem de aprender e de olhar para os
+                desafios. A psicoterapia é, para mim, um espaço onde podemos olhar para eles sem medo e
+                nos abrir para mudanças. Na minha abordagem, há um princípio chamado congruência: aquilo
+                que você sente do lado de dentro é o que deve aparecer do lado de fora. É porque sou
+                aberto assim na minha vida que posso ser também na terapia.
             </p>
         </div>
     </div>

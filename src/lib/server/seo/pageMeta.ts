@@ -40,7 +40,7 @@ export const NOINDEX_ROUTES: readonly string[] = [
 // Ex.: `terapia-de-casal` (com "de"), não `terapia-casal`.
 export const STATIC_PAGE_LASTMOD: Record<string, string> = {
     "/": "2026-12-23",
-    "/sobre": "2026-12-23",
+    "/sobre": "2026-12-26",
     "/contato": "2026-12-23",
     "/agendar": "2026-12-23",
 

@@ -35,7 +35,6 @@ faq:
 references:
   - "Rogers, C. R. (1957). The necessary and sufficient conditions of therapeutic personality change. Journal of Consulting Psychology, 21(2), 95-103."
   - "Almeida, L. R. (2009). Consideração positiva incondicional no sistema teórico de Carl Rogers. Temas em Psicologia, 17(1), 177-190."
-  - "Neff, K. D. (2023). Self-compassion: Theory, method, research, and intervention. Annual Review of Psychology, 74, 193-218."
   - "American Psychological Association. (n.d.). Unconditional positive regard. APA Dictionary of Psychology. https://dictionary.apa.org/unconditional-positive-regard"
 legacySlug: "aceitacao-incondicional"
 ---

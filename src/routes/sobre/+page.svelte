@@ -84,15 +84,19 @@
         { what: "Grupo de Aprofundamento Teórico, como facilitador", where: "Arranjos Psicologia" },
     ];
 
-    const history = [
+    const experience = [
         { when: "2018 até hoje", what: "Psicoterapeuta e responsável técnico", where: "Arranjos Psicologia" },
+        { when: "2025 até hoje", what: "Facilitação do Desafios da Profissão, encontro mensal de psicólogos", where: "Arranjos Psicologia" },
+        { when: "2016 a 2017", what: "Coordenação de grupo e atendimento clínico", where: "Serviço de Atenção Psicológica ao Graduando, UFES" },
+    ];
+
+    const education = [
         { when: "2023 até hoje", what: "Formação continuada em clínica na ACP", where: "EncontroACP" },
         { when: "2022", what: "Formação em prática da psicologia clínica na ACP", where: "EncontroACP" },
         { when: "2021", what: "Formação na ACP", where: "EncontroACP" },
         { when: "2017 a 2018", what: "Formação em psicologia clínica na ACP (interrompida)", where: "Areté" },
         { when: "2017", what: "Graduação em Psicologia", where: "Universidade Federal do Espírito Santo (UFES)" },
         { when: "2017", what: "Curso de introdução à ludoterapia", where: "Areté" },
-        { when: "2016 a 2017", what: "Coordenação de grupo e atendimento clínico", where: "Serviço de Atenção Psicológica ao Graduando, UFES" },
         { when: "2016 a 2017", what: "Estágios em clínica humanista e clínica psicanalítica", where: "Núcleo de Psicologia Aplicada, UFES" },
         { when: "2016", what: "Extensão: habilidades psicológicas em atletas e prática esportiva entre estudantes", where: "UFES" },
         { when: "2015", what: "Formação em terapia por contingências de reforçamento", where: "Instituto Interage" },
@@ -246,22 +250,25 @@
     </div>
 </Section>
 
-<!-- Formação e experiência -->
+<!-- Experiência e formação -->
 <Section variant="white" id="formacao">
     <div class="duas">
-        <h2>Formação <b>e experiência</b></h2>
+        <h2>Experiência <b>e formação</b></h2>
         <div class="texto">
-            <dl class="history">
-                {#each history as item}
-                    <div>
-                        <dt>{item.when}</dt>
-                        <dd>
-                            <strong>{item.what}</strong>
-                            <span>{item.where}</span>
-                        </dd>
-                    </div>
-                {/each}
-            </dl>
+            {#each [{ title: "Experiência", items: experience }, { title: "Formação", items: education }] as part}
+                <h3 class="history-title">{part.title}</h3>
+                <dl class="history">
+                    {#each part.items as item}
+                        <div>
+                            <dt>{item.when}</dt>
+                            <dd>
+                                <strong>{item.what}</strong>
+                                <span>{item.where}</span>
+                            </dd>
+                        </div>
+                    {/each}
+                </dl>
+            {/each}
             <p class="registro">
                 {siteProfile.fullName}, {siteProfile.crp}. Trabalho sob o Código de Ética do psicólogo, com
                 sigilo e respeito à sua autonomia. Quando outro cuidado for necessário, converso com você
@@ -368,6 +375,14 @@
         gap: 2px 24px;
         padding-block: 1.1rem;
         border-top: 1px solid var(--fio);
+    }
+
+    .history-title {
+        margin-bottom: 1rem;
+    }
+
+    .history + .history-title {
+        margin-top: 2.6rem;
     }
 
     .registro {

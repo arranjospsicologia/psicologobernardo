@@ -12,7 +12,7 @@ image: "/images/blog/terapia-sem-respostas-prontas.webp"
 published: true
 altText: "Ilustração abstrata de formas orgânicas em turquesa e bege sugerindo diálogo e conexão terapêutica"
 schemaType: "Article"
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Psicoterapia"
   - "Escuta"
@@ -30,7 +30,7 @@ faq:
   - question: "Quanto tempo até eu ter respostas?"
     answer: "Depende. Algumas pessoas têm clareza em poucas sessões. Outras levam meses para acessar emoções mais profundas. O tempo da terapia é o seu tempo."
   - question: "E se eu quiser conselho mesmo assim?"
-    answer: "Você pode pedir. Mas o terapeuta provavelmente vai te perguntar: 'O que você acha que deveria fazer?' — porque, no fundo, você já sabe."
+    answer: "Você pode pedir. Eu digo com franqueza o que percebo, e a decisão continua sendo sua."
 references:
   - "Rogers, C. R. (1957). The necessary and sufficient conditions of therapeutic personality change. Journal of Consulting Psychology, 21(2), 95-103."
   - "Rogers, C. R. (1997). Tornar-se pessoa (M. J. C. Ferreira, Trad.). Martins Fontes. (Obra original publicada em 1961)"

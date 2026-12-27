@@ -66,10 +66,7 @@
             <h1><b>Contato</b></h1>
             <p>
                 Oi! Que bom que você está considerando falar comigo.
-                Se fizer sentido, me manda uma mensagem — posso te responder
-                com calma, entender o que você está buscando e dizer como
-                posso ajudar
-                (ou encaminhar, quando for o melhor caminho).
+                Se fizer sentido, me manda uma mensagem pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão.
             </p>
             <div class="botoes">
                 <Button

@@ -12,7 +12,7 @@ image: "/images/blog/vida-dando-certo-piorando-por-dentro.webp"
 published: true
 altText: "Ilustração abstrata de uma figura humana cercada por conquistas externas (símbolos de sucesso) mas com o interior vazio e fragmentado"
 schemaType: "Article"
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Saúde Mental"
   - "Vazio Existencial"
@@ -189,7 +189,7 @@ Se você se identificou com esse texto, talvez seja hora de criar um espaço par
 </p>
 
 <p>
-Ofereço atendimento individual, presencial em Jardim da Penha (Vitória/ES) e online para todo o Brasil - com flexibilidade de horários para quem tem agenda cheia.
+Ofereço atendimento individual, presencial em Jardim da Penha (Vitória/ES) e online para todo o Brasil, das 13h30 às 21h, no horário de Brasília.
 </p>
 
 <p>

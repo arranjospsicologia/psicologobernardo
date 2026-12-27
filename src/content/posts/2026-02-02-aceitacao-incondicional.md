@@ -13,7 +13,7 @@ image: "/images/blog/aceitacao-incondicional.webp"
 published: true
 altText: "Ilustração abstrata minimalista de uma silhueta humana se abraçando, em tons turquesa e bege, representando autoaceitação"
 schemaType: "Article"
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Abordagem Centrada na Pessoa"
   - "Carl Rogers"
@@ -143,31 +143,6 @@ E quando você vive essa experiência repetidas vezes - de ser ouvido, acolhido,
 
 <p>
 Se você está em Vitória ou Jardim da Penha e busca um espaço de escuta assim, a <a href="/experiencia/autoestima/">terapia focada em autoestima</a> pode ser um caminho.
-</p>
-</section>
-
-<section class="box">
-<h3>Exercícios de autocompaixão: um caminho possível</h3>
-
-<p>A autoaceitação não é um interruptor que você liga. É uma prática. <a href="https://self-compassion.org/the-research/" target="_blank" rel="noopener">Pesquisas sobre autocompaixão</a> mostram que tratar a si mesmo com gentileza - como trataríamos um amigo querido - está associado a menor ansiedade, maior resiliência e bem-estar. Algumas direções que podem ajudar:</p>
-
-<h4>1. Perceba a voz crítica (sem brigar com ela)</h4>
-<p>
-O primeiro passo é notar quando você está sendo duro consigo mesmo. Perceba a frase que aparece na mente: <em>"Sou um idiota"</em>, <em>"Nunca faço nada certo"</em>, <em>"Todo mundo é melhor que eu"</em>.
-</p>
-<p>Não tente expulsar essa voz. Apenas perceba que ela está ali. Às vezes, só isso já tira um pouco do poder dela.</p>
-
-<h4>2. Pergunte-se: o que eu diria a um amigo?</h4>
-<p>Se alguém que você ama cometesse o mesmo erro, você diria as mesmas coisas que diz para si? Provavelmente não. Experimente falar consigo como falaria com alguém que você respeita.</p>
-
-<h4>3. Acolha a parte de você que sofre</h4>
-<p>
-Em vez de criticar sua ansiedade, seu medo, sua tristeza, pergunte: <em>O que essa parte de mim está precisando?</em> Às vezes, o que mais precisa de aceitação é justamente aquilo que você mais rejeita.
-</p>
-
-<h4>4. Busque experiências de aceitação</h4>
-<p>
-Cerque-se de pessoas que te acolhem. Busque espaços onde você não precisa performar. A terapia pode ser um desses lugares - mas não é o único. Amigos genuínos, grupos de apoio, comunidades que te acolhem. A aceitação se aprende na relação.
 </p>
 </section>
 

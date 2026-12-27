@@ -21,7 +21,7 @@
 <section class="topo">
     <div class="container topo__texto">
         <h1>Política de <b>Privacidade</b></h1>
-        <p>Última atualização: 22 de dezembro de 2026</p>
+        <p>Última atualização: 27 de dezembro de 2026</p>
     </div>
 </section>
 
@@ -123,8 +123,7 @@
             <h2>3. Dados Coletados</h2>
             <h3>3.1. Dados fornecidos voluntariamente</h3>
             <p>
-                Ao entrar em contato através dos formulários do site, WhatsApp
-                ou e-mail, podemos coletar:
+                Ao entrar em contato por WhatsApp ou e-mail, podemos coletar:
             </p>
             <ul>
                 <li>Nome completo</li>
@@ -161,6 +160,13 @@
                     >
                     e a <strong>Resolução CFP nº 01/2009</strong>.
                 </p>
+                <p>
+                    O uso de inteligência artificial na organização dos registros é uma
+                    decisão de cada cliente. Sem o seu consentimento, seus registros são
+                    feitos sem IA. O
+                    <a href="https://arranjospsicologia.com.br/ia-nos-registros" target="_blank" rel="noopener">termo sobre IA nos registros</a>
+                    explica o que é usado e quais empresas recebem esses dados.
+                </p>
             </div>
         </section>
 
@@ -192,8 +198,7 @@
             </p>
             <ul>
                 <li>
-                    <strong>Consentimento:</strong> ao utilizar os formulários de
-                    contato ou comunicar-se por e-mail/WhatsApp
+                    <strong>Consentimento:</strong> ao entrar em contato por WhatsApp ou e-mail
                 </li>
                 <li>
                     <strong>Execução de contrato:</strong> para prestação de serviços
@@ -216,6 +221,10 @@
             <ul>
                 <li>Quando exigido por lei ou ordem judicial</li>
                 <li>Para proteção de direitos, propriedade ou segurança</li>
+                <li>
+                    Uso de inteligência artificial nos registros, somente com o
+                    consentimento do cliente, como descrito na seção 3.3
+                </li>
                 <li>
                     Dados de navegação agregados e anonimizados processados pelo Google
                     Analytics, como descrito na seção 3.2

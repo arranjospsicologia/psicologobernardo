@@ -10,7 +10,7 @@ image: "/images/blog/tendencia-atualizante-tornar-se-pessoa.webp"
 published: true
 altText: "Pequena planta estilizada em turquesa crescendo em direção a uma luz amarela suave a partir de um vaso bege levemente inclinado, representando a tendência atualizante e o movimento de tornar-se pessoa em Carl Rogers."
 schemaType: "Article"
-lastReviewed: "2026-05-31"
+lastReviewed: "2026-12-27"
 tags:
   - "Abordagem Centrada na Pessoa"
   - "Carl Rogers"
@@ -42,7 +42,7 @@ summaryAnswer: >
 ---
 
 <p class="lead">
-    Há uma planta que cresce na varanda do meu consultório. Por meses ela ficou num vaso mal posicionado, onde a luz batia mais de um lado do que do outro. Em vez de desistir, cresceu torta. Mandou os galhos na direção da luz que existia, mesmo que isso exigisse uma forma esquisita de se esticar. Quando finalmente girei o vaso, em poucas semanas ela começou a corrigir o próprio rumo. Ninguém ensinou a essa planta o que era luz, e ninguém precisou.
+    Há uma planta que cresce na varanda da minha casa. Por meses ela ficou num vaso mal posicionado, onde a luz batia mais de um lado do que do outro. Em vez de desistir, cresceu torta. Mandou os galhos na direção da luz que existia, mesmo que isso exigisse uma forma esquisita de se esticar. Quando finalmente girei o vaso, em poucas semanas ela começou a corrigir o próprio rumo. Ninguém ensinou a essa planta o que era luz, e ninguém precisou.
 </p>
 
 <p>

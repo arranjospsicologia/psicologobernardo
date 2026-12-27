@@ -55,7 +55,7 @@
                 serviceType: "Terapia de Casal",
                 name: "Terapia de casal em Vitória",
                 description:
-                    "Atendimento para casais em Vitória ES e online, com foco em diálogo, conflitos recorrentes e reconstrução de vínculo.",
+                    "Atendimento para casais em Vitória ES e online, com foco em diálogo, conflitos recorrentes e decisões importantes.",
                 provider: {
                     "@id": schemaIds.organization,
                 },
@@ -239,7 +239,7 @@
                 <strong>Identificar padrões</strong> — dinâmicas de comportamento que se repetem e geram impasse
             </li>
             <li>
-                <strong>Reconstruir a conexão</strong> — restabelecer o vínculo emocional e a confiança
+                <strong>Entender o momento de vocês</strong> — o que ainda aproxima e o que cada um quer
             </li>
         </ul>
 
@@ -248,8 +248,7 @@
             Em alguns cenários, pode ser importante considerar também acompanhamento individual, seja
             porque uma das pessoas está muito sobrecarregada emocionalmente, seja porque parte da questão
             ultrapassa a relação em si. Nesses casos, a
-            <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a> pode entrar como
-            apoio complementar indispensável.
+            <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a> pode ajudar.
         </p>
 
         <h2>Atendimento em Vitória e online</h2>

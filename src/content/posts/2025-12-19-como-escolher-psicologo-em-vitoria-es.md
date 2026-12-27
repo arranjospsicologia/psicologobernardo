@@ -11,7 +11,7 @@ publishedOrder: 3
 readTime: "7 min de leitura"
 image: "/images/blog/como-escolher-psicologo-vitoria.png"
 published: true
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Psicólogo Vitória"
   - "Jardim da Penha"
@@ -68,7 +68,7 @@ e o
 
 <div class="note" role="note">
 <p>
-<strong>Dica:</strong> desconfie de termos vagos como “terapeuta”, “coach” ou “analista” quando não há vínculo claro com CRP.
+<strong>Dica:</strong> desconfie de termos vagos como “terapeuta” ou “coach” quando não há vínculo claro com CRP.
 Verificar o registro é um cuidado básico e ajuda a garantir compromisso com ética e responsabilidade profissional.
 </p>
 </div>
@@ -87,10 +87,7 @@ como cada uma funciona e perceber o que faz sentido para você.
 <li>Você prefere mais estrutura ou mais espaço para falar livremente?</li>
 </ul>
 
-<p>
-Uma fonte neutra e acessível para conhecer as principais abordagens é o guia da
-<a href="https://vittude.com/blog/quais-principais-abordagens-da-psicologia/" target="_blank" rel="noopener noreferrer">Vittude sobre abordagens da Psicologia</a>.
-</p>
+
 
 <p>
 Se você busca uma terapia menos tecnicista, pode se interessar pela <strong>Abordagem Centrada na Pessoa (ACP)</strong>,

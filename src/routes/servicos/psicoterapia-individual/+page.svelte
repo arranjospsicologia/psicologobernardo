@@ -18,7 +18,7 @@
     const faqItems = [
         {
             question: "Como funciona a psicoterapia individual?",
-            answer: "As sessões acontecem uma vez por semana e duram cerca de 60 minutos. Você traz o que estiver vivo para você naquele dia, e é a partir disso que conversamos. Não há um roteiro definido antes.",
+            answer: "As sessões costumam ser semanais, mas também podemos combinar outra frequência juntos. Duram cerca de 60 minutos. Você traz o que estiver vivo para você naquele dia, e é a partir disso que conversamos. Não há um roteiro definido antes.",
         },
         {
             question: "O que esperar da primeira sessão?",

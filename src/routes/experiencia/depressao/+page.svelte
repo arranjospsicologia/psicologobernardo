@@ -146,7 +146,7 @@
 <Section variant="white">
     <article class="conversa">
         <div class="answer-box">
-            <p>Se você busca um psicólogo para depressão em Vitória, o atendimento acontece em consultório em Jardim da Penha, presencial, e também online. A Abordagem Centrada na Pessoa oferece um espaço de escuta genuína — sem julgamentos, sem pressa. A tristeza persistente merece atenção, e o primeiro passo é uma sessão para nos conhecermos.</p>
+            <p>Se você busca um psicólogo para depressão em Vitória, o atendimento acontece em consultório em Jardim da Penha, presencial, e também online. A Abordagem Centrada na Pessoa oferece um espaço de escuta genuína — sem julgamentos, sem pressa. A tristeza persistente merece atenção. Basta me escrever pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão.</p>
         </div>
         <h2>Você está passando por um momento difícil?</h2>
         <p>
@@ -196,6 +196,13 @@
                 <strong>Falta de esperança</strong> — sentir que nada vai melhorar
             </li>
         </ul>
+        <div class="aviso">
+            <p>
+                Se você está pensando em morrer ou em se machucar, ligue agora para o
+                <strong>CVV, <a href="tel:188">188</a></strong>, gratuito e 24 horas. Em emergência,
+                ligue para o <strong>SAMU, <a href="tel:192">192</a></strong>.
+            </p>
+        </div>
 
         <h2>Como a psicoterapia pode ajudar?</h2>
         <p>

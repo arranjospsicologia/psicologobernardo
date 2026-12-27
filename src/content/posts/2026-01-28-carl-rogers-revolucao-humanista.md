@@ -11,7 +11,7 @@ readTime: "7 min de leitura"
 image: "/images/blog/carl-rogers-revolucao-humanista.webp"
 published: true
 altText: "Ilustração abstrata sugerindo um florescimento"
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Abordagem Centrada na Pessoa"
   - "Carl Rogers"
@@ -44,7 +44,7 @@ Americano, criado em uma família rígida e religiosa, Rogers encontrou na psico
 </p>
 
 <p>
-Ele não queria apenas "consertar" problemas. Ele queria entender como as pessoas crescem. E descobriu que o crescimento não vem de fora para dentro, impostos por conselhos ou medicações, mas de dentro para fora, quando somos verdadeiramente ouvidos e aceitos.
+Ele não queria apenas "consertar" problemas. Ele queria entender como as pessoas crescem. E descobriu que o crescimento não é imposto de fora para dentro, por conselhos, mas vem de dentro para fora, quando somos verdadeiramente ouvidos e aceitos.
 </p>
 </section>
 
@@ -122,7 +122,7 @@ Se você sente que perdeu a conexão consigo mesmo ou que está vivendo apenas p
 </p>
 
 <p>
-No meu consultório em Jardim da Penha, em Vitória (ES), meu trabalho é oferecer essas condições que Rogers descreveu: empatia, aceitação e autenticidade. Para que você possa, finalmente, ser quem você é.
+No meu consultório em Jardim da Penha, em Vitória (ES), meu trabalho é oferecer essas condições que Rogers descreveu: empatia, aceitação e autenticidade. Para que você possa ser quem você é.
 </p>
 
 <p>

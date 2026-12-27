@@ -12,7 +12,7 @@ readTime: "9 min de leitura"
 image: "/images/blog/seis-condicoes-carl-rogers.webp"
 published: true
 altText: "Ilustração abstrata de formas orgânicas em turquesa e bege, representando conexão e harmonia na relação terapêutica"
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Abordagem Centrada na Pessoa"
   - "Carl Rogers"
@@ -145,7 +145,7 @@ Isso não é falha sua nem do terapeuta. É reconhecer que a terapia depende de 
 </ul>
 
 <p>
-Essas não são perguntas técnicas. São percepções do corpo, da intuição. Se algo não encaixa, é legítimo buscar outro profissional. A relação terapêutica é, em si, o instrumento da cura.
+Essas não são perguntas técnicas. São percepções do corpo, da intuição. Se algo não encaixa, é legítimo buscar outro profissional. A relação terapêutica é parte central do trabalho.
 </p>
 </section>
 
@@ -157,7 +157,7 @@ Se você se identificou com esse texto e busca um espaço de escuta onde possa s
 </p>
 
 <p>
-No meu consultório em Jardim da Penha, em Vitória (ES), ofereço exatamente essas condições que Rogers descreveu: empatia, aceitação e autenticidade. Para que você possa, finalmente, ser quem você é.
+No meu consultório em Jardim da Penha, em Vitória (ES), procuro oferecer essas condições que Rogers descreveu: empatia, aceitação e autenticidade. Para que você possa ser quem você é.
 </p>
 
 <p>

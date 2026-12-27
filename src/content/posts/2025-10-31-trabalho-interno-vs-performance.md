@@ -10,7 +10,7 @@ publishedOrder: 1
 readTime: "12 min de leitura"
 image: "/images/blog/trabalho-interno-vs-performance.webp"
 published: true
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "psicoterapia"
   - "acp"
@@ -65,13 +65,13 @@ legacySlug: "trabalho-interno-vs-performance"
 
 <p>É importante saber que nem toda sessão vai ter um "momento revelador". Às vezes, o trabalho é mais sutil: nomear uma sensação que você nem sabia que estava sentindo, perceber um padrão que antes passava despercebido, ou simplesmente ter um espaço seguro pra respirar.</p>
 
-<p>Mas se essa sensação de estagnação for constante, é importante falar sobre isso na terapia. Porque talvez seja hora de revisar os objetivos, ou de entender melhor o que você espera desse processo. Transparência é fundamental.</p>
+<p>Mas se essa sensação de estagnação for constante, é importante falar sobre isso na terapia. Porque talvez seja hora de conversar sobre os nossos objetivos, ou de entender melhor o que você espera desse processo. Transparência é fundamental.</p>
 
 <h2>A ACP e a questão dos critérios</h2>
 
 <p>Na Abordagem Centrada na Pessoa, não existe um roteiro pronto de "o que você deve alcançar". O que a gente faz é trabalhar com <strong>seus critérios</strong> de vida digna. O que é importante pra você? O que você quer mudar? O que você quer preservar?</p>
 
-<p>Decidimos juntos o que vale a pena observar. E revisamos isso sempre que necessário. Porque você muda. Suas prioridades mudam. E a terapia precisa acompanhar isso, não engessar você num plano que já não faz sentido.</p>
+<p>Eu acompanho o que você traz em cada sessão. Você pode trazer, inclusive, uma conversa sobre os nossos objetivos. Porque você muda. Suas prioridades mudam. E a terapia precisa acompanhar isso, não engessar você num plano que já não faz sentido.</p>
 
 <p>Isso não significa que é "vale tudo" ou que não há responsabilidade. Significa que a responsabilidade é <em>nossa</em>: minha, de oferecer um processo ético e transparente; sua, de estar presente e honesto no que sente e precisa.</p>
 

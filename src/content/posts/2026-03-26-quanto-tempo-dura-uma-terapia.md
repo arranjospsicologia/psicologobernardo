@@ -12,7 +12,7 @@ image: "/images/blog/quanto-tempo-dura-uma-terapia.webp"
 published: true
 altText: "Uma espiral orgânica em evolução em tons de turquesa e bege, representando a continuidade e o tempo singular do processo terapêutico."
 schemaType: "Article"
-lastReviewed: "2026-03-26"
+lastReviewed: "2026-12-27"
 tags:
   - "Psicoterapia"
   - "Duração da Terapia"
@@ -125,7 +125,7 @@ Se a sua pergunta sobre duração vem acompanhada de dúvida prática sobre onde
 
 <section class="note">
 <h3>Quando buscar ajuda profissional</h3>
-<p>Se a preocupação com duração, frequência ou ritmo está dificultando a decisão de começar ou continuar está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
+<p>Se a preocupação com duração, frequência ou ritmo está dificultando a decisão de começar ou continuar, e isso está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
 </section>
 
 <section class="note">
@@ -137,7 +137,7 @@ Se a sua pergunta sobre duração vem acompanhada de dúvida prática sobre onde
 <h2>Quer entender qual ritmo faz sentido para o seu processo?</h2>
 
 <p>
-Se a sua dúvida hoje é menos teórica e mais prática, podemos começar por uma conversa simples. Você me conta o que está vivendo, e eu explico como costumo organizar frequência, formato e expectativa de acompanhamento.
+Basta me escrever pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão.
 </p>
 
 <p>

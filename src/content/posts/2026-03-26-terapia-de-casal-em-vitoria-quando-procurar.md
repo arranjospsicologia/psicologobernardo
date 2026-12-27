@@ -13,7 +13,7 @@ image: "/images/blog/terapia-de-casal-em-vitoria-quando-procurar.webp"
 published: true
 altText: "Duas formas orgânicas distintas em turquesa e coral conectadas por uma ponte de luz e linhas fluidas, representando a comunicação e reconexão na terapia de casal em Vitória."
 schemaType: "Article"
-lastReviewed: "2026-03-26"
+lastReviewed: "2026-12-27"
 tags:
   - "Terapia de Casal"
   - "Relacionamentos"
@@ -25,7 +25,7 @@ faq:
   - question: "Terapia de casal só serve quando a relação está por um fio?"
     answer: "Não. Ela também pode ser útil antes disso, quando o casal percebe distância, dificuldade de comunicação, conflitos recorrentes ou perda de intimidade, mesmo sem uma crise aguda."
   - question: "Precisamos ir sempre juntos?"
-    answer: "Em geral, a terapia de casal acontece com os dois presentes, porque o foco é o vínculo. Em alguns contextos podem existir sessões pontuais diferentes, mas isso depende do enquadre combinado no processo."
+    answer: "Procuro encontrar sempre o casal junto e evito conversar com cada um isoladamente. Se só um aparece e o outro está de acordo, não há problema em escutar."
   - question: "E se só um quiser procurar ajuda?"
     answer: "Ainda pode fazer sentido começar psicoterapia individualmente. Isso ajuda a entender o que está acontecendo na relação, seus limites, suas possibilidades e a forma como você tem vivido esse vínculo."
   - question: "Faz diferença procurar terapia de casal em Vitória, presencialmente?"
@@ -42,7 +42,7 @@ Muitos casais demoram para buscar ajuda porque imaginam que terapia de casal só
 </p>
 
 <p>
-<strong>A hora de procurar terapia de casal costuma ser quando o diálogo deixa de produzir encontro. A <a href="https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response" target="_blank" rel="noopener">OMS</a> reconhece que a qualidade dos relacionamentos interpessoais é um dos determinantes centrais da saúde mental e passa a gerar repetição, silêncio, desgaste ou ressentimento.</strong> Não é preciso esperar uma traição, uma separação iminente ou uma crise explosiva. Quanto antes o casal consegue olhar para o padrão da relação, maior a chance de interromper o acúmulo e reconstruir a conversa.
+<strong>A hora de procurar terapia de casal costuma ser quando o diálogo deixa de produzir encontro e passa a gerar repetição, silêncio, desgaste ou ressentimento.</strong> Não é preciso esperar uma traição, uma separação iminente ou uma crise explosiva. Quanto antes o casal consegue olhar para o padrão da relação, maior a chance de interromper o acúmulo e reconstruir a conversa.
 </p>
 
 <section>
@@ -145,7 +145,7 @@ Não existe garantia de resultado rápido, mas existe uma diferença importante 
 
 <section class="note">
 <h3>Quando buscar ajuda profissional</h3>
-<p>Se o diálogo deixou de funcionar, os mesmos conflitos se repetem ou a relação ficou burocrática está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
+<p>Se o diálogo deixou de funcionar, os mesmos conflitos se repetem ou a relação ficou burocrática, e isso está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
 </section>
 
 <section class="note">

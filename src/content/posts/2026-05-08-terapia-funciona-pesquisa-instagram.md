@@ -10,7 +10,7 @@ image: "/images/blog/terapia-funciona-pesquisa-instagram.webp"
 published: true
 altText: "Silhueta humana estilizada entre padrões geométricos rígidos que se dissolvem e linhas orgânicas turquesa de conexão entre figuras, representando o contraste entre psicologia de redes sociais e o encontro terapêutico real"
 schemaType: "Article"
-lastReviewed: "2026-05-08"
+lastReviewed: "2026-12-27"
 tags:
   - "Psicoterapia"
   - "Carl Rogers"
@@ -145,14 +145,6 @@ A IA não lê pesquisa acadêmica com senso crítico. Ela reproduz o que encontr
 Faça um teste: pergunte a uma IA algo profundo sobre psicologia. Depois, na mesma conversa, peça que ela verifique na literatura acadêmica se a resposta anterior se sustentaria numa banca. A diferença costuma ser reveladora.
 
 Isso não é para demonizar tecnologia. É para lembrar que, em saúde mental, <a href="/saude-mental/contradicoes-ideologicas-capitalismo-ia/">a facilidade de acesso à informação nem sempre corresponde à qualidade do que se acessa</a>.
-
-## Você precisa de um psicólogo?
-
-Se quiser trabalhar duas vezes mais para ter menos resultado: talvez não.
-
-Ninguém precisa de um arquiteto se quiser gastar mais dinheiro para fazer um trabalho pior em mais tempo. <a href="/saude-mental/vida-acelerou-demais/">Ninguém precisa de um profissional se quiser continuar no mesmo lugar</a>.
-
-Mas se você reconhece que existe um saber construído ao longo de décadas, sustentado por pesquisa, refinado pela prática clínica, e que esse saber pode oferecer um espaço onde ser mais honesto consigo mesmo, talvez a pergunta não seja "preciso de terapia?" e sim: o que eu posso estar perdendo sem ela?
 
 <section class="note">
 <h3>Para quem este conteúdo serve</h3>

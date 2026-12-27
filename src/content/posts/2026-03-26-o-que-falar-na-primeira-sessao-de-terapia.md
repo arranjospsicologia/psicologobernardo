@@ -12,7 +12,7 @@ image: "/images/blog/o-que-falar-na-primeira-sessao-de-terapia.webp"
 published: true
 altText: "Uma forma aberta e acolhedora em turquesa com detalhes em amarelo suave, representando a abertura e o início do vínculo na primeira sessão de terapia em Vitória."
 schemaType: "Article"
-lastReviewed: "2026-12-22"
+lastReviewed: "2026-12-27"
 tags:
   - "Psicoterapia"
   - "Primeira Sessão"
@@ -206,7 +206,7 @@ Quando a primeira sessão cabe na rotina real, fica mais fácil sustentar o proc
 </p>
 
 <p>
-Se a sua busca já está mais madura e a questão é entender se faz sentido começar de fato, o principal caminho comercial do site continua sendo a <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a>. A primeira sessão não precisa resolver tudo; ela precisa só abrir um espaço real para começar.
+Se você está pensando em começar, veja como funciona a <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a>. A primeira sessão não precisa resolver tudo; ela precisa só abrir um espaço real para começar.
 </p>
 </section>
 
@@ -218,7 +218,7 @@ Se a sua busca já está mais madura e a questão é entender se faz sentido com
 
 <section class="note">
 <h3>Quando buscar ajuda profissional</h3>
-<p>Se a ansiedade ou o medo de "não saber o que dizer" está adiando o início do processo está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
+<p>Se a ansiedade ou o medo de "não saber o que dizer" está adiando o início do processo, e isso está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
 </section>
 
 <section class="note">

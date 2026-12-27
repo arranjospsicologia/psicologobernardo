@@ -12,7 +12,7 @@ image: "/images/blog/terapia-presencial-ou-online-como-escolher.webp"
 published: true
 altText: "Duas composições abstratas espelhadas em tons de turquesa e bege, representando a escolha entre as modalidades presencial e online de psicoterapia em Vitória."
 schemaType: "Article"
-lastReviewed: "2026-12-22"
+lastReviewed: "2026-12-27"
 tags:
   - "Psicoterapia"
   - "Terapia Online"
@@ -207,7 +207,7 @@ Se ainda estiver em dúvida, você não precisa decidir tudo sozinho antes de co
 
 <section class="note">
 <h3>Quando buscar ajuda profissional</h3>
-<p>Se a dificuldade de começar está ligada a dúvidas sobre formato, rotina ou logística está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
+<p>Se a dificuldade de começar está ligada a dúvidas sobre formato, rotina ou logística, e isso está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
 </section>
 
 <section class="note">

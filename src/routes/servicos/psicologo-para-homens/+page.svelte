@@ -234,12 +234,12 @@
         <h2>Minha experiência com homens</h2>
         <p>
             Desde 2022 coordeno a Roda de Conversa Terapêutica Entre Homens, em parceria com o
-            EncontroACP. Também facilito a Roda de Conversa sobre Masculinidades, da Arranjos
-            Psicologia.
+            EncontroACP. Nela, um homem pode escutar outro sem precisar disputar, consertar ou dar conselho. E
+            pode perceber que não é o único a viver certas coisas.
         </p>
         <p>
-            Nesses encontros, um homem pode escutar outro sem precisar disputar, consertar ou dar
-            conselho. E pode perceber que não é o único a viver certas coisas. Essa experiência vem
+            Também facilito a Roda de Conversa sobre Masculinidades, da Arranjos Psicologia, aberta a
+            homens e mulheres. Essa experiência vem
             comigo para o consultório, onde o tempo é só seu.
         </p>
 

@@ -219,7 +219,7 @@
             <p>
                 Também acompanho quem vive um luto, uma <a href="/experiencia/depressao/">tristeza que não passa</a>,
                 o <a href="/experiencia/burnout/">esgotamento no trabalho</a> ou questões de sexualidade e
-                gênero. Atendo ainda <a href="/servicos/terapia-de-casal/">casais</a> e famílias. Se o que
+                gênero. Atendo ainda <a href="/servicos/terapia-de-casal/">casais</a>. Se o que
                 você vive não está aqui, me escreva mesmo assim.
             </p>
             <p>As sessões podem ser em português ou em inglês.</p>
@@ -242,7 +242,7 @@
                 inclusive na <a href="/servicos/psicologo-para-homens/">psicoterapia para homens</a>.
             </p>
             <p>
-                Os grupos acontecem pela Arranjos.
+                A Entre Homens acontece pelo EncontroACP, e os outros grupos, pela Arranjos.
                 <a href={siteProfile.externalLinks.arranjosProjects} target="_blank" rel="noopener"
                     >Ver os grupos e projetos</a
                 >.

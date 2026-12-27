@@ -14,7 +14,7 @@ image: "/images/blog/barulho-rua-da-lama-insonia.webp"
 published: true
 altText: "Ondas concêntricas abstratas sendo acolhidas por formas suaves em turquesa e bege, representando a proteção do sono frente ao barulho noturno na Rua da Lama em Jardim da Penha."
 schemaType: "Article"
-lastReviewed: "2026-03-26"
+lastReviewed: "2026-12-27"
 tags:
   - "Insônia"
   - "Sono"
@@ -114,7 +114,7 @@ Alguns sinais importantes:
 </ul>
 
 <p>
-Nessas horas, a <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a> pode ajudar tanto a reduzir a hiperativação quanto a entender o que o contexto ambiental está acionando em você. Se a busca estiver mais ampla, a página de <a href="/">atendimento em Vitória</a> mostra como esse cuidado se organiza.
+Nessas horas, a <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a> é um lugar para falar do que você está vivendo com esse barulho e esse cansaço, e do que eles despertam em você. Se a busca estiver mais ampla, a página de <a href="/">atendimento em Vitória</a> mostra como esse cuidado se organiza.
 </p>
 </section>
 
@@ -137,7 +137,7 @@ Em bairros como Jardim da Penha, onde muita gente divide rotina entre estudo, tr
 
 <section class="note">
 <h3>Quando buscar ajuda profissional</h3>
-<p>Se a privação de sono está afetando seu humor, sua concentração ou sua capacidade de funcionar está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
+<p>Se a privação de sono está afetando seu humor, sua concentração ou sua capacidade de funcionar, e isso está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
 </section>
 
 <section class="note">

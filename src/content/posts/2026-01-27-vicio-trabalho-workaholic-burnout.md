@@ -10,7 +10,7 @@ publishedOrder: 2
 readTime: "8 min de leitura"
 image: "/images/blog/vicio-trabalho-workaholic-burnout.webp"
 published: true
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Homens"
   - "Burnout"
@@ -25,7 +25,7 @@ faq:
   - question: "Terapia ajuda com vício em trabalho?"
     answer: "Sim. A terapia oferece um espaço para entender o que está por trás do comportamento compulsivo, trabalhar questões de autoestima e construir formas mais saudáveis de se relacionar consigo mesmo e com o trabalho."
   - question: "Burnout tem cura?"
-    answer: "Burnout não é uma 'doença' que se cura com remédio, mas uma resposta do organismo ao estresse crônico. A recuperação envolve mudanças no estilo de vida, revisão de prioridades e, muitas vezes, acompanhamento profissional (psicológico e/ou médico)."
+    answer: "O burnout tem relação com o estresse crônico no trabalho. A recuperação costuma envolver mudanças na rotina e, muitas vezes, acompanhamento profissional, inclusive médico."
 legacySlug: "vicio-trabalho-workaholic-burnout"
 ---
 

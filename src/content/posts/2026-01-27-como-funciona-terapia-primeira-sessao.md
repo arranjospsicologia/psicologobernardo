@@ -10,7 +10,7 @@ publishedOrder: 3
 readTime: "7 min de leitura"
 image: "/images/blog/como-funciona-terapia-primeira-sessao.webp"
 published: true
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Psicoterapia"
   - "Primeira Sessão"
@@ -78,7 +78,7 @@ A terapia, na perspectiva da ACP, parte de uma premissa diferente: <strong>você
 <li><strong>Frequência:</strong> A maioria das pessoas faz sessões semanais. Com o tempo, algumas preferem migrar para quinzenal. A frequência é algo que a gente define juntos, de acordo com o que fizer sentido pra você.</li>
 <li><strong>Duração:</strong> Cada sessão dura cerca de 60 minutos, às vezes um pouco mais, às vezes um pouco menos. Não somos relógios.</li>
 <li><strong>Local:</strong> Atendo presencialmente em Jardim da Penha, Vitória (ES), e também online para quem preferir ou não puder se deslocar.</li>
-<li><strong>Valores:</strong> Os valores variam de acordo com a modalidade e frequência. Prefiro sempre conversar antes para entender a realidade de cada pessoa e adaptar de acordo.</li>
+<li><strong>Valores:</strong> Os valores a gente conversa pelo WhatsApp.</li>
 </ul>
 </section>
 
@@ -110,7 +110,7 @@ Não precisa chegar com tudo preparado. Não precisa "saber falar sobre si". A g
 <h2>Quer dar o primeiro passo?</h2>
 
 <p>
-Se você está considerando começar terapia e tem dúvidas, pode entrar em contato sem compromisso. A gente conversa, você tira suas dúvidas, e decide se faz sentido pra você.
+Basta me escrever pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão.
 </p>
 
 <p>

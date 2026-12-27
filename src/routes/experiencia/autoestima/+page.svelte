@@ -146,7 +146,7 @@
 <Section variant="white">
     <article class="conversa">
         <div class="answer-box">
-            <p>Se você busca trabalhar autoestima com um psicólogo em Vitória, o atendimento acontece em consultório em Jardim da Penha, presencial, e também online. A Abordagem Centrada na Pessoa cria um espaço de aceitação incondicional — onde você pode explorar sua relação consigo mesmo, sem julgamentos. O primeiro passo é uma sessão para nos conhecermos.</p>
+            <p>Se você busca trabalhar autoestima com um psicólogo em Vitória, o atendimento acontece em consultório em Jardim da Penha, presencial, e também online. A Abordagem Centrada na Pessoa cria um espaço de aceitação incondicional — onde você pode explorar sua relação consigo mesmo, sem julgamentos. Basta me escrever pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão.</p>
         </div>
         <h2>O que é autoestima, afinal?</h2>
         <p>

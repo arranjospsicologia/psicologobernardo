@@ -96,8 +96,7 @@
             <p>O site oferece:</p>
             <ul>
                 <li>
-                    Informações sobre serviços de psicoterapia individual, de
-                    casais e de família
+                    Informações sobre serviços de psicoterapia individual e de casais
                 </li>
                 <li>
                     Artigos e conteúdos informativos sobre saúde mental e
@@ -209,8 +208,7 @@
                     <li>Primeira consulta presencial ou online</li>
                     <li>Concordância mútua sobre o processo terapêutico</li>
                     <li>
-                        Assinatura de contrato de prestação de serviços (quando
-                        aplicável)
+                        Ficha de cadastro e <a href="https://arranjospsicologia.com.br/acordo-terapeutico" target="_blank" rel="noopener">Acordo Terapêutico</a>
                     </li>
                 </ul>
             </div>

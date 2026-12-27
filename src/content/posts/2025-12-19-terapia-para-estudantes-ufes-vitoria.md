@@ -12,7 +12,7 @@ publishedOrder: 1
 readTime: "4 min de leitura"
 image: "/images/blog/terapia-estudantes-ufes.png"
 published: true
-lastReviewed: "2026-12-22"
+lastReviewed: "2026-12-27"
 tags:
   - "UFES"
   - "Estudantes"
@@ -30,7 +30,7 @@ faq:
   - question: "Quanto tempo dura a terapia? Dá para fazer durante o semestre?"
     answer: "A duração varia conforme objetivos e momento de vida. Muitas pessoas fazem terapia de forma contínua por um período, enquanto outras preferem ciclos (por exemplo, atravessar uma fase de provas, TCC ou transição de curso). É comum e possível manter terapia durante o semestre — e, em geral, a regularidade ajuda a lidar melhor com os picos de pressão acadêmica."
   - question: "Terapia ajuda com ansiedade na faculdade e pressão por desempenho?"
-    answer: "A terapia pode ajudar a compreender gatilhos de ansiedade e pressão, construir estratégias de regulação emocional, reorganizar prioridades e reduzir o ciclo de autocobrança e evitamento (como procrastinação). Além disso, pode apoiar a criação de limites mais realistas e um jeito mais sustentável de estudar e viver a graduação."
+    answer: "A terapia é um lugar para falar da pressão, da ansiedade e da autocobrança que aparecem na graduação, no seu ritmo. Ela não ensina técnicas de estudo. Ajuda você a entender melhor o que está vivendo e a decidir o que quer fazer a respeito."
   - question: "O que acontece na primeira sessão de terapia?"
     answer: "A primeira sessão costuma ser um momento de acolhimento e entendimento do que você está vivendo. Você pode falar sobre sua rotina, dificuldades, contexto (UFES, estágio, provas, TCC) e o que espera do processo. Também é o momento de tirar dúvidas sobre abordagem, frequência, valores e regras de remarcação, para que o acordo fique claro desde o início."
   - question: "Como escolher um psicólogo para estudantes em Vitória (ES)?"
@@ -40,7 +40,7 @@ faq:
   - question: "Como funciona a confidencialidade (sigilo) na terapia para estudantes?"
     answer: "O atendimento psicológico é protegido por sigilo profissional. Em geral, o que você compartilha em sessão não é repassado a familiares, universidade ou terceiros. Existem exceções previstas por ética e legislação, que o psicólogo pode explicar de forma transparente no início do processo."
   - question: "Quais horários costumam funcionar melhor para estudantes da UFES?"
-    answer: "Muitos universitários preferem horários no início da manhã, entre turnos, no fim da tarde ou à noite — dependendo de grade, estágio e deslocamento. Para aumentar a chance de manter o cuidado, vale escolher um horário realista e repetir semanalmente, evitando depender de “brechas” raras na agenda."
+    answer: "Depende da grade, do estágio e do deslocamento. Atendo das 13h30 às 21h, o que permite sessões à tarde, no fim da tarde e à noite. Para aumentar a chance de manter o cuidado, vale escolher um horário realista e repetir semanalmente, evitando depender de “brechas” raras na agenda."
   - question: "Terapia é indicada para quem está fazendo TCC e está travado?"
     answer: "Pode ser indicada quando o TCC vira fonte de sofrimento, paralisia, autocobrança intensa ou sensação de incapacidade. A terapia pode ajudar a entender o que mantém o travamento, reduzir o peso emocional do processo e construir uma forma mais gentil e possível de seguir, respeitando limites e realidade da rotina."
   - question: "Como agendar terapia perto da UFES em Vitória (ES)?"

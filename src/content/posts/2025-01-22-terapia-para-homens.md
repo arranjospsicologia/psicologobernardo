@@ -10,7 +10,7 @@ publishedOrder: 2
 readTime: "10 min de leitura"
 image: "/images/blog/terapia-para-homens.webp"
 published: true
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "masculinidades"
 faq:
@@ -23,7 +23,7 @@ faq:
   - question: "O que é a Roda de Conversa Entre Homens?"
     answer: "É um grupo terapêutico onde homens compartilham vivências, desafios e emoções em um espaço seguro e livre de julgamentos. É uma experiência de conexão que muitos homens nunca tiveram — e que pode ser transformadora."
   - question: "Como começo se nunca falei sobre o que sinto?"
-    answer: "Você não precisa saber como começar. Basta chegar. A terapia é justamente um lugar para aprender a se ouvir. E não precisa dar esse passo sozinho — o primeiro contato pode ser só para tirar dúvidas e ver se faz sentido."
+    answer: "Você não precisa saber como começar. Basta chegar. A terapia é justamente um lugar para aprender a se ouvir. Basta me escrever pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão."
 legacySlug: "terapia-para-homens"
 ---
 

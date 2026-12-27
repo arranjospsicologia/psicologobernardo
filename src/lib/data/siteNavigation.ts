@@ -30,22 +30,10 @@ export const serviceNavItems: NavigationItem[] = [
             "Um lugar para homens falarem do que vivem, no próprio ritmo, em Vitória ou online.",
     },
     {
-        name: "Grupos e Rodas",
-        href: "/servicos/grupos-e-rodas/",
-        description:
-            "Encontros coletivos de escuta e troca em contextos específicos.",
-    },
-    {
         name: "Laudos Psicológicos",
         href: "/servicos/laudos-psicologicos/",
         description:
             "Serviço técnico para demandas pontuais que exigem avaliação e documentação.",
-    },
-    {
-        name: "Supervisão Profissional",
-        href: "/servicos/supervisao-profissional/",
-        description:
-            "Acompanhamento clínico para psicólogos em formação ou em prática profissional.",
     },
 ];
 

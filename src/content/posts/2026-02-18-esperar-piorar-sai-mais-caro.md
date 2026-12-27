@@ -12,7 +12,7 @@ image: "/images/blog/esperar-piorar-sai-mais-caro.webp"
 published: true
 altText: "Ilustração abstrata de uma planta florescendo em tons turquesa e bege, com raízes saudáveis visíveis, representando crescimento gradual e cuidado preventivo com a saúde mental"
 schemaType: "Article"
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Psicoterapia"
   - "Terapia Preventiva"
@@ -27,11 +27,10 @@ faq:
   - question: "Como saber se preciso de terapia se está tudo bem?"
     answer: "Se 'tudo bem' vem acompanhado de insônia, irritação constante, perda de interesse, distanciamento dos outros ou sensação de vazio, talvez algo esteja pedindo atenção. A ausência de crise não significa ausência de sofrimento."
   - question: "Quanto custa esperar demais para começar terapia?"
-    answer: "O custo nem sempre é financeiro. Pode ser relacional (vínculos que se deterioram), profissional (burnout que exige afastamento) ou emocional (um colapso que poderia ter sido evitado). A terapia preventiva tende a ser mais breve e menos custosa do que a intervenção em crise."
+    answer: "O custo nem sempre é financeiro. Pode ser relacional (vínculos que se deterioram), profissional (burnout que exige afastamento) ou emocional (um colapso que poderia ter sido evitado)."
 references:
   - "Rogers, C. R. (2019). Tornar-se pessoa (6ª ed.). Martins Fontes."
   - "World Health Organization. (2022). Mental health: strengthening our response. https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
-  - "Chisholm, D. et al. (2016). Scaling-up treatment of depression and anxiety: A global return on investment analysis. The Lancet Psychiatry, 3(5), 415-424. https://news.un.org/en/story/2016/04/526622"
 legacySlug: "esperar-piorar-sai-mais-caro"
 ---
 
@@ -40,7 +39,7 @@ Existe uma lógica que parece fazer sentido: "Se estou dando conta, para quê me
 </p>
 
 <p>
-<strong>Terapia preventiva é o cuidado com a saúde mental antes que o sofrimento se torne uma crise.</strong> Não se trata de esperar o corpo gritar para então prestar atenção. É reconhecer que o desgaste acumulado, por mais silencioso que seja, também pesa - e que cuidar de si antes de estar no limite não é luxo. É responsabilidade consigo mesmo.
+<strong>Terapia preventiva é o cuidado com a saúde mental antes que o sofrimento se torne uma crise.</strong> Não se trata de esperar o corpo gritar para então prestar atenção. É reconhecer que o desgaste acumulado, por mais silencioso que seja, também pesa - e que você pode cuidar de si antes de estar no limite.
 </p>
 
 <p>
@@ -95,9 +94,7 @@ Esses sinais não aparecem de repente. Eles se instalam aos poucos, como hósped
 <section>
 <h2>Terapia como manutenção, não emergência</h2>
 
-<p>
-Cuidar de um carro só quando ele para de funcionar sai mais caro do que fazer revisão. Todo mundo entende isso. Mas quando se trata de saúde mental, a lógica se inverte: "Vou esperar piorar para ver se preciso de ajuda."
-</p>
+
 
 <p>
 A terapia preventiva não precisa de uma justificativa dramática. Você pode buscar terapia porque algo te incomoda, mesmo que não saiba nomear o quê. Porque a rotina perdeu o sentido, mesmo que "funcione". Porque você percebe que está no automático e quer entender o que está em jogo. É o que muitas pessoas vivenciam quando <a href="/saude-mental/vida-dando-certo-piorando-por-dentro">a vida está "dando certo", mas algo por dentro não vai bem</a>.
@@ -105,10 +102,6 @@ A terapia preventiva não precisa de uma justificativa dramática. Você pode bu
 
 <p>
 Segundo a <a href="https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response" target="_blank" rel="noopener">Organização Mundial da Saúde</a>, saúde mental é mais do que a ausência de transtornos: é a capacidade de lidar com os estresses da vida, trabalhar de forma produtiva e contribuir com a comunidade. Cuidar preventivamente é investir nessa capacidade antes que ela se esgote.
-</p>
-
-<p>
-E não se trata apenas de uma ideia bonita. Um <a href="https://news.un.org/en/story/2016/04/526622" target="_blank" rel="noopener">estudo liderado pela OMS e publicado pela ONU</a> estimou que cada dólar investido em cuidados de saúde mental gera um retorno de quatro dólares em capacidade de trabalho e bem-estar. Em outras palavras: investir no cuidado antes da crise não é só mais humano, é também mais inteligente.
 </p>
 
 <p>

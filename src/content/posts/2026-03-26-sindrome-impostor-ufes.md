@@ -14,7 +14,7 @@ image: "/images/blog/sindrome-impostor-ufes.webp"
 published: true
 altText: "Camadas abstratas e formas geométricas em turquesa e amarelo onde uma peça central se integra harmoniosamente, representando a superação da síndrome do impostor no ambiente acadêmico da UFES."
 schemaType: "Article"
-lastReviewed: "2026-03-26"
+lastReviewed: "2026-12-27"
 tags:
   - "UFES"
   - "Síndrome do Impostor"
@@ -130,7 +130,7 @@ O objetivo não é eliminar toda insegurança, mas impedir que ela vire identida
 
 <section class="note">
 <h3>Quando buscar ajuda profissional</h3>
-<p>Se a sensação de fraude está paralisando seus estudos, impedindo perguntas ou consumindo sua energia está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
+<p>Se a sensação de fraude está paralisando seus estudos, impedindo perguntas ou consumindo sua energia, e isso está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
 </section>
 
 <section class="note">

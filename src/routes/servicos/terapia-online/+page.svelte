@@ -29,7 +29,7 @@
         },
         {
             question: "Atende brasileiros no exterior?",
-            answer: "Sim. Atendo brasileiros residentes em diversos países, ajustando os horários conforme o fuso horário de cada localidade. O pagamento para quem reside fora é facilitado via transferência internacional ou cartões.",
+            answer: "Sim. Atendo brasileiros que moram em outros países, de segunda a sexta, das 13h30 às 21h no horário de Brasília. Quem mora fora paga por transferência.",
         },
     ];
 
@@ -174,7 +174,7 @@
             </article>
             <article>
                 <h3>Como acontece</h3>
-                <p>Encontros semanais por vídeo, com links criptografados e foco total na sua experiência, sem deslocamentos.</p>
+                <p>Encontros semanais por vídeo, com foco total na sua experiência, sem deslocamentos.</p>
             </article>
             <article>
                 <h3>O que você precisa</h3>
@@ -187,7 +187,7 @@
             A terapia online oferece o mesmo acolhimento e ética do atendimento
             presencial, com a flexibilidade de se conectar de onde estiver.
             Regulamentada pelo Conselho Federal de Psicologia (Resolução 9/2024),
-            a modalidade permite encontros por videochamadas seguras e criptografadas.
+            a modalidade permite encontros por videochamada, pelo Google Meet ou Zoom.
         </p>
         <p>
             Ideal para quem mora fora de <strong>Vitória</strong>, vive em
@@ -195,7 +195,7 @@
             de casa. Atendo
             <strong
                 >pessoas de todo o Brasil e brasileiros vivendo no exterior</strong
-            >, adaptando horários para diferentes fusos horários.
+            >. Atendo das 13h30 às 21h, no horário de Brasília.
         </p>
 
         <h2>Vantagens reais da modalidade online</h2>
@@ -269,16 +269,16 @@
 <Section variant="white">
     <div class="colunas">
         <div>
-            <h3>Videochamadas Seguras</h3>
-            <p>Uso de Google Meet ou Zoom com criptografia de ponta a ponta para sua total privacidade.</p>
+            <h3>Videochamada</h3>
+            <p>As sessões acontecem por videochamada, pelo Google Meet ou Zoom.</p>
         </div>
         <div>
             <h3>Sigilo Garantido</h3>
             <p>Atendimento 100% regulamentado pelo Código de Ética do Psicólogo e normas do CFP.</p>
         </div>
         <div>
-            <h3>Horários Flexíveis</h3>
-            <p>Sessões organizadas para se adaptar à sua rotina e fuso horário, se você morar fora.</p>
+            <h3>Horários</h3>
+            <p>Atendo de segunda a sexta, das 13h30 às 21h, no horário de Brasília.</p>
         </div>
         <div>
             <h3>Brasil e Exterior</h3>

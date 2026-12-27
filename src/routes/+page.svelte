@@ -37,7 +37,7 @@
 		},
 		{
 			question: "Aceita convênio?",
-			answer: "Não trabalho com convênios. Os atendimentos são particulares, o que garante maior flexibilidade de horários e um cuidado personalizado. Emito Nota Fiscal em conformidade com a política de reembolso dos principais planos de saúde.",
+			answer: "Não trabalho com convênios. O atendimento é particular, com nota fiscal para você pedir reembolso ao plano, se ele oferecer.",
 		},
 		{
 			question: "Como agendar uma consulta?",
@@ -283,9 +283,9 @@
 				<p>
 					Sou psicólogo clínico (<strong>{siteProfile.crp}</strong>), formado pela UFES e com formação na <strong>Abordagem Centrada na Pessoa</strong> pelo EncontroACP (SP). Minha jornada começou na Física, como professor. Depois, quis me aprofundar nas questões que nos tornam pessoas.
 				</p>
-				<p>Minha abordagem é direta, sem jargões e sem roteiros prontos.</p>
+				<p>Falo de forma direta, sem jargões e sem roteiro pronto.</p>
 				<p>
-					Também coordeno rodas de conversa e supervisões, buscando tornar o conhecimento sobre psicoterapia efetiva mais acessível. Atendo presencialmente em <strong>Jardim da Penha, Vitória</strong>, e também realizo atendimentos online.
+					Atendo presencialmente em <strong>Jardim da Penha, Vitória</strong>, e também realizo atendimentos online.
 				</p>
 			</div>
 			<div class="lks">

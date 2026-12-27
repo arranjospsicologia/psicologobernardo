@@ -14,7 +14,7 @@ image: "/images/blog/medo-urbano-seguranca-jardim-da-penha.webp"
 published: true
 altText: "Formas geométricas abstratas suavizadas por curvas orgânicas em turquesa e coral, representando o equilíbrio entre prudência e liberdade ao circular por Jardim da Penha em Vitória."
 schemaType: "Article"
-lastReviewed: "2026-03-26"
+lastReviewed: "2026-12-27"
 tags:
   - "Medo Urbano"
   - "Ansiedade"
@@ -92,11 +92,11 @@ Em Jardim da Penha e arredores, isso pode se misturar com rotina de faculdade, t
 <h2>O que ajuda a recuperar liberdade sem negar a realidade?</h2>
 
 <p>
-O caminho raramente é se forçar a enfrentar tudo de uma vez. Costuma funcionar melhor reconstruir margem de segurança com passos realistas.
+Você não precisa se forçar a enfrentar tudo de uma vez, nem fingir que o risco não existe.
 </p>
 
 <ul>
-<li><strong>Retomar trajetos em camadas.</strong> Comece por percursos curtos, horários mais confortáveis e contextos mais previsíveis.</li>
+<li><strong>Ir no seu ritmo.</strong> É você quem sabe quais trajetos e horários fazem sentido agora.</li>
 <li><strong>Separar informação de antecipação.</strong> Nem todo alerta interno corresponde a risco imediato. Vale observar o que é fato e o que é projeção.</li>
 <li><strong>Ocupar espaços possíveis.</strong> Circular por lugares com mais presença de pessoas e alguma familiaridade ajuda a recalibrar o corpo.</li>
 </ul>
@@ -114,7 +114,7 @@ Quando você percebe que está deixando de viver partes importantes da rotina po
 </p>
 
 <p>
-A <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a> pode ajudar a recalibrar esse alarme interno sem infantilizar sua experiência nem tratar prudência como exagero. Se a sua busca estiver mais ampla, a página de <a href="/">atendimento em Vitória</a> organiza esse contexto.
+A <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a> é um lugar para falar desse medo e do que ele tem tirado de você, sem tratar sua prudência como exagero. Se a sua busca estiver mais ampla, a página de <a href="/">atendimento em Vitória</a> organiza esse contexto.
 </p>
 </section>
 

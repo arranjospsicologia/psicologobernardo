@@ -11,7 +11,7 @@ readTime: "5 min de leitura"
 image: "/images/blog/o-silencio-na-terapia.webp"
 published: true
 altText: "Ilustração de duas cadeiras vazias em um ambiente tranquilo de terapia"
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Abordagem Centrada na Pessoa"
   - "Psicoterapia"
@@ -59,8 +59,8 @@ O silêncio na terapia muitas vezes é mal compreendido. Vivemos em um mundo, es
 
 <section>
 <h2>Nem todo silêncio é igual</h2>
-<p>É importante dizer: o silêncio precisa fazer sentido. O próprio Carl Rogers, em seu livro <em>Counseling and Psychotherapy</em> (1942), alertava que, em um primeiro contato, longas pausas podem gerar mais constrangimento do que ajuda.</p>
-<p>Para que o silêncio seja terapêutico, é preciso que já exista um vínculo de confiança (o que chamamos de <em>rapport</em>). Quando essa conexão existe, o silêncio deixa de ser um "vazio constrangedor" e se torna uma ferramenta poderosa de encontro.</p>
+<p>Carl Rogers, em seu livro <em>Counseling and Psychotherapy</em> (1942), alertava que, em um primeiro contato, longas pausas podem gerar mais constrangimento do que ajuda.</p>
+<p>No meu consultório, o silêncio cabe desde o primeiro encontro. Com o tempo e a confiança, ele costuma ficar mais confortável.</p>
 <p>Vale lembrar também que <strong>nem toda terapia terá longos momentos de silêncio</strong>. Cada processo é único. Existem sessões muito faladas, dinâmicas, e outras mais pausadas. O silêncio não é uma regra, é uma possibilidade que surge no encontro de pessoa para pessoa.</p>
 </section>
 

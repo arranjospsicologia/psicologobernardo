@@ -7,7 +7,7 @@ date: "2026-05-05"
 publishedOrder: 0
 readTime: "10 min de leitura"
 image: "/images/blog/protocolo-tratamento-ansiedade.webp"
-published: false
+published: true
 altText: "Silhueta humana de pé com linhas turquesa que se expandem de forma orgânica a partir do peito, enquanto ao redor uma grade geométrica rígida se dissolve, representando a diferença entre protocolo padronizado e processo terapêutico vivo."
 schemaType: "Article"
 lastReviewed: "2026-05-05"

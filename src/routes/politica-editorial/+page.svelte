@@ -147,7 +147,7 @@
             </p>
             <p>
                 Dúvidas sobre esta política ou sobre o conteúdo publicado podem ser
-                enviadas pelo <a href="/contato/">formulário de contato</a>.
+                enviadas por <a href="/contato/">WhatsApp ou e-mail</a>.
             </p>
         </section>
 

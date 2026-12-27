@@ -15,7 +15,7 @@
     const faqItems = [
         {
             question: "Quando é necessário um laudo psicológico?",
-            answer: "Os laudos são exigidos por planos de saúde e equipes médicas para garantir que o paciente compreende as implicações de procedimentos irreversíveis ou de grande impacto, como cirurgias bariátricas, vasectomias e laqueaduras.",
+            answer: "Planos de saúde e equipes médicas podem pedir um laudo para saber se o paciente compreende as implicações de procedimentos irreversíveis ou de grande impacto, como cirurgias bariátricas, vasectomias e laqueaduras.",
         },
         {
             question: "Qual o prazo para a entrega do documento?",
@@ -23,11 +23,11 @@
         },
         {
             question: "A avaliação pode ser feita online?",
-            answer: "Não. Por exigência ética para a emissão deste tipo de laudo, a avaliação deve ser realizada presencialmente no consultório em Vitória/ES, garantindo a profundidade necessária da escuta e o rigor do processo clínico.",
+            answer: "Não. Faço essa avaliação só presencialmente, no consultório em Jardim da Penha, Vitória.",
         },
         {
             question: "Como funciona o pagamento da avaliação?",
-            answer: "O valor refere-se ao processo completo de avaliação (entrevistas + testes + elaboração do laudo). O pagamento pode ser feito via PIX, dinheiro ou cartão, conforme combinado no agendamento.",
+            answer: "O valor refere-se ao processo completo de avaliação (entrevistas e elaboração do laudo). O pagamento pode ser feito por PIX, transferência ou dinheiro.",
         },
     ];
 
@@ -135,7 +135,7 @@
         primaryHref={buildWhatsAppUrl("Olá, preciso de um laudo e gostaria de tirar uma dúvida técnica.")}
         primaryLabel="Tirar dúvida técnica"
         secondaryHref="/servicos/psicoterapia-individual/"
-        secondaryLabel="Sou de fora de Vitória"
+        secondaryLabel="Ver psicoterapia individual"
     />
 </Section>
 
@@ -156,7 +156,7 @@
         <div class="colunas">
             <article>
                 <h3>Cirurgias e Planos</h3>
-                <p>Avaliações completas para liberação de procedimentos conforme as exigências médicas atuais.</p>
+                <p>Avaliação psicológica para cirurgia bariátrica, vasectomia e laqueadura.</p>
             </article>
             <article>
                 <h3>Rigor Clínico</h3>
@@ -184,8 +184,7 @@
         <div class="mid-cta-box">
             <h3>"Preciso do laudo com certa urgência, é possível?"</h3>
             <p>
-                Muitas vezes o processo médico já está avançado. Entre em contato para verificarmos a 
-                disponibilidade de agenda imediata para a primeira entrevista em Jardim da Penha.
+                Me escreva dizendo a data do procedimento, e eu digo se consigo atender dentro do prazo.
             </p>
             <div class="botoes">
                 <Button

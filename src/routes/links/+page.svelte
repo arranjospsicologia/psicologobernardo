@@ -103,7 +103,7 @@
     <title>Links | Bernardo Carielo — Psicólogo</title>
     <meta
         name="description"
-        content="Bernardo Carielo, psicólogo. Psicoterapia individual, de casais e famílias, presencial e online. Fale pelo WhatsApp e conheça os projetos."
+        content="Bernardo Carielo, psicólogo. Psicoterapia individual e de casais, presencial e online. Fale pelo WhatsApp e conheça os projetos."
     />
     <meta name="robots" content="noindex,follow" />
 </svelte:head>

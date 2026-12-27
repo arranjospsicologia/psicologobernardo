@@ -87,6 +87,7 @@
     const experience = [
         { when: "2018 até hoje", what: "Psicoterapeuta e responsável técnico", where: "Arranjos Psicologia" },
         { when: "2025 até hoje", what: "Facilitação do Desafios da Profissão, encontro mensal de psicólogos", where: "Arranjos Psicologia" },
+        { when: "2022 até hoje", what: "Coordenação da Roda de Conversa Terapêutica Entre Homens", where: "EncontroACP" },
         { when: "2016 a 2017", what: "Coordenação de grupo e atendimento clínico", where: "Serviço de Atenção Psicológica ao Graduando, UFES" },
     ];
 

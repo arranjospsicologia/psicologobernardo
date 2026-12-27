@@ -5,68 +5,69 @@
         Button,
         Breadcrumb,
         SEO,
+        TrustPanel,
         buildWhatsAppUrl,
         whatsappMessages,
         schemaIds,
+        siteProfile,
         Faq,
         Foto,
     } from "$lib";
 
+    const pageUrl = `${siteProfile.siteUrl}/experiencia/burnout/`;
+    const pageTitle = "Psicólogo para burnout em Vitória";
+    const pageDescription =
+        "Psicoterapia para quem vive o esgotamento no trabalho, em Jardim da Penha, Vitória, em frente à UFES, e online. Um tempo na semana em que você não precisa render.";
+
     const faqItems = [
         {
-            question: "Como sei se tenho burnout ou apenas estresse?",
-            answer: "O estresse geralmente é temporário e melhora quando a situação estressante passa. O burnout é um estado crônico de esgotamento que persiste e afeta várias áreas da vida. Se você sente exaustão constante, distanciamento emocional do trabalho e queda de produtividade há semanas ou meses, pode ser burnout.",
+            question: "Como sei se é burnout ou cansaço?",
+            answer: "Ninguém deve fazer essa avaliação por uma página. Se o cansaço não passa com descanso, vale conversar comigo e procurar também um médico.",
         },
         {
-            question:
-                "Preciso me afastar do trabalho para lidar com o burnout?",
-            answer: "Depende da gravidade. Em alguns casos, o afastamento pode ser necessário para recuperação. Em outros, é possível trabalhar o burnout na terapia enquanto mantém suas atividades. Cada caso é avaliado individualmente.",
+            question: "Preciso me afastar do trabalho?",
+            answer: "Quem avalia o afastamento é o médico. Na terapia, podemos conversar sobre o que essa possibilidade significa para você.",
         },
         {
-            question: "A terapia para burnout é diferente?",
-            answer: "A abordagem terapêutica é a mesma — escuta empática, acolhimento e respeito ao seu ritmo. No entanto, trabalhamos questões específicas relacionadas ao ambiente de trabalho, limites pessoais, expectativas e o que é significativo para você.",
+            question: "Quanto tempo leva?",
+            answer: "Depende de você e do que está vivendo. Não trabalho com um número fechado de sessões.",
         },
         {
-            question: "Posso fazer o atendimento online?",
-            answer: "Sim! O atendimento online é especialmente indicado para quem tem uma rotina agitada. A qualidade do atendimento é a mesma, e você pode fazer a terapia do conforto da sua casa.",
+            question: "Não tenho tempo nem para a terapia. E agora?",
+            answer: "Atendo de segunda a sexta, das 13h30 às 21h, no consultório ou online. Me escreva e vemos se algum horário cabe na sua semana.",
+        },
+        {
+            question: "Dá para fazer online?",
+            answer: "Sim. O atendimento online é regulamentado pelo Conselho Federal de Psicologia. Você só precisa de uma boa conexão e de um lugar onde possa falar com privacidade.",
         },
     ];
 
-    let experienceSchema = $derived({
+    const jsonLd = $derived({
         "@context": "https://schema.org",
         "@graph": [
             ...entityNodes(),
             {
                 "@type": "WebPage",
-                "@id": "https://psicologobernardo.com.br/experiencia/burnout/#webpage",
-                url: "https://psicologobernardo.com.br/experiencia/burnout/",
-                name: "Psicólogo para Burnout em Vitória ES – Síndrome de Esgotamento Profissional",
+                "@id": `${pageUrl}#webpage`,
+                url: pageUrl,
+                name: pageTitle,
                 inLanguage: "pt-BR",
-                isPartOf: {
-                    "@id": schemaIds.website,
-                },
-                mainEntity: {
-                    "@id": "https://psicologobernardo.com.br/experiencia/burnout/#article",
-                },
+                isPartOf: { "@id": schemaIds.website },
+                mainEntity: { "@id": `${pageUrl}#article` },
             },
             {
                 "@type": "Article",
-                "@id": "https://psicologobernardo.com.br/experiencia/burnout/#article",
-                headline: "Psicólogo para Burnout em Vitória ES – Síndrome de Esgotamento Profissional",
-                name: "Psicólogo para Burnout em Vitória ES – Síndrome de Esgotamento Profissional",
+                "@id": `${pageUrl}#article`,
+                headline: pageTitle,
+                name: pageTitle,
                 datePublished: "2025-12-16",
-                dateModified: "2026-12-22",
-                description:
-                    "Psicólogo para burnout em Vitória ES. Acompanhamento para esgotamento profissional com a Abordagem Centrada na Pessoa. Atendimento presencial em Jardim da Penha e online.",
-                author: {
-                    "@id": schemaIds.person,
-                },
-                publisher: {
-                    "@id": schemaIds.organization,
-                },
+                dateModified: "2026-12-27",
+                description: pageDescription,
+                author: { "@id": schemaIds.person },
+                publisher: { "@id": schemaIds.organization },
                 image: {
                     "@type": "ImageObject",
-                    url: "https://psicologobernardo.com.br/images/experiencia/burnout-350.avif",
+                    url: `${siteProfile.siteUrl}/images/experiencia/burnout-350.avif`,
                     width: 350,
                     height: 350,
                 },
@@ -79,14 +80,11 @@
             },
             {
                 "@type": "FAQPage",
-                "@id": "https://psicologobernardo.com.br/experiencia/burnout/#faq",
+                "@id": `${pageUrl}#faq`,
                 mainEntity: faqItems.map((item) => ({
                     "@type": "Question",
                     name: item.question,
-                    acceptedAnswer: {
-                        "@type": "Answer",
-                        text: item.answer,
-                    },
+                    acceptedAnswer: { "@type": "Answer", text: item.answer },
                 })),
             },
         ],
@@ -94,13 +92,12 @@
 </script>
 
 <SEO
-    title="Psicólogo para Burnout em Vitória ES – Síndrome de Esgotamento Profissional"
-    description="Psicólogo para burnout em Vitória ES. Acompanhamento para esgotamento profissional com a Abordagem Centrada na Pessoa. Atendimento presencial em Jardim da Penha e online."
-    canonical="https://psicologobernardo.com.br/experiencia/burnout/"
-    jsonLd={experienceSchema}
+    title="Psicólogo para burnout em Vitória ES | Bernardo Carielo"
+    description={pageDescription}
+    canonical={pageUrl}
+    {jsonLd}
 />
 
-<!-- Breadcrumb -->
 <Breadcrumb
     items={[
         { name: "Início", href: "/" },
@@ -112,22 +109,20 @@
 <section class="topo topo--foto">
     <div class="container">
         <div class="topo__texto">
-            <h1>Psicólogo para <b>Burnout</b> em Vitória ES</h1>
+            <h1>Psicólogo para <b>burnout</b> em Vitória</h1>
             <p>
-                Um espaço de escuta para quem enfrenta esgotamento profissional e
-                emocional
+                Quando o trabalho ocupa até o descanso, parar pode dar culpa. A terapia é um tempo na semana em que você não precisa render.
             </p>
             <div class="botoes">
-                <Button
-                    href={buildWhatsAppUrl(whatsappMessages.default)}
-                    variant="primary"
-                >
-                    Agendar primeira sessão
+                <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
+                    Falar pelo WhatsApp
                 </Button>
-                <Button href="/servicos/psicoterapia-individual/" variant="outline">
-                    Ver psicoterapia individual
-                </Button>
+                <Button href="/agendar/" variant="outline">Ver horários disponíveis</Button>
             </div>
+            <p class="nota">
+                Consultório em Jardim da Penha, em frente à UFES. Segunda a sexta, das 13h30 às 21h.
+                Também online.
+            </p>
         </div>
     </div>
     <div class="topo__foto">
@@ -145,90 +140,45 @@
 
 <Section variant="white">
     <article class="conversa">
-        <div class="answer-box">
-            <p>Se você busca apoio para burnout em Vitória, o atendimento acontece em consultório em Jardim da Penha, presencial, e também online. O esgotamento profissional não precisa ser enfrentado sozinho. Na Abordagem Centrada na Pessoa, trabalhamos o que está por trás do cansaço, dos limites e do que ainda faz sentido para você.</p>
-        </div>
-        <h2>Você está se sentindo esgotado pelo trabalho?</h2>
+        <h2>Quando o trabalho não termina no fim do dia</h2>
         <p>
-            Acordar já cansado. Sentir que o trabalho consome toda sua energia.
-            Ter dificuldade para se desligar mesmo nos finais de semana. Perder
-            o sentido naquilo que antes era significativo. Esses são sinais que
-            não devem ser ignorados.
+            Todo trabalho cansa. Fica mais difícil quando o fim de semana não descansa, ou quando o domingo à noite já traz a segunda-feira.
         </p>
         <p>
-            A <strong>Síndrome de Burnout</strong> — ou Síndrome do Esgotamento Profissional
-            — é reconhecida pela OMS como um fenômeno ocupacional. Ela acontece quando
-            o estresse crônico no trabalho não é adequadamente gerenciado.
+            Para algumas pessoas, é a irritação com quem não tem nada a ver com isso. Para outras, é fazer tudo no automático e não se importar mais com um trabalho de que gostavam. E há quem só pare quando o corpo adoece.
+        </p>
+        <p>
+            A Organização Mundial da Saúde descreve o burnout como um fenômeno ligado ao trabalho. Ele não é um defeito seu. Às vezes, o que precisa mudar está no trabalho, e não em você.
         </p>
 
-        <h2>Sinais de Burnout</h2>
-        <p>O burnout se manifesta em três dimensões principais:</p>
-        <ul>
-            <li>
-                <strong>Exaustão emocional</strong> — sensação de estar emocionalmente
-                esgotado, sem energia para as demandas do dia a dia
-            </li>
-            <li>
-                <strong>Despersonalização/Cinismo</strong> — distanciamento emocional,
-                sentimento de indiferença em relação ao trabalho
-            </li>
-            <li>
-                <strong>Redução da realização pessoal</strong> — sensação de incompetência,
-                queda na produtividade
-            </li>
-        </ul>
-        <p>Outros sinais comuns incluem:</p>
-        <ul>
-            <li>Cansaço constante, mesmo após descansar</li>
-            <li>Dores de cabeça, musculares ou problemas de sono</li>
-            <li>Irritabilidade e mudanças de humor</li>
-            <li>Dificuldade de concentração</li>
-            <li>Sensação de fracasso ou inadequação</li>
-            <li>Isolamento social</li>
-        </ul>
-
-        <h2>Como a psicoterapia pode ajudar?</h2>
+        <h2>O que fazemos na terapia</h2>
         <p>
-            Na <strong>Abordagem Centrada na Pessoa</strong>, eu ofereço um
-            espaço acolhedor para você poder falar sobre suas experiências,
-            pressões e frustrações relacionadas ao trabalho.
+            Não vou ensinar você a aguentar mais. Podemos olhar para o que esse trabalho tem pedido, o que você tem deixado de lado e o que ainda faz sentido.
         </p>
-        <p>A terapia pode ajudar você a:</p>
-        <ul>
-            <li>
-                <strong>Reconhecer</strong> os limites do seu corpo e da sua mente
-            </li>
-            <li>
-                <strong>Compreender</strong> os fatores que contribuem para o esgotamento
-            </li>
-            <li>
-                <strong>Resgatar</strong> o que é importante e significativo para
-                você
-            </li>
-            <li>
-                <strong>Desenvolver</strong> recursos para lidar com o estresse de
-                forma mais saudável
-            </li>
-            <li>
-                <strong>Fazer escolhas</strong> mais alinhadas com suas necessidades
-                e valores
-            </li>
-        </ul>
+        <p>
+            Trabalho com a <strong>Abordagem Centrada na Pessoa</strong>, de Carl Rogers. Eu não digo se você deve ficar, sair ou mudar de profissão. Acompanho você enquanto entende o que quer fazer.
+        </p>
+
+        <h2>Como começamos</h2>
+        <p>
+            Você me escreve, combinamos um horário e nos encontramos por {siteProfile.sessionMinutes.individual}
+            minutos. No fim, vemos juntos se faz sentido continuar. As sessões costumam ser
+            semanais, no consultório ou online. Se quiser saber mais, veja
+            <a href="/servicos/psicoterapia-individual/">como funciona a psicoterapia individual</a>.
+        </p>
     </article>
 </Section>
 
 <Section variant="beige">
-    <div class="cta-box">
-        <h3>Se você sente que é hora <b>de cuidar disso</b></h3>
-        <p>
-            Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.
-        </p>
-        <Button
-            href={buildWhatsAppUrl(whatsappMessages.default)}
-            variant="primary"
-        >
-            Falar no WhatsApp
-        </Button>
+    <TrustPanel title="O que vale saber antes de marcar" intro="Local, horário, formato e nota fiscal." />
+</Section>
+
+<Section variant="white" id="faq">
+    <div class="duas">
+        <div class="section-header">
+        <h2>Perguntas frequentes sobre <b>terapia e burnout</b></h2>
+    </div>
+        <Faq items={faqItems} />
     </div>
 </Section>
 
@@ -236,45 +186,21 @@
     <div class="related-links duas">
         <h3>Veja também</h3>
         <ul>
-            <li>
-                <a href="/servicos/psicoterapia-individual/"
-                    >Psicoterapia Individual</a
-                >
-            </li>
-            <li><a href="/servicos/terapia-online/">Terapia Online</a></li>
-            <li>
-                <a href="/experiencia/ansiedade/">Psicólogo para Ansiedade</a>
-            </li>
-            <li>
-                <a href="/experiencia/depressao/">Psicólogo para Depressão</a>
-            </li>
-            <li>
-                <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">Consultório em Jardim da Penha, Vitória</a>
-            </li>
+            <li><a href="/servicos/psicoterapia-individual/">Psicoterapia individual</a></li>
+            <li><a href="/servicos/terapia-online/">Terapia online</a></li>
+            <li><a href="/experiencia/ansiedade/">Ansiedade e preocupação</a></li>
+            <li><a href="/experiencia/depressao/">Depressão e tristeza que não passa</a></li>
+            <li><a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">Consultório em Jardim da Penha</a></li>
         </ul>
-    </div>
-</Section>
-
-<Section variant="white" id="faq">
-    <div class="duas">
-        <div class="section-header">
-        <h2>Perguntas Frequentes <b>sobre Burnout</b></h2>
-    </div>
-        <Faq items={faqItems} />
     </div>
 </Section>
 
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Quando fizer sentido, <b>o primeiro passo pode ser <span class="sub">simples</span></b></h2>
-        <p>
-            Basta me escrever. Combinamos o horário e o formato, presencial em Vitória ou online.
-        </p>
-        <Button
-            href={buildWhatsAppUrl(whatsappMessages.default)}
-            variant="secondary"
-        >
-            Falar no WhatsApp
+        <h2 class="curto">Basta <b class="sub">me escrever</b></h2>
+        <p>Combinamos o horário e conversamos com calma no nosso encontro.</p>
+        <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="secondary">
+            Falar pelo WhatsApp
         </Button>
     </div>
 </Section>

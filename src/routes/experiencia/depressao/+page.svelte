@@ -5,67 +5,69 @@
         Button,
         Breadcrumb,
         SEO,
+        TrustPanel,
         buildWhatsAppUrl,
         whatsappMessages,
         schemaIds,
+        siteProfile,
         Faq,
         Foto,
     } from "$lib";
 
+    const pageUrl = `${siteProfile.siteUrl}/experiencia/depressao/`;
+    const pageTitle = "Psicólogo para depressão em Vitória";
+    const pageDescription =
+        "Psicoterapia para quem vive uma depressão ou uma tristeza que não passa, em Jardim da Penha, Vitória, em frente à UFES, e online. Você pode vir do jeito que estiver.";
+
     const faqItems = [
         {
-            question: "Como sei se preciso de ajuda profissional?",
-            answer: "Se os sinais de tristeza, desânimo ou perda de interesse persistem por semanas e afetam sua vida cotidiana, é um sinal de que buscar ajuda pode fazer sentido. Não é preciso esperar que as coisas fiquem muito difíceis para procurar um espaço de escuta.",
+            question: "A terapia ajuda na depressão?",
+            answer: "Pode ajudar, sim. Não é igual para todo mundo, e não é possível dizer que todo mundo reage da mesma maneira. Ao longo das sessões, vamos percebendo juntos se está fazendo sentido para você.",
         },
         {
-            question: "A terapia substitui a medicação?",
-            answer: "A psicoterapia e a medicação são caminhos complementares. Em muitos casos, os dois recursos se somam de forma significativa. Dependendo da intensidade do que você sente, pode ser indicado também o acompanhamento com um psiquiatra.",
+            question: "Como sei se é depressão ou tristeza?",
+            answer: "Você não precisa saber para começar. Quando um diagnóstico puder ajudar, conversamos sobre isso e sobre procurar um médico.",
         },
         {
-            question: "Quanto tempo leva para melhorar?",
-            answer: "Cada pessoa é única, e o tempo do processo varia. Algumas pessoas percebem mudanças ao longo das primeiras semanas, enquanto outras precisam de mais tempo. O importante é respeitar seu ritmo e saber que o processo terapêutico é uma construção gradual.",
+            question: "A terapia substitui o remédio?",
+            answer: "São cuidados diferentes, e podem andar juntos. Quem avalia a necessidade de remédio é o médico, geralmente psiquiatra. Se você já toma algum, não pare por conta própria: converse com quem receitou.",
         },
         {
-            question: "Posso fazer o atendimento online?",
-            answer: "Sim! O atendimento online é regulamentado pelo Conselho Federal de Psicologia e é uma opção para quem tem dificuldade de deslocamento ou prefere ser atendido em casa.",
+            question: "E se eu não conseguir falar?",
+            answer: "Tudo bem. Você não precisa preparar nada nem contar tudo de uma vez.",
+        },
+        {
+            question: "Dá para fazer online?",
+            answer: "Sim. O atendimento online é regulamentado pelo Conselho Federal de Psicologia. Você só precisa de uma boa conexão e de um lugar onde possa falar com privacidade.",
         },
     ];
 
-    let depressionSchema = $derived({
+    const jsonLd = $derived({
         "@context": "https://schema.org",
         "@graph": [
             ...entityNodes(),
             {
                 "@type": "WebPage",
-                "@id": "https://psicologobernardo.com.br/experiencia/depressao/#webpage",
-                url: "https://psicologobernardo.com.br/experiencia/depressao/",
-                name: "Psicólogo para Depressão em Vitória ES – Acolhimento e Escuta",
+                "@id": `${pageUrl}#webpage`,
+                url: pageUrl,
+                name: pageTitle,
                 inLanguage: "pt-BR",
-                isPartOf: {
-                    "@id": schemaIds.website,
-                },
-                mainEntity: {
-                    "@id": "https://psicologobernardo.com.br/experiencia/depressao/#article",
-                },
+                isPartOf: { "@id": schemaIds.website },
+                mainEntity: { "@id": `${pageUrl}#article` },
             },
             {
                 "@type": "Article",
-                "@id": "https://psicologobernardo.com.br/experiencia/depressao/#article",
-                headline: "Psicólogo para Depressão em Vitória ES – Acolhimento e Escuta",
-                name: "Psicólogo para Depressão em Vitória ES – Acolhimento e Escuta",
+                "@id": `${pageUrl}#article`,
+                headline: pageTitle,
+                name: pageTitle,
                 datePublished: "2025-12-16",
-                dateModified: "2026-12-22",
-                description:
-                    "Psicólogo para depressão em Vitória ES. Acolhimento humanizado com a Abordagem Centrada na Pessoa. Atendimento presencial em Jardim da Penha e online.",
-                author: {
-                    "@id": schemaIds.person,
-                },
-                publisher: {
-                    "@id": schemaIds.organization,
-                },
+                dateModified: "2026-12-27",
+                description: pageDescription,
+                author: { "@id": schemaIds.person },
+                publisher: { "@id": schemaIds.organization },
                 image: {
                     "@type": "ImageObject",
-                    url: "https://psicologobernardo.com.br/images/experiencia/depressao-350.avif",
+                    url: `${siteProfile.siteUrl}/images/experiencia/depressao-350.avif`,
                     width: 350,
                     height: 350,
                 },
@@ -78,14 +80,11 @@
             },
             {
                 "@type": "FAQPage",
-                "@id": "https://psicologobernardo.com.br/experiencia/depressao/#faq",
+                "@id": `${pageUrl}#faq`,
                 mainEntity: faqItems.map((item) => ({
                     "@type": "Question",
                     name: item.question,
-                    acceptedAnswer: {
-                        "@type": "Answer",
-                        text: item.answer,
-                    },
+                    acceptedAnswer: { "@type": "Answer", text: item.answer },
                 })),
             },
         ],
@@ -93,13 +92,12 @@
 </script>
 
 <SEO
-    title="Psicólogo para Depressão em Vitória ES – Acolhimento e Escuta"
-    description="Psicólogo para depressão em Vitória ES. Acolhimento humanizado com a Abordagem Centrada na Pessoa. Atendimento presencial em Jardim da Penha e online."
-    canonical="https://psicologobernardo.com.br/experiencia/depressao/"
-    jsonLd={depressionSchema}
+    title="Psicólogo para depressão em Vitória ES | Bernardo Carielo"
+    description={pageDescription}
+    canonical={pageUrl}
+    {jsonLd}
 />
 
-<!-- Breadcrumb -->
 <Breadcrumb
     items={[
         { name: "Início", href: "/" },
@@ -111,23 +109,20 @@
 <section class="topo topo--foto">
     <div class="container">
         <div class="topo__texto">
-            <h1>Psicólogo para <b>Depressão</b> em Vitória ES</h1>
+            <h1>Psicólogo para <b>depressão</b> em Vitória</h1>
             <p>
-                Psicoterapia em <strong>Jardim da Penha, Vitória ES</strong>. Um
-                espaço seguro para atravessar momentos de tristeza profunda e falta
-                de sentido.
+                Quando levantar da cama pesa e o que você gostava perdeu a graça, falar também pode ser difícil. Aqui você pode vir do jeito que estiver.
             </p>
             <div class="botoes">
-                <Button
-                    href={buildWhatsAppUrl(whatsappMessages.default)}
-                    variant="primary"
-                >
-                    Agendar primeira sessão
+                <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
+                    Falar pelo WhatsApp
                 </Button>
-                <Button href="/servicos/psicoterapia-individual/" variant="outline">
-                    Ver psicoterapia individual
-                </Button>
+                <Button href="/agendar/" variant="outline">Ver horários disponíveis</Button>
             </div>
+            <p class="nota">
+                Consultório em Jardim da Penha, em frente à UFES. Segunda a sexta, das 13h30 às 21h.
+                Também online.
+            </p>
         </div>
     </div>
     <div class="topo__foto">
@@ -145,57 +140,16 @@
 
 <Section variant="white">
     <article class="conversa">
-        <div class="answer-box">
-            <p>Se você busca um psicólogo para depressão em Vitória, o atendimento acontece em consultório em Jardim da Penha, presencial, e também online. A Abordagem Centrada na Pessoa oferece um espaço de escuta genuína — sem julgamentos, sem pressa. A tristeza persistente merece atenção. Basta me escrever pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão.</p>
-        </div>
-        <h2>Você está passando por um momento difícil?</h2>
+        <h2>Quando a tristeza não passa</h2>
         <p>
-            Sentir-se triste às vezes é normal. Faz parte da vida. Mas quando a
-            tristeza se torna persistente, quando as coisas que antes traziam
-            alegria perdem o sentido, quando levantar da cama se torna um
-            esforço enorme, pode ser sinal de que algo precisa de atenção.
+            Ficar triste faz parte da vida. Uma perda, uma decepção ou uma mudança podem doer por bastante tempo. É diferente quando os dias vão ficando iguais e você não lembra bem quando começou.
         </p>
         <p>
-            A depressão é mais do que tristeza passageira. Ela afeta como você
-            se sente, como pensa e como age. Se você se identifica com isso,
-            quero que saiba:
-            <strong>você não está sozinho</strong>. E existe ajuda.
+            Para algumas pessoas, é um cansaço que o sono não resolve. Para outras, é não sentir quase nada. E há quem siga trabalhando e respondendo que está tudo bem, enquanto se afasta de todo mundo.
         </p>
-
-        <h2>Sinais que merecem atenção</h2>
-        <ul>
-            <li>
-                <strong>Tristeza persistente</strong> — sensação de vazio que não
-                passa
-            </li>
-            <li>
-                <strong>Perda de interesse</strong> — dificuldade em sentir prazer
-                nas coisas que antes gostava
-            </li>
-            <li>
-                <strong>Cansaço extremo</strong> — falta de energia mesmo para atividades
-                simples
-            </li>
-            <li>
-                <strong>Alterações no sono</strong> — dormir demais ou ter insônia
-            </li>
-            <li>
-                <strong>Mudanças no apetite</strong> — comer muito ou perder a fome
-            </li>
-            <li>
-                <strong>Dificuldade de concentração</strong> — mente nublada, esquecimentos
-            </li>
-            <li>
-                <strong>Isolamento social</strong> — evitar pessoas e situações
-            </li>
-            <li>
-                <strong>Pensamentos negativos</strong> — autocrítica excessiva, sensação
-                de inutilidade
-            </li>
-            <li>
-                <strong>Falta de esperança</strong> — sentir que nada vai melhorar
-            </li>
-        </ul>
+        <p>
+            Se isso já dura semanas, vale procurar também um médico. Um cuidado não impede o outro.
+        </p>
         <div class="aviso">
             <p>
                 Se você está pensando em morrer ou em se machucar, ligue agora para o
@@ -204,49 +158,34 @@
             </p>
         </div>
 
-        <h2>Como a psicoterapia pode ajudar?</h2>
+        <h2>O que fazemos na terapia</h2>
         <p>
-            Na <strong>Abordagem Centrada na Pessoa</strong>, eu ofereço um
-            espaço de escuta genuína e acolhimento. Não há julgamentos. Não há
-            pressa. O processo terapêutico acontece no seu ritmo.
+            Não vou pedir que você se anime nem que veja o lado bom. A terapia é justamente o espaço para viver isso do seu lugar. Se faltar palavra, o silêncio também cabe.
         </p>
-        <p>A terapia pode ajudar você a:</p>
-        <ul>
-            <li>
-                <strong>Compreender</strong> o que está por trás dos sentimentos
-                de tristeza e desânimo
-            </li>
-            <li>
-                <strong>Expressar</strong> emoções que talvez você tenha guardado
-                por muito tempo
-            </li>
-            <li>
-                <strong>Reconectar-se</strong> consigo mesmo e com o que tem significado
-                para você
-            </li>
-            <li>
-                <strong>Desenvolver</strong> recursos internos para lidar com os
-                desafios
-            </li>
-            <li>
-                <strong>Encontrar</strong> caminhos que façam sentido para você
-            </li>
-        </ul>
+        <p>
+            Trabalho com a <strong>Abordagem Centrada na Pessoa</strong>, de Carl Rogers. Na prática, não chego com um plano pronto para você. Escuto, digo o que percebo e acompanho o seu ritmo.
+        </p>
+
+        <h2>Como começamos</h2>
+        <p>
+            Você me escreve, combinamos um horário e nos encontramos por {siteProfile.sessionMinutes.individual}
+            minutos. No fim, vemos juntos se faz sentido continuar. As sessões costumam ser
+            semanais, no consultório ou online. Se quiser saber mais, veja
+            <a href="/servicos/psicoterapia-individual/">como funciona a psicoterapia individual</a>.
+        </p>
     </article>
 </Section>
 
 <Section variant="beige">
-    <div class="cta-box">
-        <h3>Se você sente que é hora <b>de cuidar disso</b></h3>
-        <p>
-            Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.
-        </p>
-        <Button
-            href={buildWhatsAppUrl(whatsappMessages.default)}
-            variant="primary"
-        >
-            Falar no WhatsApp
-        </Button>
+    <TrustPanel title="O que vale saber antes de marcar" intro="Local, horário, formato e nota fiscal." />
+</Section>
+
+<Section variant="white" id="faq">
+    <div class="duas">
+        <div class="section-header">
+        <h2>Perguntas frequentes sobre <b>terapia e depressão</b></h2>
+    </div>
+        <Faq items={faqItems} />
     </div>
 </Section>
 
@@ -254,45 +193,21 @@
     <div class="related-links duas">
         <h3>Veja também</h3>
         <ul>
-            <li>
-                <a href="/servicos/psicoterapia-individual/"
-                    >Psicoterapia Individual</a
-                >
-            </li>
-            <li><a href="/servicos/terapia-online/">Terapia Online</a></li>
-            <li>
-                <a href="/experiencia/ansiedade/">Psicólogo para Ansiedade</a>
-            </li>
-            <li>
-                <a href="/experiencia/burnout/">Psicólogo para Burnout</a>
-            </li>
-            <li>
-                <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">Consultório em Jardim da Penha, Vitória</a>
-            </li>
+            <li><a href="/servicos/psicoterapia-individual/">Psicoterapia individual</a></li>
+            <li><a href="/servicos/terapia-online/">Terapia online</a></li>
+            <li><a href="/experiencia/ansiedade/">Ansiedade e preocupação</a></li>
+            <li><a href="/experiencia/burnout/">Burnout e esgotamento no trabalho</a></li>
+            <li><a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">Consultório em Jardim da Penha</a></li>
         </ul>
-    </div>
-</Section>
-
-<Section variant="white" id="faq">
-    <div class="duas">
-        <div class="section-header">
-        <h2>Perguntas Frequentes sobre <b>Depressão e Psicoterapia</b></h2>
-    </div>
-        <Faq items={faqItems} />
     </div>
 </Section>
 
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Quando fizer sentido, <b>o primeiro passo pode ser <span class="sub">simples</span></b></h2>
-        <p>
-            Basta me escrever. Combinamos o horário e o formato, presencial em Vitória ou online.
-        </p>
-        <Button
-            href={buildWhatsAppUrl(whatsappMessages.default)}
-            variant="secondary"
-        >
-            Falar no WhatsApp
+        <h2 class="curto">Basta <b class="sub">me escrever</b></h2>
+        <p>Combinamos o horário e conversamos com calma no nosso encontro.</p>
+        <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="secondary">
+            Falar pelo WhatsApp
         </Button>
     </div>
 </Section>

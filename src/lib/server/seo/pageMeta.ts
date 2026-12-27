@@ -56,7 +56,7 @@ export const STATIC_PAGE_LASTMOD: Record<string, string> = {
     "/experiencia": "2026-12-23",
     "/experiencia/ansiedade": "2026-12-26",
     "/experiencia/depressao": "2026-12-27",
-    "/experiencia/burnout": "2026-12-23",
+    "/experiencia/burnout": "2026-12-27",
     "/experiencia/relacionamento": "2026-12-23",
     "/experiencia/autoestima": "2026-12-27",
 

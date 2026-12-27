@@ -19,7 +19,7 @@
         },
         {
             question: "Qual o prazo para a entrega do documento?",
-            answer: "O prazo médio é de 5 a 10 dias úteis após a última sessão de avaliação. Esse tempo é necessário para a análise técnica dos dados colhidos e a redação cuidadosa do documento conforme as normas do CFP.",
+            answer: "Elaborar um laudo exige acompanhamento. Primeiro acontecem as sessões de avaliação, e depois da última eu entrego o documento em 5 a 10 dias úteis. Por isso, vale me procurar com antecedência.",
         },
         {
             question: "A avaliação pode ser feita online?",
@@ -184,7 +184,7 @@
         <div class="mid-cta-box">
             <h3>"Preciso do laudo com certa urgência, é possível?"</h3>
             <p>
-                Me escreva dizendo a data do procedimento, e eu digo se consigo atender dentro do prazo.
+                Um laudo exige acompanhamento: são as sessões de avaliação e mais 5 a 10 dias úteis para o documento. Me escreva dizendo a data do procedimento, e eu digo se consigo atender dentro do prazo.
             </p>
             <div class="botoes">
                 <Button

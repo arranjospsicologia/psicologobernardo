@@ -222,7 +222,6 @@
                 gênero. Atendo ainda <a href="/servicos/terapia-de-casal/">casais</a>. Se o que
                 você vive não está aqui, me escreva mesmo assim.
             </p>
-            <p>As sessões podem ser em português ou em inglês.</p>
         </div>
     </div>
 </Section>

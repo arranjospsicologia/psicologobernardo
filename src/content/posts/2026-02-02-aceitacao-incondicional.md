@@ -130,7 +130,7 @@ O resultado é uma voz interna que nunca está satisfeita. Um crítico interno q
 <h2>O que a terapia pode fazer?</h2>
 
 <p>
-Na Abordagem Centrada na Pessoa, o terapeuta oferece exatamente essa experiência: um espaço onde você é aceito sem condições. Não porque você é perfeito, mas porque você é uma pessoa - e pessoas têm valor intrínseco.
+Na Abordagem Centrada na Pessoa, você é aceito sem condições. Não porque você é perfeito, mas porque você é uma pessoa - e pessoas têm valor intrínseco. É isso que procuro oferecer.
 </p>
 
 <p>

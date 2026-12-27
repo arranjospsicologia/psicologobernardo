@@ -12,7 +12,7 @@ image: "/images/blog/contradicoes-ideologicas-capitalismo-ia.webp"
 published: true
 altText: "Ilustração abstrata de uma silhueta humana dividida entre padrões geométricos digitais frios e formas orgânicas quentes, representando o conflito entre valores pessoais e um mundo tecnológico"
 schemaType: "Article"
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Saúde Mental"
   - "Capitalismo"
@@ -121,7 +121,7 @@ A dificuldade de viver em contradição não significa que você precisa ser "co
 <h2>O que a terapia pode oferecer</h2>
 
 <p>
-A <a href="/acp/abordagem-centrada-pessoa/">terapia centrada na pessoa</a> não vai te dizer o que fazer. Não vai te convencer a aceitar o capitalismo, nem te fornecer um manual de revolução. Mas pode te oferecer algo raro: um espaço onde seus valores são respeitados, onde sua indignação tem lugar, onde você não precisa performar serenidade.
+A <a href="/acp/abordagem-centrada-pessoa/">terapia centrada na pessoa</a> não vai te dizer o que fazer. Não vai te convencer a aceitar o capitalismo, nem te fornecer um manual de revolução. Mas pode te oferecer algo raro: um espaço onde seus valores são respeitados, onde sua indignação tem lugar, onde você não precisa aparentar serenidade.
 </p>
 
 <p>
@@ -141,12 +141,12 @@ Se você mora em Vitória ou Jardim da Penha e sente que carrega esse peso, talv
 <h2>Se você quer um espaço para respirar</h2>
 
 <p>
-Se você sente que está vivendo contra sua própria correnteza e precisa de um lugar para elaborar isso com honestidade, a terapia pode ser esse espaço. Sem julgamento, sem cobranças de adaptação.
+Se você sente que está vivendo contra sua própria correnteza e precisa de um lugar para elaborar isso com honestidade, a terapia pode ser esse espaço. Sem cobranças de adaptação.
 </p>
 
 <p>
 <a href="/sobre/">Conheça minha forma de trabalho</a> ·
 <a href="/servicos/psicoterapia-individual/">Saiba mais sobre psicoterapia individual</a> ·
-<a href="/contato/">Agende uma conversa inicial</a>
+<a href="/contato/">Entrar em contato</a>
 </p>
 </section>

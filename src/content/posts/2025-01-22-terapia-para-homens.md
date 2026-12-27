@@ -20,8 +20,6 @@ faq:
     answer: "Não. Terapia é para qualquer pessoa que queira um espaço de escuta e autoconhecimento. A ideia de que é 'coisa de mulher' vem de uma cultura que nega aos homens o direito de sentir. Isso está mudando — devagar, mas está."
   - question: "Preciso chorar ou falar de sentimentos na terapia?"
     answer: "Não precisa chorar nem se expor mais do que se sente confortável. A terapia respeita seu ritmo. Você pode começar falando do que quiser — trabalho, rotina, algo que aconteceu. Com o tempo, as emoções vão encontrando espaço naturalmente."
-  - question: "O que é a Roda de Conversa Entre Homens?"
-    answer: "É um grupo terapêutico onde homens compartilham vivências, desafios e emoções em um espaço seguro e livre de julgamentos. É uma experiência de conexão que muitos homens nunca tiveram — e que pode ser transformadora."
   - question: "Como começo se nunca falei sobre o que sinto?"
     answer: "Você não precisa saber como começar. Basta chegar. A terapia é justamente um lugar para aprender a se ouvir. Basta me escrever pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão."
 legacySlug: "terapia-para-homens"
@@ -43,7 +41,7 @@ legacySlug: "terapia-para-homens"
 
 <h3>As máscaras da masculinidade</h3>
 
-<p>Muitos homens desenvolvem máscaras ao longo da vida: a máscara da invulnerabilidade, do provedor, do que sempre dá conta. E quanto mais essas máscaras são reforçadas, mais difícil fica tirar-las — mesmo quando estão sufocando.</p>
+<p>Muitos homens desenvolvem máscaras ao longo da vida: a máscara da invulnerabilidade, do provedor, do que sempre dá conta. E quanto mais essas máscaras são reforçadas, mais difícil fica tirá-las — mesmo quando estão sufocando.</p>
 
 <p>A tristeza vira raiva. A insegurança vira controle. O medo vira afastamento. E assim, pouco a pouco, a conexão consigo mesmo — e com os outros — vai se perdendo.</p>
 
@@ -81,23 +79,23 @@ legacySlug: "terapia-para-homens"
 <p>"Ser vulnerável não é ser fraco. É ser corajoso o suficiente para se permitir sentir."</p>
 </blockquote>
 
-<p>Na terapia, você não precisa performar ou provar nada. Pode simplesmente ser. E é exatamente nesse espaço de aceitação genuína que a transformação acontece.</p>
+<p>Na terapia, você não precisa provar nada. Pode simplesmente ser. E é exatamente nesse espaço de aceitação genuína que a transformação acontece.</p>
 
 <h2>Você não precisa carregar tudo sozinho</h2>
 
 <p>Se você está lendo este texto, talvez esteja reconhecendo algo em si mesmo. Talvez esteja cansado de carregar sozinho o peso das expectativas, das cobranças, das emoções guardadas.</p>
 
-<p>A boa notícia é que existe outro caminho. Um caminho onde você pode se permitir sentir, falar e ser acolhido sem julgamentos. Onde não é preciso ser forte o tempo todo.</p>
+<p>A boa notícia é que existe outro caminho. Um caminho onde você pode se permitir sentir, falar e ser acolhido. Onde não é preciso ser forte o tempo todo.</p>
 
-<p>Coordeno também a <strong>Roda de Conversa Entre Homens</strong>, um grupo terapêutico onde homens compartilham suas vivências, desafios e emoções em um espaço seguro e livre de julgamentos. É uma experiência potente de conexão e crescimento.</p>
+<p>Desde 2022 coordeno a <strong>Roda de Conversa Terapêutica Entre Homens</strong>, em parceria com o EncontroACP. Nela, um homem pode escutar outro sem precisar disputar, consertar ou dar conselho.</p>
 
 <p>Se quiser saber mais sobre como a terapia pode te ajudar — seja individual ou em grupo — entre em contato. O primeiro passo pode ser mais simples do que você imagina. E você não precisa dar esse passo sozinho.</p>
 
 <section class="cta">
-<h2>Espaço seguro para homens</h2>
+<h2>Se quiser conversar</h2>
 
 <p>
-Se você está cansado de carregar tudo sozinho, a terapia pode ser um lugar para você. Também coordeno a Roda de Conversa Entre Homens, um grupo terapêutico.
+Se você está cansado de carregar tudo sozinho, a terapia pode ser um lugar para você.
 </p>
 
 <p>

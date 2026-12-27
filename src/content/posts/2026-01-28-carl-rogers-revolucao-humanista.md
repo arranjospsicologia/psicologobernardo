@@ -20,9 +20,9 @@ tags:
   - "acp"
 faq:
   - question: "A Abordagem Centrada na Pessoa serve para ansiedade?"
-    answer: "Sim. A ansiedade muitas vezes surge quando tentamos ser o que não somos (incongruência). Ao encontrar um espaço seguro para ser você mesmo, a tensão diminui e você aprende a lidar com seus sentimentos de forma mais fluida, reduzindo os sintomas ansiosos."
+    answer: "Sim. A ansiedade muitas vezes surge quando tentamos ser o que não somos (incongruência). Quando existe um lugar para ser você mesmo, dá para olhar para os seus sentimentos com mais calma. Para algumas pessoas, a ansiedade diminui."
   - question: "O psicólogo humanista não dá conselhos?"
-    answer: "Nós evitamos dar conselhos diretos ('faça isso', 'termine aquilo') porque acreditamos que isso retira a sua autonomia. Ninguém sabe melhor da sua vida do que você. Nosso papel é ajudar você a organizar seus pensamentos e sentimentos para que **você** tome as melhores decisões para si."
+    answer: "Evito dar conselhos diretos ('faça isso', 'termine aquilo') porque acredito que isso retira a sua autonomia. Ninguém sabe melhor da sua vida do que você. Procuro ajudar você a entender o que sente, para que você tome as suas próprias decisões."
   - question: "Qual a diferença entre Psicanálise e Humanismo?"
     answer: "De forma simplificada: a Psicanálise foca bastante no inconsciente, no passado e na interpretação do analista. O Humanismo foca mais na experiência consciente do 'aqui e agora', no potencial de crescimento futuro e na relação igualitária entre terapeuta e cliente. Ambas são excelentes, dependendo do que você busca."
 legacySlug: "carl-rogers-revolucao-humanista"
@@ -36,7 +36,7 @@ Durante muito tempo, a psicologia olhou para o ser humano como um "paciente" –
 <h2>Quem foi Carl Rogers?</h2>
 
 <p>
-Imagine um psicólogo que, ao invés de se esconder atrás de termos técnicos e diagnósticos frios, preferia sentar-se frente a frente, de humano para humano. Esse foi Carl Rogers (1902–1987). Ele foi o primeiro psicoterapeuta a inserir um gravador dentro do espaço da terapia, no intuito de transcrever as sessões e estudar "o que, de fato, funciona na terapia?"
+Imagine um psicólogo que, ao invés de se esconder atrás de termos técnicos e diagnósticos frios, preferia sentar-se frente a frente, de humano para humano. Esse foi Carl Rogers (1902–1987). Ele foi um dos primeiros a gravar sessões de terapia e o primeiro a analisar extensivamente os registros, com um método minucioso, para estudar "o que, de fato, funciona na terapia?"
 </p>
 
 <p>
@@ -61,7 +61,7 @@ Pode parecer apenas uma troca de palavras, mas quando Rogers passou a usar o ter
 </ul>
 
 <p>
-Na Abordagem Centrada na Pessoa (ACP), eu, como psicólogo, não sou o autoridade sobre a sua vida. <strong>Você é.</strong> Eu sou um facilitador, um companheiro de jornada que segura a lanterna enquanto você explora seus próprios caminhos, às vezes escuros, às vezes desconhecidos.
+Na Abordagem Centrada na Pessoa (ACP), eu, como psicólogo, não sou a autoridade sobre a sua vida. <strong>Você é.</strong> Eu sou um facilitador, um companheiro de jornada que segura a lanterna enquanto você explora seus próprios caminhos, às vezes escuros, às vezes desconhecidos.
 </p>
 </section>
 
@@ -92,7 +92,7 @@ O terapeuta não é um robô ou uma parede em branco. Eu sou uma pessoa real na 
 <h2>Por que a ACP é vital aqui em Vitória?</h2>
 
 <p>
-Trabalhando aqui em <strong>Vitória</strong>, especialmente atendendo muitos jovens e estudantes da <strong>UFES</strong> e moradores de **Jardim da Penha**, percebo como a "Revolução de Rogers" é mais necessária do que nunca.
+Trabalhando aqui em <strong>Vitória</strong>, especialmente atendendo muitos jovens e estudantes da <strong>UFES</strong> e moradores de <strong>Jardim da Penha</strong>, percebo como a "Revolução de Rogers" é mais necessária do que nunca.
 </p>
 
 <p>
@@ -115,14 +115,14 @@ Ao colocar a <strong>pessoa</strong> no centro, e não o sintoma ou a nota, recu
 </section>
 
 <section class="cta">
-<h2>Um convite para ser você mesmo</h2>
+<h2>Se quiser conversar</h2>
 
 <p>
-Se você sente que perdeu a conexão consigo mesmo ou que está vivendo apenas para agradar os outros, a terapia pode ser o caminho de volta para casa.
+Se você sente que está vivendo apenas para agradar os outros, pode me escrever.
 </p>
 
 <p>
-No meu consultório em Jardim da Penha, em Vitória (ES), meu trabalho é oferecer essas condições que Rogers descreveu: empatia, aceitação e autenticidade. Para que você possa ser quem você é.
+No meu consultório em Jardim da Penha, em Vitória, e online, procuro oferecer as condições que Rogers descreveu: empatia, aceitação e autenticidade.
 </p>
 
 <p>

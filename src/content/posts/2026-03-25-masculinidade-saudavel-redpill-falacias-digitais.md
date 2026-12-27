@@ -12,7 +12,7 @@ image: "/images/blog/masculinidade-saudavel-redpill-falacias-digitais.webp"
 published: true
 altText: "Ilustração digital moderna com uma silhueta masculina em turquesa, integrada a uma grade digital com efeitos de glitch em coral, representando os perigos dos discursos de co-optação online e a busca por uma identidade autêntica"
 schemaType: "Article"
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Homens"
   - "Masculinidades"
@@ -25,7 +25,7 @@ faq:
   - question: "Como a psicologia vê o movimento Redpill?"
     answer: "Pesquisas recentes (como as de Debbie Ging e outros estudiosos do fenômeno da 'manosfera') indicam que esses movimentos funcionam como uma tentativa de 'remasculinização' através de normas rígidas. Eles utilizam as inseguranças reais dos homens para promover um modelo de 'hiper-racionalidade' e controle emocional que, paradoxalmente, agrava problemas de saúde mental como ansiedade e depressão."
   - question: "Qual a vantagem de um grupo de masculinidades?"
-    answer: "Diferente das redes sociais, um grupo terapêutico coordenado por um psicólogo oferece um espaço seguro para que homens falem sobre suas dores sem julgamento. É um lugar para desmontar a performance de 'homem durão' e descobrir formas mais saudáveis e conectadas de viver."
+    answer: "Diferente das redes sociais, um grupo terapêutico coordenado por um psicólogo oferece um lugar para que homens falem sobre suas dores e sejam escutados. É um lugar para desmontar a performance de 'homem durão' e descobrir formas mais saudáveis e conectadas de viver."
   - question: "Como identificar se uma notícia sobre psicologia é falsa?"
     answer: "Verifique sempre a autoria (se é escrita por especialistas), a fonte (jornais renomados ou periódicos científicos) e se o conteúdo tenta vender uma solução milagrosa ou atacar grupos específicos. No caso da 'negligência benigna', sites de gastronomia e marketing digital replicavam um conteúdo sem base científica profunda."
 references:
@@ -87,16 +87,19 @@ Na Abordagem Centrada na Pessoa (ACP), acreditamos que a verdadeira força resid
 </section>
 
 <section class="cta">
-<h2>Um convite ao diálogo em Vitória</h2>
+<h2>Se quiser conversar sobre isso com outras pessoas</h2>
+
 <p>
-Se você sente que está "andando em círculos" tentando entender seu papel no mundo através desses discursos digitais, saiba que existe um caminho mais profundo e real. Em março, mês da mulher, estamos organizando um novo encontro do nosso <strong>Grupo de Masculinidades</strong> em Vitória (Jardim da Penha) e em formato online.
+Na Arranjos, facilito a Roda de Conversa sobre Masculinidades, para homens e mulheres. As datas ficam na página da Arranjos.
 </p>
+
 <p>
-Não é um espaço para "dar lição de moral", mas para discutir a necessidade de um modelo de masculinidade que não nos adoeça. 
+Não é um espaço para "dar lição de moral", mas para discutir a necessidade de um modelo de masculinidade que não nos adoeça.
 </p>
+
 <p>
 <a href="/sobre/">Conheça meu trabalho</a> ·
-<a href="/servicos/grupos-e-rodas/">Saiba mais sobre os grupos</a> ·
-<a href="/contato/">Entre em contato para participar</a>
+<a href="/servicos/grupos-e-rodas/">Ver os grupos e as rodas</a> ·
+<a href="/contato/">Entrar em contato</a>
 </p>
 </section>

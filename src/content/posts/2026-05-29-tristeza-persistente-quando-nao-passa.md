@@ -10,7 +10,7 @@ image: "/images/blog/tristeza-persistente-quando-nao-passa.webp"
 published: true
 altText: "Silhueta humana estilizada em bege sentada em silêncio com uma suave luz turquesa pousada ao lado, sem tocá-la, representando companhia sem pressa de consertar a tristeza."
 schemaType: "BlogPosting"
-lastReviewed: "2026-05-29"
+lastReviewed: "2026-12-27"
 tags:
   - "Saúde Mental"
   - "Depressão"
@@ -92,9 +92,9 @@ Na <a href="/acp/abordagem-centrada-pessoa/">Abordagem Centrada na Pessoa</a>, o
 
 <section class="cta">
 
-## Um convite
+## Quando você quiser
 
-Se você leu até aqui e algo se acomodou um pouco, talvez já saiba o que fazer com isso. Se ainda não, tudo bem. Quando quiser, existe um lugar onde você pode estar triste sem precisar justificar.
+Se quiser conversar sobre a sua tristeza, pode me escrever. Você não precisa justificar o que sente.
 
 [Conheça meu trabalho](/sobre/) -
 [Como funciona a psicoterapia](/servicos/psicoterapia-individual/) -

@@ -10,7 +10,7 @@ publishedOrder: 1
 readTime: "11 min de leitura"
 image: "/images/blog/ansiedade-sinais-desacelerar.webp"
 published: true
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "ansiedade"
   - "saude-mental"
@@ -53,7 +53,7 @@ legacySlug: "ansiedade-sinais-desacelerar"
 
 <p>Reconhecer esses sinais não significa que você está "fraco" ou que "não dá conta". Pelo contrário: perceber que algo não vai bem é o primeiro passo para cuidar de si com honestidade.</p>
 
-<p>Segundo a <a href="https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders" target="_blank" rel="noopener">Organização Mundial da Saúde (OMS)</a>, os transtornos de ansiedade afetam cerca de 264 milhões de pessoas no mundo. No Brasil, dados do <a href="https://bvsms.saude.gov.br/" target="_blank" rel="noopener">Ministério da Saúde</a> indicam que o país tem a maior taxa de pessoas com transtornos de ansiedade do mundo, afetando 9,3% da população.</p>
+<p>Segundo a <a href="https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders" target="_blank" rel="noopener">Organização Mundial da Saúde (OMS)</a>, os transtornos de ansiedade afetavam cerca de 470 milhões de pessoas no mundo em 2023.</p>
 
 <h3>A armadilha da autocobrança</h3>
 
@@ -63,15 +63,15 @@ legacySlug: "ansiedade-sinais-desacelerar"
 
 <h2>Como a terapia pode ajudar</h2>
 
-<p>Na psicoterapia, criamos um espaço de pausa e escuta, sem julgamentos. Em vez de tentar "eliminar" a ansiedade, o processo ajuda você a compreender o que ela comunica sobre sua forma de viver — e a encontrar caminhos mais leves e conscientes.</p>
+<p>Na psicoterapia, criamos um espaço de pausa e escuta. Em vez de tentar "eliminar" a ansiedade, o processo ajuda você a compreender o que ela comunica sobre sua forma de viver — e a encontrar caminhos mais leves e conscientes.</p>
 
-<p>A <a href="https://site.cfp.org.br/" target="_blank" rel="noopener">Abordagem Centrada na Pessoa</a>, que fundamenta meu trabalho, parte do princípio de que você já possui dentro de si um potencial de crescimento e transformação. O papel da terapia é oferecer um ambiente seguro para que esse potencial possa se manifestar.</p>
+<p>A <a href="/acp/abordagem-centrada-pessoa/">Abordagem Centrada na Pessoa</a>, que fundamenta meu trabalho, parte do princípio de que você já possui dentro de si um potencial de crescimento e transformação. O papel da terapia é oferecer um ambiente seguro para que esse potencial possa se manifestar.</p>
 
 <h3>O que acontece no processo terapêutico</h3>
 
 <p>Diferente de receitas prontas ou técnicas rápidas, a terapia é um espaço de encontro genuíno. É ali que você pode falar sobre o que realmente sente, sem precisar "estar bem" o tempo todo. É um lugar onde a vulnerabilidade não é fraqueza, mas sim coragem.</p>
 
-<p>Ao longo das sessões, você vai percebendo padrões, reconhecendo gatilhos, compreendendo de onde vem essa urgência constante. E, aos poucos, encontra formas mais saudáveis de lidar com as pressões — internas e externas.</p>
+<p>Ao longo das sessões, você vai notando padrões, percebendo o que costuma deixar você assim, compreendendo de onde vem essa urgência constante. E, aos poucos, encontra formas mais saudáveis de lidar com as pressões — internas e externas.</p>
 
 <p>A terapia não promete acabar com todos os problemas da sua vida. Mas ela oferece algo muito valioso: a possibilidade de você se relacionar com esses problemas de uma forma mais consciente, mais compassiva e mais verdadeira.</p>
 

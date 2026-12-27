@@ -10,7 +10,7 @@ image: "/images/blog/burnout-o-que-e-quando-corpo-para.webp"
 published: true
 altText: "Silhueta humana estilizada em bege apoiada em uma estrutura geométrica turquesa que começa a se desfazer em traços orgânicos, representando o ponto em que a sustentação interna começa a ceder no burnout."
 schemaType: "Article"
-lastReviewed: "2026-12-22"
+lastReviewed: "2026-12-27"
 tags:
   - "Saúde Mental"
   - "Burnout"
@@ -115,7 +115,7 @@ Alguns esclarecimentos antes de seguir. Nem toda exaustão é burnout: há cansa
 
 Se você reconheceu sua experiência no que foi descrito aqui, não corra para se encaixar no diagnóstico. Fique um pouco com a pergunta antes do rótulo: o que da sua vida pediria mudança se você levasse essa exaustão a sério?
 
-A resposta nem sempre é grande. Pode ser "preciso de uma noite sem celular". Pode ser "preciso recusar mais coisas". Pode ser, sim, "preciso de ajuda profissional". <a href="/psicoterapia/esperar-piorar-sai-mais-caro/">Esperar piorar para procurar costuma sair mais caro</a>, não em dinheiro, mas em tempo de recuperação. O corpo cobra juros.
+A resposta nem sempre é grande. Pode ser "preciso de uma noite sem celular". Pode ser "preciso recusar mais coisas". Pode ser, sim, "preciso de ajuda profissional". <a href="/psicoterapia/esperar-piorar-sai-mais-caro/">Esperar piorar para procurar costuma sair mais caro</a>, não em dinheiro, mas em tempo de recuperação.
 
 <section class="note">
 <h3>Para quem este conteúdo serve</h3>
@@ -134,9 +134,9 @@ A resposta nem sempre é grande. Pode ser "preciso de uma noite sem celular". Po
 
 <section class="cta">
 
-## Um convite
+## Se quiser conversar
 
-Se você chegou até aqui, talvez já tenha percebido que a próxima resposta não está em mais um artigo. Está em uma escuta. Existe um espaço onde o que você vem carregando pode ser dito sem precisar virar tarefa.
+Se você se reconheceu neste texto, pode me escrever. O que você vem carregando pode ser dito aqui sem precisar virar mais uma tarefa.
 
 [Conheça meu trabalho](/sobre/) -
 [Como funciona a psicoterapia](/servicos/psicoterapia-individual/) -

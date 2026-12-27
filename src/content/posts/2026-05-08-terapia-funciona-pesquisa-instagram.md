@@ -114,7 +114,7 @@ Os pesquisadores responsáveis dizem: o diagnóstico parte da análise clínica,
 
 ## O que Rogers descobriu quando gravou as sessões
 
-No início dos anos 1940, Carl Rogers fez algo que ninguém tinha feito antes na psicologia: colocou um gravador dentro da sala de terapia.
+No início dos anos 1940, Carl Rogers foi um dos primeiros a colocar um gravador dentro da sala de terapia. E foi o primeiro a analisar extensivamente os registros, com um método minucioso.
 
 Gravou sessões inteiras em Ohio State. Transcreveu cada atendimento. Esperou passar anos para procurar as pessoas atendidas, aplicou questionários, analisou centenas de horas de material. Sem inteligência artificial, sem software de análise. Olho humano, escuta atenta, rigor metodológico.
 
@@ -122,7 +122,7 @@ O que ele descobriu não foi um padrão de técnica. Não foi um protocolo repli
 
 Rogers identificou que as terapias eficazes tinham algo em comum. A pessoa podia dizer algo que pareceria absurdo em outro contexto e perceber que tinha alguém ali tentando ver aquilo do seu ponto de vista, com genuína consideração. Alguém que não precisava representar um papel profissional. Que <a href="/psicoterapia/terapia-sem-respostas-prontas/">não precisava fingir que tinha resposta para tudo</a>.
 
-Foi isso que ele formalizou em 1957 como as <a href="/acp/seis-condicoes-carl-rogers/">condições necessárias e suficientes</a> para a mudança terapêutica: <a href="https://counsellingtutor.com/person-centred-approach/the-six-conditions/" target="_blank" rel="noopener">congruência, aceitação incondicional e compreensão empática</a>. Não técnicas. Atitudes relacionais. Almeida (2009), ao rastrear a evolução do conceito de <a href="/acp/aceitacao-incondicional/">consideração positiva incondicional</a> no sistema teórico de Rogers, mostrou como esse constructo se consolidou como uma das bases do processo terapêutico.
+Foi isso que ele formalizou em 1957 como as <a href="/acp/seis-condicoes-carl-rogers/">condições necessárias e suficientes</a> para a mudança terapêutica: <a href="/acp/relacao-principal-ferramenta-terapia/">congruência, aceitação incondicional e compreensão empática</a>. Não técnicas. Atitudes relacionais. Almeida (2009), ao rastrear a evolução do conceito de <a href="/acp/aceitacao-incondicional/">consideração positiva incondicional</a> no sistema teórico de Rogers, mostrou como esse constructo se consolidou como uma das bases do processo terapêutico.
 
 ## A técnica é um apêndice na terapia
 
@@ -158,9 +158,9 @@ Isso não é para demonizar tecnologia. É para lembrar que, em saúde mental, <
 
 <section class="cta">
 
-## Um convite
+## Se quiser conversar
 
-Se algo neste texto fez sentido para você, o próximo passo não precisa ser grandioso. Pode ser simplesmente buscar um espaço onde a sua experiência seja levada a sério, sem fórmula pronta, sem pressa.
+Se quiser conversar sobre o que essa reflexão despertou, pode me escrever. Atendo presencialmente em Jardim da Penha, em Vitória, e online.
 
 [Conheça meu trabalho](/sobre/) -
 [Como funciona a psicoterapia](/servicos/psicoterapia-individual/) -

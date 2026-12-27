@@ -28,7 +28,7 @@ faq:
   - question: "Como saber se não é só uma fase passageira?"
     answer: "Quando o problema aparece várias vezes na semana e começa a afetar humor, memória, paciência, trabalho, estudo ou convivência, vale olhar com mais cuidado."
   - question: "Terapia ajuda mesmo quando o problema principal é o ambiente?"
-    answer: "Ajuda, sim. A terapia não muda o bairro, mas pode ajudar a regular a ativação, reduzir o ciclo de raiva e exaustão e construir formas mais sustentáveis de lidar com o impacto emocional disso."
+    answer: "Ajuda, sim. A terapia não muda o bairro, mas é um lugar para falar do que esse barulho tem feito com você."
   - question: "Quando procurar avaliação médica também?"
     answer: "Se a insônia persistir, vier acompanhada de sintomas físicos importantes ou se houver suspeita de uso de medicação, apneia, depressão ou outros fatores clínicos, vale buscar avaliação médica junto do acompanhamento psicológico."
 references:
@@ -122,7 +122,7 @@ Nessas horas, a <a href="/servicos/psicoterapia-individual/">psicoterapia indivi
 <h2>Faz sentido buscar ajuda mesmo que o problema "seja externo"?</h2>
 
 <p>
-Sim. O barulho é externo, mas o desgaste acontece no corpo, no humor e na forma como você atravessa a semana. A terapia não substitui medidas práticas do ambiente, mas pode ajudar a quebrar o ciclo de alerta, raiva e exaustão que vai se acumulando quando o descanso deixa de existir.
+Sim. O barulho é externo, mas o desgaste acontece no corpo, no humor e na forma como você atravessa a semana. A terapia não substitui medidas práticas do ambiente, mas pode ajudar você a olhar para a raiva e a exaustão que vão se acumulando quando o descanso deixa de existir.
 </p>
 
 <p>
@@ -131,25 +131,14 @@ Em bairros como Jardim da Penha, onde muita gente divide rotina entre estudo, tr
 </section>
 
 <section class="note">
-<h3>Para quem este conteúdo serve</h3>
-<p>Este artigo é para pessoas que vivenciam insônia, irritabilidade ou cansaço crônico relacionados ao barulho noturno e buscam entender melhor o que estão sentindo. Não substitui um acompanhamento clínico.</p>
-</section>
-
-<section class="note">
-<h3>Quando buscar ajuda profissional</h3>
-<p>Se a privação de sono está afetando seu humor, sua concentração ou sua capacidade de funcionar, e isso está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
-</section>
-
-<section class="note">
-<h3>Limites deste conteúdo</h3>
-<p>Este texto informa e acolhe, mas não realiza avaliação clínica. Cada experiência é única e merece ser escutada no seu próprio contexto.</p>
+<p>Este texto informa e não substitui um acompanhamento. Se o que você vive está pesando, pode me escrever.</p>
 </section>
 
 <section class="cta">
 <h2>Se o cansaço está virando um jeito de viver, vale olhar com mais cuidado</h2>
 
 <p>
-Se você sente que o barulho noturno está roubando seu descanso, sua paciência e sua capacidade de funcionar bem, a terapia pode ser um espaço para reorganizar esse desgaste antes que ele vire colapso. O cuidado não precisa esperar uma crise maior.
+Se o barulho está roubando seu descanso e sua paciência, a terapia pode ser um lugar para falar do que ele tem feito com você.
 </p>
 
 <p>

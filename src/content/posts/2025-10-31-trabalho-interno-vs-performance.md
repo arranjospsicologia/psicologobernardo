@@ -53,7 +53,7 @@ legacySlug: "trabalho-interno-vs-performance"
 <li><strong>Mais contato com o que você sente e precisa</strong> — em vez de viver no automático, você começa a perceber: "olha, eu tô cansado" ou "isso aqui não faz sentido pra mim"</li>
 <li><strong>Limites e acordos mais honestos</strong> — você consegue dizer "não" sem se justificar eternamente, ou dizer "preciso de ajuda" sem sentir que está falhando</li>
 <li><strong>Menos violência consigo nas horas difíceis</strong> — em vez de se xingar mentalmente por estar ansioso ou triste, você consegue ter um pouco mais de compaixão por si mesmo</li>
-<li><strong>Relações mais autênticas</strong> — você para de performar o que acha que os outros querem e começa a ser mais verdadeiro, mesmo que isso traga desconforto</li>
+<li><strong>Relações mais autênticas</strong> — você para de representar o que acha que os outros querem e começa a ser mais verdadeiro, mesmo que isso traga desconforto</li>
 <li><strong>Decisões mais alinhadas com seus valores</strong> — escolhas que fazem sentido pra você, e não só pra agradar ou evitar conflito</li>
 </ul>
 
@@ -63,7 +63,7 @@ legacySlug: "trabalho-interno-vs-performance"
 
 <p>Às vezes, você sai da sessão e pensa: "conversamos, mas… e agora? O que mudou?". E aí vem a frustração. A sensação de que não está valendo a pena.</p>
 
-<p>É importante saber que nem toda sessão vai ter um "momento revelador". Às vezes, o trabalho é mais sutil: nomear uma sensação que você nem sabia que estava sentindo, perceber um padrão que antes passava despercebido, ou simplesmente ter um espaço seguro pra respirar.</p>
+<p>É importante saber que nem toda sessão vai ter um "momento revelador". Às vezes, o trabalho é mais sutil: nomear uma sensação que você nem sabia que estava sentindo, perceber um padrão que antes passava despercebido, ou simplesmente ter um lugar pra respirar.</p>
 
 <p>Mas se essa sensação de estagnação for constante, é importante falar sobre isso na terapia. Porque talvez seja hora de conversar sobre os nossos objetivos, ou de entender melhor o que você espera desse processo. Transparência é fundamental.</p>
 
@@ -104,7 +104,7 @@ legacySlug: "trabalho-interno-vs-performance"
 <h2>Quer entender se a terapia faz sentido para você?</h2>
 
 <p>
-Se você tem dúvidas sobre o processo, estou disponível para uma conversa inicial. Podemos entender juntos se esse caminho faz sentido para o seu momento.
+Basta me escrever pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão.
 </p>
 
 <p>

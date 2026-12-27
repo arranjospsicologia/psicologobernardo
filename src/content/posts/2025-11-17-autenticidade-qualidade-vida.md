@@ -10,7 +10,7 @@ publishedOrder: 1
 readTime: "7 min de leitura"
 image: "/images/blog/autenticidade-qualidade-vida.webp"
 published: true
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "autoconhecimento"
   - "acp"
@@ -32,7 +32,7 @@ legacySlug: "autenticidade-qualidade-vida"
 <h2>Por que autenticidade é qualidade de vida</h2>
 <p>Quando você vive de maneira congruente — isto é, quando seu "lado de dentro" combina com o "lado de fora" — algo se organiza internamente:</p>
 <ul>
-<li><strong>A ansiedade diminui</strong><br>porque você não precisa atuar.</li>
+<li><strong>Para algumas pessoas, a ansiedade diminui</strong><br>porque você não precisa atuar.</li>
 <li><strong>A energia volta a fluir</strong><br>porque não há tanto esforço para manter máscaras.</li>
 <li><strong>O corpo reage com mais equilíbrio</strong><br>porque tensão emocional vira tensão muscular.</li>
 <li><strong>Você cria relações mais seguras</strong><br>porque quem convive com você percebe que pode confiar.</li>
@@ -82,10 +82,10 @@ legacySlug: "autenticidade-qualidade-vida"
 <p>E, acima de tudo, é assumir que <strong>sua vida vale mais quando você está nela por inteiro</strong>.</p>
 
 <section class="cta">
-<h2>Um convite para ser quem você é</h2>
+<h2>Se quiser conversar</h2>
 
 <p>
-Se você sente que tem vivido mais para atender expectativas do que para ser verdadeiro consigo, a terapia pode ser um espaço para reencontrar essa conexão.
+Se você sente que tem vivido mais para atender expectativas do que para ser verdadeiro consigo, a terapia pode ser um lugar para olhar para isso.
 </p>
 
 <p>

@@ -16,6 +16,8 @@
         sessionLabel?: string;
         /** false em serviços sem reembolso pelo plano (supervisão, grupos, laudos) */
         refundable?: boolean;
+        /** true em serviços feitos só no consultório (laudos) */
+        onsiteOnly?: boolean;
         class?: string;
     }
 
@@ -30,6 +32,7 @@
         secondaryVariant = "outline",
         sessionLabel = `Sessões de ${siteProfile.sessionMinutes.individual} minutos no atendimento individual`,
         refundable = true,
+        onsiteOnly = false,
         class: className = "",
     }: Props = $props();
 
@@ -43,8 +46,10 @@
             description: "Consultório em frente à UFES, com acesso fácil para diferentes bairros de Vitória.",
         },
         {
-            title: "Presencial e online",
-            description: "No consultório em Vitória ou por videochamada, de onde você estiver.",
+            title: onsiteOnly ? "Só presencial" : "Presencial e online",
+            description: onsiteOnly
+                ? "No consultório em Jardim da Penha, Vitória."
+                : "No consultório em Vitória ou por videochamada, de onde você estiver.",
         },
         {
             title: sessionLabel,

@@ -10,7 +10,7 @@ publishedOrder: 1
 readTime: "7 min de leitura"
 image: "/images/blog/abordagem-centrada-pessoa.webp"
 published: true
-lastReviewed: "2026-12-22"
+lastReviewed: "2026-12-27"
 tags:
   - "acp"
 faq:
@@ -85,7 +85,7 @@ legacySlug: "abordagem-centrada-pessoa"
 
 <p>Muitas pessoas chegam à terapia com a ideia de que precisam ser "consertadas", que algo está errado com elas. A Abordagem Centrada na Pessoa parte de uma premissa diferente: você não está quebrado.</p>
 
-<p>Você pode estar sofrendo, pode estar confuso, pode estar se sentindo perdido — mas isso não significa que você é defeituoso. Significa que você é humano. E que, como todo ser humano, às vezes precisa de um espaço seguro para se ouvir, se compreender e se transformar.</p>
+<p>Você pode estar sofrendo, pode estar confuso, pode estar se sentindo perdido — mas isso não significa que você é defeituoso. Significa que você é humano. E que, como todo ser humano, às vezes precisa de um lugar para se ouvir e se compreender.</p>
 
 <h2>Como é uma terapia com a ACP na prática</h2>
 
@@ -96,7 +96,7 @@ legacySlug: "abordagem-centrada-pessoa"
 <h3>O que você pode esperar</h3>
 
 <ul>
-<li><strong>Escuta atenta e presente</strong> — O terapeuta está ali para ouvir você de verdade, sem pressa, sem julgamentos</li>
+<li><strong>Escuta atenta e presente</strong> — O terapeuta está ali para ouvir você de verdade, sem pressa</li>
 <li><strong>Respeito pelo seu ritmo</strong> — Você não precisa falar sobre nada que não queira. O processo respeita o seu tempo</li>
 <li><strong>Espaço para explorar emoções</strong> — Você pode falar sobre medos, raivas, tristezas, dúvidas — tudo é bem-vindo</li>
 <li><strong>Ausência de julgamento</strong> — Não há certo ou errado. Há apenas você, sua experiência e o que você está sentindo</li>
@@ -107,14 +107,14 @@ legacySlug: "abordagem-centrada-pessoa"
 
 <h3>Diferença entre técnica e relação</h3>
 
-<p>Na ACP, a relação não é um meio; é o próprio processo terapêutico. Sem julgamentos, sem diagnósticos rápidos, sem pressão para "melhorar logo".</p>
+<p>Na ACP, a relação não é um meio; é o próprio processo terapêutico. Sem diagnósticos rápidos, sem pressão para "melhorar logo".</p>
 
 <p>Outras abordagens podem usar ferramentas específicas — e isso tem seu valor. Mas aqui, o centro do trabalho é a qualidade da presença. É o fato de você ser ouvido de verdade, sem filtros, sem interpretações apressadas.</p>
 
 
 <h2>Para quem a ACP costuma fazer sentido</h2>
 
-<p>A Terapia Centrada na Pessoa costuma fazer sentido para quem está começando terapia pela primeira vez, para quem já tentou outras abordagens e sentiu falta de espaço, e para quem precisa de um ambiente onde possa existir sem performar.</p>
+<p>A Terapia Centrada na Pessoa costuma fazer sentido para quem está começando terapia pela primeira vez, para quem já tentou outras abordagens e sentiu falta de espaço, e para quem precisa de um ambiente onde não precise representar um papel.</p>
 
 <h3>Quando a ACP faz sentido</h3>
 
@@ -145,7 +145,7 @@ legacySlug: "abordagem-centrada-pessoa"
 
 <p>Se você está buscando um espaço assim — onde possa ser ouvido de verdade, onde possa se ouvir e se compreender melhor — a Abordagem Centrada na Pessoa pode ser o caminho que você procura.</p>
 
-<p>Estou aqui para acompanhar você nesse processo. Entre em contato se quiser saber mais ou agendar uma conversa.</p>
+<p>Basta me escrever pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão.</p>
 
 <section class="cta">
 <h2>Quer experimentar essa abordagem?</h2>

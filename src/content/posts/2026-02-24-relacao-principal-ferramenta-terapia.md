@@ -12,7 +12,7 @@ image: "/images/blog/relacao-sombras.webp"
 published: true
 altText: "Dois pufes vazios e, na parede iluminada, a sombra de duas pessoas sentadas, uma de frente para a outra"
 schemaType: "Article"
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Abordagem Centrada na Pessoa"
   - "Carl Rogers"
@@ -25,7 +25,7 @@ faq:
   - question: "A técnica não importa na terapia?"
     answer: "A técnica importa, mas depende de como é oferecida. Quando executada apenas como técnica, fora da relação, ela pode virar pressão para mudar, para melhorar, para ter um insight. Quando compartilhada dentro de uma relação de confiança e respeito, ela se torna recurso. A pesquisa mostra que a qualidade da relação é o fator que mais contribui para bons resultados."
   - question: "Como saber se tenho uma boa relação com meu terapeuta?"
-    answer: "Você se sente ouvido, sem julgamento? Pode ser honesto sem medo de rejeição? Sente que o terapeuta está genuinamente presente? Esses são indicadores importantes. Se algo não parece seguro, vale conversar abertamente sobre isso na própria sessão."
+    answer: "Você se sente ouvido? Pode ser honesto sem medo de rejeição? Sente que o terapeuta está genuinamente presente? Esses são indicadores importantes. Se algo não parece seguro, vale conversar abertamente sobre isso na própria sessão."
   - question: "Por que é tão difícil aceitar acolhimento?"
     answer: "Muitas vezes, não fomos ensinados a receber cuidado sem culpa. A cultura que valoriza autossuficiência e produtividade nos faz acreditar que precisar de acolhimento é fraqueza. A terapia pode ajudar a desconstruir essa crença e abrir espaço para conexões mais genuínas."
 references:
@@ -59,7 +59,7 @@ Em 1957, Carl Rogers publicou um dos artigos mais influentes da história da psi
 </ul>
 
 <p>
-Rogers não estava dizendo que técnica é irrelevante. Estava dizendo que ela é insuficiente. Que sem uma relação de qualidade, nenhuma técnica funciona de verdade. Pesquisas posteriores, como as de Bruce Wampold sobre os <a href="https://doi.org/10.1002/wps.20238" target="_blank" rel="noopener">fatores comuns em psicoterapia</a>, confirmaram essa intuição: a <a href="https://counsellingtutor.com/person-centred-approach/the-six-conditions/" target="_blank" rel="noopener">aliança terapêutica</a> é o preditor mais consistente de bons resultados, independentemente da abordagem utilizada.
+Rogers não estava dizendo que técnica é irrelevante. Estava dizendo que ela é insuficiente. Que sem uma relação de qualidade, nenhuma técnica funciona de verdade. Pesquisas posteriores, como as de Bruce Wampold sobre os <a href="https://doi.org/10.1002/wps.20238" target="_blank" rel="noopener">fatores comuns em psicoterapia</a>, confirmaram essa intuição: a <a href="/acp/seis-condicoes-carl-rogers/">aliança terapêutica</a> é o preditor mais consistente de bons resultados, independentemente da abordagem utilizada.
 </p>
 </section>
 
@@ -84,7 +84,7 @@ Pense bem: onde, na sua formação (família, escola, trabalho), você aprendeu 
 </ul>
 
 <p>
-E então, quando alguém chega à terapia e encontra um espaço onde é simplesmente ouvido, sem pressa, sem julgamento, <a href="/psicoterapia/terapia-sem-respostas-prontas">sem conselho</a>, isso pode causar estranhamento. Desconforto, até. "Mas cadê a solução?"
+E então, quando alguém chega à terapia e encontra um espaço onde é simplesmente ouvido, sem pressa, <a href="/psicoterapia/terapia-sem-respostas-prontas">sem conselho</a>, isso pode causar estranhamento. Desconforto, até. "Mas cadê a solução?"
 </p>
 
 <p>A solução está acontecendo. No ato mesmo de ser ouvido.</p>
@@ -115,7 +115,7 @@ E não é que essas pessoas estejam "erradas". É que o ambiente em que crescera
 </section>
 
 <section>
-<h2>A relação terapêutica como experiência corretiva</h2>
+<h2>A relação terapêutica como uma experiência nova</h2>
 
 <p>
 Na <a href="/acp/abordagem-centrada-pessoa/">Abordagem Centrada na Pessoa</a>, a terapia não é sobre ensinar o cliente a "pensar diferente" ou "se comportar melhor". É sobre oferecer uma relação que muitas vezes ele nunca teve.
@@ -126,7 +126,7 @@ Na <a href="/acp/abordagem-centrada-pessoa/">Abordagem Centrada na Pessoa</a>, a
 <ul>
 <li>Você pode dizer o que sente sem ser corrigido.</li>
 <li>Pode não saber o que sente, e isso também está tudo bem.</li>
-<li>Não precisa performar melhora.</li>
+<li>Não precisa mostrar melhora.</li>
 <li>Não precisa provar que merece atenção.</li>
 </ul>
 
@@ -175,7 +175,7 @@ Se a experiência de ser genuinamente acolhido te parece estranha ou até descon
 </p>
 
 <p>
-Muitas pessoas crescem sem um espaço seguro para serem quem são. E quando finalmente encontram esse espaço, a reação pode não ser alívio imediato. Pode ser desconfiança. Estranhamento. "Por que essa pessoa está sendo tão atenciosa? O que ela quer de mim?"
+Muitas pessoas crescem sem um lugar para serem quem são. E quando finalmente encontram esse espaço, a reação pode não ser alívio imediato. Pode ser desconfiança. Estranhamento. "Por que essa pessoa está sendo tão atenciosa? O que ela quer de mim?"
 </p>
 
 <p>
@@ -188,10 +188,10 @@ Se você mora em Vitória, Jardim da Penha, ou prefere atendimento <a href="/ser
 </section>
 
 <section class="cta">
-<h2>Um convite à conexão genuína</h2>
+<h2>Se quiser conversar</h2>
 
 <p>
-Se algo nesse texto ressoou com você, talvez seja a hora de experimentar o que uma relação de cuidado, sem julgamento e sem pressa, pode oferecer. Não é sobre ter respostas. É sobre ter espaço para ser quem você é.
+Se algo neste texto fez sentido para você, pode me escrever. Você não precisa chegar com respostas.
 </p>
 
 <p>

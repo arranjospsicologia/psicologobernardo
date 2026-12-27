@@ -91,7 +91,7 @@ Se isso está acontecendo junto com cansaço, isolamento e dúvida sobre seu lug
 <h2>O que a psicoterapia ajuda a entender aqui?</h2>
 
 <p>
-A terapia não existe para convencer você a pensar positivo. Ela ajuda a entender de onde vem essa exigência de só poder existir se estiver provando valor o tempo todo. Na Abordagem Centrada na Pessoa, como explica o <a href="https://counsellingtutor.com/counselling-approaches/person-centred-approach/" target="_blank" rel="noopener">Counselling Tutor</a>, o trabalho terapêutico visa justamente criar condições para que a pessoa se reconheça sem depender de aprovação externa. Muitas vezes, por baixo da síndrome do impostor, há uma condição silenciosa: "só tenho lugar se eu for excepcional".
+A terapia não existe para convencer você a pensar positivo. Ela ajuda a entender de onde vem essa exigência de só poder existir se estiver provando valor o tempo todo. Na <a href="/acp/abordagem-centrada-pessoa/">Abordagem Centrada na Pessoa</a>, o trabalho terapêutico visa justamente criar condições para que a pessoa se reconheça sem depender de aprovação externa. Muitas vezes, por baixo da síndrome do impostor, há uma condição silenciosa: "só tenho lugar se eu for excepcional".
 </p>
 
 <p>
@@ -124,18 +124,7 @@ O objetivo não é eliminar toda insegurança, mas impedir que ela vire identida
 </section>
 
 <section class="note">
-<h3>Para quem este conteúdo serve</h3>
-<p>Este artigo é para pessoas que vivenciam síndrome do impostor, perfeccionismo ou cobrança interna na vida acadêmica e buscam entender melhor o que estão sentindo. Não substitui um acompanhamento clínico.</p>
-</section>
-
-<section class="note">
-<h3>Quando buscar ajuda profissional</h3>
-<p>Se a sensação de fraude está paralisando seus estudos, impedindo perguntas ou consumindo sua energia, e isso está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
-</section>
-
-<section class="note">
-<h3>Limites deste conteúdo</h3>
-<p>Este texto informa e acolhe, mas não realiza avaliação clínica. Cada experiência é única e merece ser escutada no seu próprio contexto.</p>
+<p>Este texto informa e não substitui um acompanhamento. Se o que você vive está pesando, pode me escrever.</p>
 </section>
 
 <section class="cta">

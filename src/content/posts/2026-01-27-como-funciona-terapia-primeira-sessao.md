@@ -34,7 +34,7 @@ Se você nunca fez terapia e está pensando em começar, é natural ter dúvidas
 </p>
 
 <p>
-<strong>A terapia funciona como um espaço de escuta, onde você é o centro.</strong> Não existe roteiro, não existe "jeito certo" de fazer. O objetivo é que você possa explorar o que sente e pensa em um ambiente seguro, sem pressa e sem julgamento, para que você possa encontrar seus próprios caminhos.
+<strong>A terapia funciona como um espaço de escuta, onde você é o centro.</strong> Não existe roteiro, não existe "jeito certo" de fazer. A ideia é você explorar o que sente e pensa, sem pressa, e encontrar seus próprios caminhos.
 </p>
 
 <section>

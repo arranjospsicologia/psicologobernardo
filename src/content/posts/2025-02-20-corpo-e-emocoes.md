@@ -10,7 +10,7 @@ publishedOrder: 1
 readTime: "11 min de leitura"
 image: "/images/blog/corpo-e-emocoes.webp"
 published: true
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "saude-mental"
   - "acp"
@@ -80,7 +80,7 @@ legacySlug: "corpo-e-emocoes"
 <li>Dar espaço para emoções que estavam sendo reprimidas</li>
 </ul>
 
-<p>Muitas pessoas relatam que, ao longo da terapia, percebem uma diminuição significativa de sintomas físicos — não porque "curaram" algo específico, mas porque começaram a se relacionar de forma diferente com suas emoções e com seu corpo.</p>
+<p>Algumas pessoas contam que, ao longo da terapia, o corpo também muda — não porque "curaram" algo específico, mas porque começaram a se relacionar de forma diferente com suas emoções e com seu corpo.</p>
 
 <h3>O corpo como aliado, não como inimigo</h3>
 
@@ -98,7 +98,7 @@ legacySlug: "corpo-e-emocoes"
 
 <p>Se você percebe que seu corpo tem manifestado sintomas que não encontram explicação médica, ou se sente que está desconectado de si mesmo, talvez seja hora de dar atenção também ao que está acontecendo emocionalmente.</p>
 
-<p>A terapia oferece um espaço seguro para você explorar essa conexão entre corpo e emoções. Um lugar onde você pode aprender a se ouvir — de verdade — e a cuidar de si de forma integral.</p>
+<p>A terapia é um lugar para você explorar essa conexão entre corpo e emoções. Um lugar onde você pode aprender a se ouvir — de verdade — e a cuidar de si de forma integral.</p>
 
 <p>Não se trata de "resolver" todos os sintomas, mas de compreender o que eles revelam sobre sua forma de viver. E, a partir dessa compreensão, encontrar caminhos mais saudáveis e conscientes.</p>
 

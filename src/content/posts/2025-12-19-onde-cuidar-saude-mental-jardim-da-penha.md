@@ -12,7 +12,7 @@ publishedOrder: 2
 readTime: "6 min de leitura"
 image: "/images/blog/saude-mental-jardim-da-penha.png"
 published: true
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Jardim da Penha"
   - "Saúde Mental"
@@ -89,7 +89,7 @@ encontrassem de outra forma.
 
 <p>
 Muitas praças também são acolhedoras para <strong>passear com o cachorro</strong>, o que transforma o simples ato de sair de casa em um
-momento de socialização e presença. Um caso curioso é a antiga <em>“praçinha da Flash Video”</em> — que depois virou
+momento de socialização e presença. Um caso curioso é a antiga <em>“pracinha da Flash Video”</em> — que depois virou
 <em>“Praça do Hortifrutti”</em> e hoje não tem um nome muito consensual — mas que muitos conhecem pelo espaço do
 <strong>Pracão</strong> (um trocadilho carinhoso com <em>para-cão</em>): uma área reservada especialmente para os pets.
 </p>

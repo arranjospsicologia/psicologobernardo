@@ -110,7 +110,7 @@ O burnout é o esgotamento que acontece quando o corpo e a mente não aguentam m
 <li><strong>Reconhecer o padrão:</strong> perceber que trabalhar demais não é virtude, é escape.</li>
 <li><strong>Questionar a equação "trabalho = valor":</strong> você é mais do que o que você produz.</li>
 <li><strong>Criar espaço para sentir:</strong> o que aparece quando você para? Tédio? Angústia? Vazio? Esses são pontos de entrada, não inimigos.</li>
-<li><strong>Buscar apoio:</strong> terapia pode ser um espaço seguro para explorar o que está por trás da compulsão.</li>
+<li><strong>Buscar apoio:</strong> a terapia pode ser um lugar para olhar o que está por trás da compulsão.</li>
 </ol>
 </section>
 

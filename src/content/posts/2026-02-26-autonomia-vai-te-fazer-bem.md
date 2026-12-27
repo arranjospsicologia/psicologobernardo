@@ -12,7 +12,7 @@ image: "/images/blog/autonomia-vai-te-fazer-bem.webp"
 published: true
 altText: "Ilustração abstrata de uma silhueta humana em turquesa avançando de formas geométricas rígidas para um espaço aberto e luminoso, representando autonomia e autoconfiança"
 schemaType: "Article"
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Abordagem Centrada na Pessoa"
   - "Carl Rogers"
@@ -29,7 +29,7 @@ faq:
   - question: "A falta de autonomia pode causar sofrimento psicológico?"
     answer: "Sim. Quando uma pessoa vive desconectada das próprias necessidades, sentimentos e desejos, ela pode experimentar uma sensação persistente de vazio, insatisfação ou exaustão. Muitas queixas que chegam à terapia - como não saber o que quer da vida, sentir-se preso ou viver no automático - têm relação direta com a falta de espaço para desenvolver autonomia."
   - question: "Como a terapia ajuda a desenvolver autonomia?"
-    answer: "Oferecendo um espaço onde você é ouvido sem ser dirigido. Onde pode explorar o que sente sem julgamento. Onde não precisa performar melhora. Com o tempo, essa experiência relacional ajuda a pessoa a confiar mais em si mesma, a tomar decisões que façam sentido para ela e a habitar a própria vida com mais inteireza."
+    answer: "Oferecendo um espaço onde você é ouvido sem ser dirigido. Onde pode explorar o que sente. Onde não precisa mostrar melhora. Com o tempo, essa experiência relacional ajuda a pessoa a confiar mais em si mesma, a tomar decisões que façam sentido para ela e a habitar a própria vida com mais inteireza."
 references:
   - "Rogers, C. R. (2019). Tornar-se pessoa (6ª ed.). Martins Fontes. (Obra original publicada em 1961)"
   - "Rogers, C. R. (1957). The necessary and sufficient conditions of therapeutic personality change. Journal of Consulting Psychology, 21(2), 95-103."
@@ -91,7 +91,7 @@ Na Abordagem Centrada na Pessoa, o caminho é outro. A terapia não é diretiva.
 </p>
 
 <p>
-O que constrói autonomia é ter um espaço seguro o suficiente pra você pensar. Sentir. Experimentar. Sem que alguém corrija. Sem que alguém apresse. Sem que alguém avalie se você está "evoluindo" no ritmo certo.
+O que constrói autonomia é ter um espaço onde você possa pensar. Sentir. Experimentar. Sem que alguém corrija. Sem que alguém apresse. Sem que alguém avalie se você está "evoluindo" no ritmo certo.
 </p>
 
 <p>
@@ -179,10 +179,10 @@ Em Vitória, em Jardim da Penha, ou em qualquer lugar do Brasil por <a href="/se
 </section>
 
 <section class="cta">
-<h2>Um convite à sua própria voz</h2>
+<h2>Se quiser se ouvir com calma</h2>
 
 <p>
-Se algo nesse texto fez sentido para você, talvez seja hora de experimentar um espaço onde você possa se ouvir sem pressa, sem julgamento e sem expectativa de resultado. Um lugar onde a sua experiência é o que importa.
+Se algo neste texto fez sentido para você, a terapia pode ser um lugar para se ouvir sem pressa. Basta me escrever pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão.
 </p>
 
 <p>

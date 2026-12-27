@@ -10,7 +10,7 @@ publishedOrder: 1
 readTime: "9 min de leitura"
 image: "/images/blog/vida-acelerou-demais.webp"
 published: true
-lastReviewed: "2026-12-22"
+lastReviewed: "2026-12-27"
 tags:
   - "saude-mental"
   - "ansiedade"
@@ -163,7 +163,7 @@ legacySlug: "vida-acelerou-demais"
 
 <p>Não vou dizer que é fácil desacelerar numa sociedade que valoriza velocidade. Não é. Mas é possível criar pequenos espaços de respiro no meio do caos. E às vezes, esses espaços fazem toda diferença.</p>
 
-<p>Se você sente que está vivendo no automático, que os dias passam sem que você esteja realmente presente, que o cansaço virou regra, talvez seja a hora de parar. Nem que seja por 50 minutos por semana.</p>
+<p>Se você sente que está vivendo no automático, que os dias passam sem que você esteja realmente presente, que o cansaço virou regra, talvez seja a hora de parar. Nem que seja por uma hora na semana.</p>
 
 <p>A terapia pode ser esse espaço. Um lugar onde o relógio desacelera. Onde você pode se ouvir. Onde não precisa ser rápido, eficiente, produtivo. Pode simplesmente ser.</p>
 

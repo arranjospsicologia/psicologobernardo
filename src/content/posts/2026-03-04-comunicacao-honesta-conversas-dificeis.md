@@ -12,7 +12,7 @@ image: "/images/blog/comunicacao-honesta-conversas-dificeis.webp"
 published: true
 altText: "Ilustração abstrata de duas silhuetas orgânicas em turquesa frente a frente com linhas fluidas conectando-as, representando o fluxo de uma comunicação genuína e honesta"
 schemaType: "Article"
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Saúde Mental"
   - "Comunicação"
@@ -25,7 +25,7 @@ faq:
   - question: "Por que algumas pessoas têm tanta dificuldade de se expressar?"
     answer: "Porque a expressão emocional depende de ter tido um ambiente seguro para praticá-la. Muitas pessoas cresceram ouvindo que sentimentos são exagero, fraqueza ou drama. Quando isso se repete ao longo da vida, a pessoa aprende a silenciar o que sente como forma de proteção."
   - question: "A terapia ajuda com dificuldades de comunicação nos relacionamentos?"
-    answer: "Sim. A terapia é um espaço onde você pode, muitas vezes pela primeira vez, ser ouvido sem julgamento e praticar a expressão honesta dos seus sentimentos. Esse processo ajuda a reconstruir a confiança na própria voz e a desenvolver formas mais genuínas de se comunicar nos seus relacionamentos."
+    answer: "Sim. A terapia é um espaço onde você pode, muitas vezes pela primeira vez, ser ouvido e praticar a expressão honesta dos seus sentimentos. Esse processo ajuda a reconstruir a confiança na própria voz e a desenvolver formas mais genuínas de se comunicar nos seus relacionamentos."
   - question: "Comunicação honesta funciona quando só um dos lados quer?"
     answer: "É mais difícil, mas ainda assim faz diferença. Quando uma pessoa muda a forma como se comunica, parando de acusar e começando a expressar o que sente, isso frequentemente convida o outro a responder de forma diferente também. Nem sempre funciona, mas abre uma possibilidade que o silêncio não abre."
   - question: "No trabalho, vale a pena tentar ser honesto sobre o que sente?"
@@ -214,7 +214,7 @@ Em Vitória, é comum ver pessoas que funcionam muito bem por fora, dando conta 
 <h2>Um convite à honestidade que cura</h2>
 
 <p>
-Se você carrega conversas que nunca aconteceram, sentimentos que ficaram presos, ou a sensação de que seus vínculos poderiam ser mais genuínos, talvez esse seja o momento de cuidar disso. Não para consertar, mas para criar espaço. Para se ouvir. Para ser ouvido.
+Se você carrega conversas que nunca aconteceram ou sentimentos que ficaram presos, a terapia pode ser um lugar para começar a falar deles. Não para consertar, mas para se ouvir e ser ouvido.
 </p>
 
 <p>

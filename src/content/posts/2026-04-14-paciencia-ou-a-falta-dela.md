@@ -10,7 +10,7 @@ image: "/images/blog/paciencia-ou-a-falta-dela.webp"
 published: true
 altText: "Duas silhuetas humanas sentadas frente a frente com um fio de luz turquesa se formando lentamente entre as mãos, enquanto ao redor fragmentos acelerados passam borrados — metáfora da paciência como resistência num mundo acelerado, post sobre impaciência e ansiedade."
 schemaType: "BlogPosting"
-lastReviewed: "2026-04-14"
+lastReviewed: "2026-12-27"
 tags:
   - "Saúde Mental"
   - "Tempo"
@@ -117,9 +117,9 @@ Se você vive em Vitória, talvez reconheça esse ritmo nos lugares óbvios — 
 
 <section class="cta">
 
-## Um convite
+## Se quiser conversar
 
-Se você se reconheceu neste texto — no botão do elevador, na conversa em que já estava formulando a resposta enquanto o outro falava, na sensação de que o mundo está rápido demais para você —, talvez valha olhar com mais calma para essa parte. Não como falha a corrigir, mas como pista do tipo de vida que você está, mesmo sem querer, vivendo.
+Se você se reconheceu no botão do elevador ou na resposta que já estava pronta enquanto o outro falava, talvez valha olhar com mais calma para isso. Não como falha a corrigir, mas como pista do tipo de vida que você está vivendo, mesmo sem querer.
 
 [Conheça meu trabalho](/sobre/) -
 [Como funciona a psicoterapia](/servicos/psicoterapia-individual/) -

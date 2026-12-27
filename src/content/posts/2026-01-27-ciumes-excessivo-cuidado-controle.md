@@ -11,7 +11,7 @@ publishedOrder: 4
 readTime: "8 min de leitura"
 image: "/images/blog/ciumes-excessivo-cuidado-controle.webp"
 published: true
-lastReviewed: "2026-12-22"
+lastReviewed: "2026-12-27"
 tags:
   - "Relacionamentos"
   - "Ciúmes"
@@ -39,10 +39,10 @@ Sentir ciúmes de vez em quando é humano. Faz parte de querer proteger algo que
 </p>
 
 <section>
-<h2>A raiz do ciúmes: não é sobre o outro, é sobre você</h2>
+<h2>O que o ciúme pode estar dizendo</h2>
 
 <p>
-É difícil ouvir isso, especialmente se você está vivendo essa angústia. Mas, na maioria das vezes, o ciúmes excessivo não nasce de fatos, e sim de uma dor interna: a sensação de não ser suficiente.
+Na maioria das vezes, o ciúme excessivo não nasce de fatos, e sim de uma dor interna: a sensação de não ser suficiente. Pode ser difícil ouvir isso, especialmente se você está vivendo essa angústia.
 </p>
 
 <p>
@@ -50,7 +50,7 @@ Quando não nos sentimos seguros em nós mesmos, passamos a buscar no outro a co
 </p>
 
 <p>
-A Abordagem Centrada na Pessoa (ACP), desenvolvida por Carl Rogers, nos ajuda a entender esse movimento. Rogers falava sobre a <strong>necessidade de aceitação positiva</strong>, isto é, o quanto precisamos nos sentir aceitos para florescer. Quando essa aceitação não foi bem construída (seja na infância, em relacionamentos passados ou em outros contextos), tendemos a buscar no parceiro uma validação que, na verdade, só pode vir de dentro.
+A Abordagem Centrada na Pessoa (ACP), desenvolvida por Carl Rogers, nos ajuda a entender esse movimento. Rogers falava sobre a <strong>necessidade de aceitação positiva</strong>, isto é, o quanto precisamos nos sentir aceitos para florescer. Quando essa aceitação não foi bem construída (seja na infância, em relacionamentos passados ou em outros contextos), tendemos a cobrar do parceiro uma segurança que ele, sozinho, não consegue dar.
 </p>
 </section>
 
@@ -99,7 +99,7 @@ E aqui cabe uma observação delicada: quando o ciúmes vem acompanhado de <stro
 <ol>
 <li><strong>Acolha o sentimento, mas não obedeça a ele.</strong> Sentir ciúmes não significa que você precisa agir. Respire antes de reagir.</li>
 <li><strong>Investigue a origem.</strong> Pergunte-se: "O que esse ciúmes está tentando me dizer sobre mim mesmo(a)?". Muitas vezes, ele fala de feridas antigas.</li>
-<li><strong>Construa segurança interna.</strong> Isso é um processo, e a terapia pode ser um espaço seguro para trilhá-lo.</li>
+<li><strong>Construa segurança interna.</strong> Isso é um processo, e a terapia pode ajudar.</li>
 <li><strong>Converse com honestidade.</strong> Se possível, fale com seu parceiro sobre o que você sente, sem acusações. Vulnerabilidade conecta; cobranças afastam.</li>
 </ol>
 </section>
@@ -112,7 +112,7 @@ Falar sobre ciúmes não é fácil. Existe vergonha, medo de ser visto como "pos
 </p>
 
 <p>
-No meu consultório em Jardim da Penha, em Vitória, atendo pessoas que vivem esse e outros <a href="/experiencia/relacionamento/">conflitos nos relacionamentos</a>, de ambos os lados. A terapia não é um tribunal. É um espaço de escuta, onde você pode explorar suas inseguranças sem julgamento e, aos poucos, construir uma relação mais saudável consigo e com quem você ama.
+No meu consultório em Jardim da Penha, em Vitória, atendo pessoas que vivem esse e outros <a href="/experiencia/relacionamento/">conflitos nos relacionamentos</a>, de ambos os lados. A terapia não é um tribunal. É um espaço de escuta, onde você pode falar das suas inseguranças e, aos poucos, construir uma relação mais saudável consigo e com quem você ama.
 </p>
 
 <p>

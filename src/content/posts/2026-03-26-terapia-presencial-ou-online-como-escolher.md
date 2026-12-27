@@ -201,18 +201,7 @@ Se ainda estiver em dúvida, você não precisa decidir tudo sozinho antes de co
 
 
 <section class="note">
-<h3>Para quem este conteúdo serve</h3>
-<p>Este artigo é para pessoas que vivenciam a dúvida entre terapia presencial e online e como escolher o formato mais sustentável e buscam entender melhor o que estão sentindo. Não substitui um acompanhamento clínico.</p>
-</section>
-
-<section class="note">
-<h3>Quando buscar ajuda profissional</h3>
-<p>Se a dificuldade de começar está ligada a dúvidas sobre formato, rotina ou logística, e isso está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
-</section>
-
-<section class="note">
-<h3>Limites deste conteúdo</h3>
-<p>Este texto informa e acolhe, mas não realiza avaliação clínica. Cada experiência é única e merece ser escutada no seu próprio contexto.</p>
+<p>Este texto informa e não substitui um acompanhamento. Se o que você vive está pesando, pode me escrever.</p>
 </section>
 
 <section class="cta">

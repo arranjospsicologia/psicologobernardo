@@ -10,7 +10,7 @@ image: "/images/blog/abertura-a-experiencia-rogers.webp"
 published: true
 altText: "Ilustração abstrata em turquesa e bege de uma forma orgânica que se abre gradualmente, como pétalas se desdobrando, representando abertura interior e receptividade emocional"
 schemaType: "Article"
-lastReviewed: "2026-04-06"
+lastReviewed: "2026-12-27"
 tags:
   - "Abordagem Centrada na Pessoa"
   - "Carl Rogers"
@@ -173,7 +173,7 @@ E essa distinção importa, porque vivemos numa época em que "ser autêntico" v
 
 <section class="note">
 <h3>Quando buscar ajuda profissional</h3>
-<p>Se você percebe que vive com uma tensão constante, que evita olhar para o que sente, ou que a ansiedade interfere na sua rotina e nos seus relacionamentos, pode ser útil ter um espaço terapêutico para explorar isso com cuidado e sem julgamento.</p>
+<p>Se você percebe que vive com uma tensão constante, que evita olhar para o que sente, ou que a ansiedade interfere na sua rotina e nos seus relacionamentos, pode ser útil ter um espaço terapêutico para explorar isso com cuidado.</p>
 </section>
 
 <section class="note">
@@ -182,10 +182,10 @@ E essa distinção importa, porque vivemos numa época em que "ser autêntico" v
 </section>
 
 <section class="cta">
-<h2>Um convite à presença</h2>
+<h2>Se quiser conversar</h2>
 
 <p>
-Se algo neste texto tocou em algo que você reconhece na sua própria experiência, talvez valha a pena explorar isso com mais calma. No consultório em Jardim da Penha, em Vitória (ES), ou por <a href="/servicos/terapia-online/">atendimento online</a>, o espaço terapêutico pode ser um lugar onde você não precisa se proteger de si mesmo.
+Se você reconheceu algo da sua própria experiência neste texto, pode me escrever. Atendo presencialmente em Jardim da Penha, em Vitória, e online.
 </p>
 
 <p>

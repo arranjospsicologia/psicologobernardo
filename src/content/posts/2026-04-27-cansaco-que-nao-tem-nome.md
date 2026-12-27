@@ -10,7 +10,7 @@ image: "/images/blog/cansaco-que-nao-tem-nome.webp"
 published: true
 altText: "Silhueta humana sentada em posição serena, com luz turquesa suave emanando do interior como vapor, enquanto fragmentos de coral e âmbar se dissipam ao redor — metáfora do esgotamento que chega depois de períodos intensos mesmo quando tudo parece bem."
 schemaType: "BlogPosting"
-lastReviewed: "2026-04-27"
+lastReviewed: "2026-12-27"
 tags:
   - "Saúde Mental"
   - "Esgotamento"
@@ -105,9 +105,9 @@ A <a href="/psicoterapia/trabalho-interno-vs-performance/">terapia oferece um es
 
 <section class="cta">
 
-## Um convite
+## Se quiser conversar
 
-Se você reconheceu algo neste texto — no cansaço sem nome ou na dificuldade de se sentir autorizado a parar — talvez valha reservar um espaço para isso. Não porque algo esteja errado, mas porque você está certo o suficiente para merecer atenção.
+Se você reconheceu algo neste texto, no cansaço sem nome ou na dificuldade de se autorizar a parar, pode me escrever. Não precisa ter algo errado com você para isso merecer atenção.
 
 [Conheça meu trabalho](/sobre/) -
 [Como funciona a psicoterapia](/servicos/psicoterapia-individual/) -

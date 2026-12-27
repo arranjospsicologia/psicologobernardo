@@ -29,13 +29,13 @@ legacySlug: "o-silencio-na-terapia"
 ---
 
 <p class="lead">
-O silêncio na terapia muitas vezes é mal compreendido. Vivemos em um mundo, especialmente em cidades agitadas como Vitória, onde o barulho é constante e a rapidez é exigida. Quando entramos no consultório (ou na sala virtual) e o diálogo cessa, é comum sentir um desconforto inicial. "Será que devo falar algo?", "O psicólogo está esperando eu continuar?". Mas o silêncio não é um vazio; ele é uma parte ativa e vital do seu processo terapêutico.
+O silêncio na terapia muitas vezes é mal compreendido. Vivemos em um mundo onde o barulho é constante e a rapidez é exigida. Quando entramos no consultório (ou na sala virtual) e o diálogo cessa, é comum sentir um desconforto inicial. "Será que devo falar algo?", "O psicólogo está esperando eu continuar?". Mas o silêncio não é um vazio; ele é uma parte ativa e vital do seu processo terapêutico.
 </p>
 
 <section>
 <h2>Mais do que apenas "não falar"</h2>
 <p>Na Abordagem Centrada na Pessoa, o silêncio é acolhido como uma forma de comunicação tão potente quanto as palavras. Ele não significa que o assunto acabou, mas muitas vezes que estamos chegando em algo profundo que precisa de tempo para ser sentido, e não apenas racionalizado.</p>
-<p>Quando o silêncio acontece, ele oferece um convite para você olhar para dentro, sem a pressão de ter que performar ou entreter.</p>
+<p>Quando o silêncio acontece, ele oferece um convite para você olhar para dentro, sem a pressão de ter que entreter ninguém.</p>
 </section>
 
 <section class="box">
@@ -53,7 +53,7 @@ O silêncio na terapia muitas vezes é mal compreendido. Vivemos em um mundo, es
 
 <section>
 <h2>O papel do psicólogo no silêncio</h2>
-<p>Se o seu psicólogo fica em silêncio, não é porque ele está distante ou julgando. Pelo contrário. Estamos ali, em "atenção plena", acompanhando você nesse mergulho interno. Interromper um silêncio produtivo pode ser como acordar alguém de um sonho importante; quebra-se o fluxo de descoberta.</p>
+<p>Se fico em silêncio, não é porque estou distante ou julgando. Pelo contrário. Fico ali com você, sem pressa. Interromper um silêncio produtivo pode ser como acordar alguém de um sonho importante; quebra-se o fluxo de descoberta.</p>
 <p>Nossa presença silenciosa é uma forma de dizer: "Estou aqui com você, pode levar o tempo que precisar, este espaço é seguro".</p>
 </section>
 
@@ -65,10 +65,12 @@ O silêncio na terapia muitas vezes é mal compreendido. Vivemos em um mundo, es
 </section>
 
 <section class="cta">
-<h2>Um convite para ser você mesmo</h2>
+<h2>Se o silêncio aparecer</h2>
+
 <p>
 Se o silêncio surgir na sua próxima sessão, tente não brigar com ele. Experimente ficar nele por alguns instantes. Você pode se surpreender com o que ele tem a dizer.
 </p>
+
 <p>
 <a href="/sobre/">Conheça meu trabalho</a> ·
 <a href="/servicos/psicoterapia-individual/">Como funciona a psicoterapia</a> ·

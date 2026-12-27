@@ -151,14 +151,8 @@ Não existe melhor ou pior — são propostas diferentes. Mas se você procura u
 </p>
 
 <p>
-Mas essa frustração é, em si, material terapêutico.
+Se isso frustrar você, pode me dizer. A decisão continua sendo sua, e eu digo com franqueza o que percebo.
 </p>
-
-<ul>
-<li>Por que você quer que alguém decida por você?</li>
-<li>O que acontece se você não tiver certeza?</li>
-<li>Como seria confiar na sua própria capacidade de escolher?</li>
-</ul>
 
 <p>
 A terapia não resolve o problema. Ela ajuda você a se tornar alguém que consegue lidar com o problema.
@@ -199,7 +193,7 @@ Se não são respostas prontas, o que a terapia oferece?
 </p>
 
 <ul>
-<li><strong>Um espaço seguro</strong> para pensar em voz alta, sem medo de julgamento.</li>
+<li><strong>Um lugar</strong> para pensar em voz alta, sem medo de julgamento.</li>
 <li><strong>Autoconhecimento</strong>: entender seus padrões, suas defesas, suas necessidades.</li>
 <li><strong>Clareza emocional</strong>: saber o que você sente (e por quê).</li>
 <li><strong>Autonomia</strong>: a capacidade de tomar decisões alinhadas com quem você é.</li>

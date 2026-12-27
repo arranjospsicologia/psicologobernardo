@@ -12,7 +12,7 @@ publishedOrder: 5
 readTime: "6 min de leitura"
 image: "/images/blog/custo-vida-jardim-da-penha-ansiedade.webp"
 published: true
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Jardim da Penha"
   - "Ansiedade Financeira"
@@ -79,7 +79,7 @@ Muitos vizinhos do seu prédio provavelmente passam por situações parecidas. F
 
 <h3>3. Aproveite o que o bairro dá "de graça"</h3>
 <p>
-Jardim da Penha tem luxos que não custam dinheiro. O <strong>Green Time</strong> (tempo verde) é essencial para reduzir a tensão.
+Jardim da Penha tem luxos que não custam dinheiro. Passar um tempo perto do verde pode ajudar a aliviar a tensão.
 </p>
 <ul>
 <li>Caminhe nas praças do bairro ou no Parque da Pedra da Cebola.</li>
@@ -99,7 +99,7 @@ Se a preocupação com as contas tomou conta da sua rotina a ponto de paralisar 
 </p>
 
 <p>
-No meu consultório, aqui mesmo em Jardim da Penha (na Rua Darcy Grijó), atendo muitas pessoas que vivem desafios semelhantes. A terapia é um espaço seguro para organizar não as contas, mas o que você sente em relação a elas, recuperando sua autonomia.
+No meu consultório, aqui mesmo em Jardim da Penha (na Rua Darcy Grijó), atendo muitas pessoas que vivem desafios semelhantes. A terapia é um lugar para organizar não as contas, mas o que você sente em relação a elas, recuperando sua autonomia.
 </p>
 
 <p>

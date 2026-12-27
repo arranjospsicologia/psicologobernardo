@@ -10,7 +10,7 @@ image: "/images/blog/apego-ansioso-experiencia-do-vinculo.webp"
 published: true
 altText: "Duas silhuetas humanas estilizadas em bege ligadas por uma linha turquesa esticada como um elástico, representando a experiência do vínculo ansioso na terapia centrada na pessoa."
 schemaType: "Article"
-lastReviewed: "2026-12-22"
+lastReviewed: "2026-12-27"
 tags:
   - "Saúde Mental"
   - "Relacionamentos"
@@ -77,7 +77,7 @@ Pior: quando o foco vai para "consertar o apego ansioso", o que está sendo vivi
 
 Na <a href="/acp/abordagem-centrada-pessoa/">Abordagem Centrada na Pessoa</a>, o trabalho não é encaixar o cliente em uma categoria e aplicar técnicas para corrigi-la. É oferecer uma relação na qual a pessoa possa, devagar, entrar em contato com o que está vivendo sem precisar consertar antes de entender.
 
-Isso parece pouco, mas não é. Para quem aprendeu cedo que precisava performar segurança para ser aceito, ter um espaço onde pode estar inseguro, ansioso, com medo do abandono, e nada de catastrófico acontecer, é uma experiência nova. O próprio vínculo terapêutico, sustentado ao longo do tempo, vai mostrando ao corpo que existe outra forma de estar perto de alguém.
+Isso parece pouco, mas não é. Para quem aprendeu cedo que precisava aparentar segurança para ser aceito, ter um espaço onde pode estar inseguro, ansioso, com medo do abandono, e nada de catastrófico acontecer, é uma experiência nova. O próprio vínculo terapêutico, sustentado ao longo do tempo, vai mostrando ao corpo que existe outra forma de estar perto de alguém.
 
 A mudança, quando vem, não tem o formato de "agora não sou mais apego ansioso". Costuma vir em coisas mais discretas: conseguir esperar uma resposta sem já montar a história toda na cabeça, perceber no meio de um aperto no peito que ele é antigo e talvez nem seja sobre essa pessoa específica, conversar sobre o que se está sentindo com menos urgência. Ter menos momentos dos quais a gente vai se arrepender depois.
 
@@ -114,9 +114,9 @@ A terapia, quando funciona, é exatamente esse espaço. Não promete que você v
 
 <section class="cta">
 
-## Um convite
+## Se quiser conversar
 
-Se você leu até aqui e algo te tocou, talvez o próximo passo não seja procurar mais um conteúdo sobre apego ansioso na internet. Talvez seja conversar, ao vivo, com alguém treinado para escutar isso sem precisar consertar antes de entender.
+Se algo neste texto tocou você, pode me escrever. Conversamos sobre o que você vive nos seus vínculos, sem pressa de consertar antes de entender.
 
 [Conheça meu trabalho](/sobre/) -
 [Como funciona a psicoterapia](/servicos/psicoterapia-individual/) -

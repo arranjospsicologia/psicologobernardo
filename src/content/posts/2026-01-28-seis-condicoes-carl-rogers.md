@@ -23,7 +23,7 @@ faq:
   - question: "As seis condições substituem técnicas terapêuticas?"
     answer: "Na visão de Rogers, sim. Ele acreditava que nenhuma técnica específica era necessária se essas condições estivessem presentes. A relação, por si só, é terapêutica. Outras abordagens usam técnicas adicionais, mas na ACP, o foco está na qualidade do encontro humano."
   - question: "Preciso conhecer essas condições para fazer terapia?"
-    answer: "Não. A maioria das pessoas não conhece esses termos e mesmo assim se beneficia da terapia. Mas entender o que faz uma relação terapêutica funcionar pode ajudar você a reconhecer quando está em um espaço seguro, e quando não está."
+    answer: "Não. A maioria das pessoas não conhece esses termos e mesmo assim se beneficia da terapia. Mas entender o que faz uma relação terapêutica funcionar pode ajudar você a reconhecer quando essa relação está fazendo bem a você, e quando não está."
   - question: "A terapia online oferece essas mesmas condições?"
     answer: "Sim. As seis condições não dependem de um espaço físico, mas da qualidade da relação. A terapia online pode ser tão eficaz quanto a presencial, desde que terapeuta e cliente consigam estabelecer contato psicológico genuíno."
   - question: "Quanto tempo leva para essas condições 'funcionarem'?"
@@ -150,14 +150,10 @@ Essas não são perguntas técnicas. São percepções do corpo, da intuição. 
 </section>
 
 <section class="cta">
-<h2>Um convite à autenticidade</h2>
+<h2>Se quiser conversar</h2>
 
 <p>
-Se você se identificou com esse texto e busca um espaço de escuta onde possa ser você mesmo, sem máscaras e sem julgamento, a terapia pode ser esse lugar.
-</p>
-
-<p>
-No meu consultório em Jardim da Penha, em Vitória (ES), procuro oferecer essas condições que Rogers descreveu: empatia, aceitação e autenticidade. Para que você possa ser quem você é.
+No meu consultório em Jardim da Penha, em Vitória, e online, procuro oferecer as condições que Rogers descreveu: empatia, aceitação e autenticidade. Se você busca um lugar assim, pode me escrever.
 </p>
 
 <p>

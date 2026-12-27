@@ -10,7 +10,7 @@ image: "/images/blog/depressao-tristeza-profunda-isolamento.webp"
 published: true
 altText: "Silhueta humana estilizada em bege sentada no canto de um espaço amplo e vazio, com um fio turquesa tênue conectando-a a uma segunda silhueta distante, representando o vínculo possível mesmo na solidão da depressão."
 schemaType: "Article"
-lastReviewed: "2026-08-17"
+lastReviewed: "2026-12-27"
 tags:
   - "Saúde Mental"
   - "Depressão"
@@ -21,11 +21,11 @@ faq:
   - question: "Por que quem está deprimido tende a se isolar?"
     answer: "O isolamento acontece por vários caminhos. A energia diminui, e manter conversas ou encontros passa a custar muito. Muitas pessoas sentem que não querem ser um peso, ou que ninguém entenderia o que estão vivendo. O próprio interesse pelas pessoas se reduz, e o silêncio começa a parecer mais seguro do que qualquer interação. Esse ciclo se retroalimenta: quanto mais isolamento, mais difícil fica voltar."
   - question: "Falar sobre o que sinto pode realmente ajudar?"
-    answer: "Sim. Ser escutado sem julgamento permite que a pessoa comece a se reconhecer no que diz, em vez de ficar presa no que pensa sozinha. Na experiência clínica, quando alguém consegue nomear o que sente, algo começa a se mover por dentro. A fala não resolve tudo, mas costuma abrir espaço para que o sofrimento deixe de ser só silêncio."
+    answer: "Sim. Ser escutado de verdade permite que a pessoa comece a se reconhecer no que diz, em vez de ficar presa no que pensa sozinha. Na experiência clínica, quando alguém consegue nomear o que sente, algo começa a se mover por dentro. A fala não resolve tudo, mas costuma abrir espaço para que o sofrimento deixe de ser só silêncio."
   - question: "Quando devo procurar ajuda profissional para depressão?"
     answer: "Quando os sintomas afetam sua capacidade de trabalhar, dormir, comer, cuidar de si ou manter vínculos por mais de duas semanas, faz sentido procurar alguém que possa escutar você. Se houver pensamentos de que seria melhor não estar aqui, saiba que isso pode mudar, e que ter alguém ao lado faz diferença. O CVV atende pelo 188, 24 horas, gratuitamente."
 references:
-  - "World Health Organization. (2023). Depressive disorder (depression): Key facts. https://www.who.int/news-room/fact-sheets/detail/depression"
+  - "World Health Organization. (2026). Depressive disorder (depression): Key facts. https://www.who.int/news-room/fact-sheets/detail/depression"
   - "Rogers, C. R. (2019). Tornar-se pessoa (6a ed.). Martins Fontes."
 summaryQuestion: "O que acontece quando a tristeza profunda vem junto com a perda de sentido e o afastamento das pessoas?"
 summaryAnswer: >
@@ -54,7 +54,7 @@ O problema é que esse afastamento, que começa como proteção, se transforma e
 
 ## A falta de sentido não é um defeito seu
 
-Perder o sentido da vida não é algo que acontece porque você falhou ou porque é ingrato pelo que tem. É uma das experiências mais documentadas em quadros depressivos e em crises existenciais profundas. A Organização Mundial da Saúde estima que mais de 280 milhões de pessoas no mundo vivem com depressão, e a perda de interesse ou prazer em atividades que antes importavam é um dos sintomas centrais.
+Perder o sentido da vida não é algo que acontece porque você falhou ou porque é ingrato pelo que tem. É uma das experiências mais documentadas em quadros depressivos e em crises existenciais profundas. A Organização Mundial da Saúde estima que cerca de 322 milhões de pessoas no mundo vivem com depressão, e a perda de interesse ou prazer em atividades que antes importavam é um dos sintomas centrais.
 
 O que muitas pessoas descrevem como "não ver sentido" costuma funcionar assim: as coisas que antes organizavam a vida (o trabalho, um projeto, a relação com alguém, uma rotina que trazia alguma satisfação) deixaram de funcionar como âncora. Não necessariamente porque mudaram, mas porque algo dentro de você mudou, e a distância entre o que você vive e o que você sente cresceu sem aviso.
 

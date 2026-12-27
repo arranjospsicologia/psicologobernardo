@@ -123,9 +123,9 @@ Este texto serve a alguns públicos diferentes. A estudantes de psicologia que e
 
 <section class="cta">
 
-## Um convite
+## Se quiser conversar
 
-Se você chegou até aqui por interesse na ACP, talvez já esteja em conversa com essas ideias há algum tempo. Se está pensando em entrar em terapia e queria entender melhor como funciona o trabalho de quem se forma nesta abordagem, está convidado a conversar.
+Se você está pensando em começar terapia e queria entender melhor como trabalha quem segue esta abordagem, pode me escrever.
 
 [Conheça meu trabalho](/sobre/) -
 [Como funciona a psicoterapia](/servicos/psicoterapia-individual/) -

@@ -11,7 +11,7 @@ image: "/images/blog/pessoa-possessiva-o-que-vive-por-baixo.webp"
 published: true
 altText: "Silhueta humana estilizada em bege com as mãos fechadas em torno de uma pequena luz turquesa no peito, que começa a escapar entre os dedos, representando o gesto possessivo como tentativa de proteger algo que se teme perder."
 schemaType: "Article"
-lastReviewed: "2026-12-22"
+lastReviewed: "2026-12-27"
 tags:
   - "Saúde Mental"
   - "Relacionamentos"
@@ -86,7 +86,7 @@ A relação terapêutica oferece um vínculo no qual essa experiência pode acon
 
 ### O que este texto não está dizendo
 
-Vale separar algumas coisas para que o argumento não vire moralismo. Sentir ciúme não é problema; sentir é humano, e o que se faz com o que se sente é que pode merecer atenção. Também não estou dizendo que toda pessoa com comportamentos possessivos é abusiva. Há graus, contextos e intensidades, e reduzir tudo a uma categoria moral atrapalha mais do que ajuda. Por outro lado, entender o próprio padrão não basta para mudá-lo; entender é começo, e a mudança costuma exigir tempo, presença e, com frequência, ajuda profissional. E nada do que está aqui responsabiliza quem está do outro lado por consertar a pessoa possessiva: se o que você vive te custa cedo demais energia, isso também precisa entrar na conversa.
+Vale separar algumas coisas para que o argumento não vire moralismo. Sentir ciúme não é problema; sentir é humano, e o que se faz com o que se sente é que pode merecer atenção. Também não estou dizendo que toda pessoa com comportamentos possessivos é abusiva. Há graus, contextos e intensidades, e reduzir tudo a uma categoria moral atrapalha mais do que ajuda. Por outro lado, entender o próprio padrão não basta para mudá-lo; entender é começo, e a mudança costuma exigir tempo, presença e, com frequência, ajuda profissional. E nada do que está aqui responsabiliza quem está do outro lado por consertar a pessoa possessiva: se o que você vive te custa energia demais, isso também precisa entrar na conversa.
 
 </section>
 
@@ -113,9 +113,9 @@ Isso vale tanto para quem reconhece o padrão em si mesmo quanto para quem o viv
 
 <section class="cta">
 
-## Um convite
+## Se quiser conversar
 
-Se você se reconheceu em algum trecho deste texto, em qualquer dos dois lados, talvez o próximo passo não seja mais leitura. Existe um lugar onde isso pode ser dito com calma, sem precisar virar diagnóstico antes de virar conversa.
+Se você se reconheceu em algum trecho, em qualquer dos dois lados, pode me escrever. Conversamos com calma, sem que isso precise virar diagnóstico.
 
 [Conheça meu trabalho](/sobre/) -
 [Como funciona a psicoterapia](/servicos/psicoterapia-individual/) -

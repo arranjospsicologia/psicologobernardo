@@ -10,7 +10,7 @@ publishedOrder: 1
 readTime: "12 min de leitura"
 image: "/images/blog/crises-existenciais.webp"
 published: true
-lastReviewed: "2026-12-22"
+lastReviewed: "2026-12-27"
 tags:
   - "saude-mental"
   - "autoconhecimento"
@@ -22,7 +22,7 @@ faq:
   - question: "Crise existencial é o mesmo que depressão?"
     answer: "Não necessariamente. Podem coexistir, mas são coisas diferentes. A crise existencial é uma pergunta sobre sentido; a depressão é um estado prolongado de sofrimento. Se os sintomas forem intensos, procure avaliação profissional."
   - question: "Como sair de uma crise de sentido?"
-    answer: "Não existe atalho. Mas a terapia pode ser um espaço para explorar essas perguntas sem pressa, sem julgamento. Aos poucos, novas direções surgem — não de fora, mas de uma escuta interna mais profunda."
+    answer: "Não existe atalho. Mas a terapia pode ser um espaço para explorar essas perguntas sem pressa. Aos poucos, novas direções surgem — não de fora, mas de uma escuta interna mais profunda."
   - question: "Quanto tempo dura uma crise existencial?"
     answer: "Varia. Pode durar semanas, meses, às vezes mais. Não há prazo. O importante é não atravessar sozinho e respeitar seu ritmo. A pressa de 'resolver logo' pode atrapalhar mais do que ajudar."
 legacySlug: "crises-existenciais"
@@ -67,7 +67,7 @@ legacySlug: "crises-existenciais"
 
 <p>A psicoterapia centrada na pessoa ajuda você a compreender esse momento sem pressa e sem respostas prontas. Com empatia e presença, o processo permite redescobrir valores, escolhas e formas mais autênticas de viver.</p>
 
-<p>Na terapia, você não vai encontrar uma fórmula mágica que resolva tudo. Mas vai encontrar algo muito mais valioso: um espaço seguro para se ouvir de verdade.</p>
+<p>Na terapia, você não vai encontrar uma fórmula mágica que resolva tudo. Mas vai encontrar algo muito mais valioso: um lugar para se ouvir de verdade.</p>
 
 <h3>Como a terapia ajuda em crises existenciais</h3>
 
@@ -110,7 +110,7 @@ legacySlug: "crises-existenciais"
 <h2>Um espaço para as perguntas difíceis</h2>
 
 <p>
-Se você está se perguntando “e agora?”, a terapia pode ser um lugar para explorar esse momento sem pressa, sem julgamento e sem respostas prontas.
+Se você está se perguntando “e agora?”, a terapia pode ser um lugar para explorar esse momento sem pressa e sem respostas prontas.
 </p>
 
 <p>

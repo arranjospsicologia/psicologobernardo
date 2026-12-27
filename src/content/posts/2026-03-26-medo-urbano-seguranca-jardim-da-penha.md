@@ -28,7 +28,7 @@ faq:
   - question: "Medo urbano pode piorar com o tempo?"
     answer: "Pode. Quando a pessoa passa a evitar cada vez mais lugares e horários, o corpo aprende que sair é sempre perigoso, e a sensação de ameaça tende a aumentar."
   - question: "Terapia ajuda mesmo quando o risco da cidade é real?"
-    answer: "Ajuda, sim. A terapia não nega o contexto urbano, mas pode ajudar a diferenciar risco real de alerta crônico, reduzir evitação e recuperar liberdade com mais critério."
+    answer: "Ajuda, sim. A terapia não nega o contexto urbano. Ela é um lugar para falar do que esse medo tem feito com você e com a sua rotina."
   - question: "Quando vale procurar avaliação médica ou psicológica?"
     answer: "Vale procurar ajuda quando o medo começa a afetar rotina, sono, trabalho, estudo, convívio ou quando surgem sintomas físicos intensos ligados a saídas e deslocamentos."
 references:
@@ -119,25 +119,14 @@ A <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a> é um
 </section>
 
 <section class="note">
-<h3>Para quem este conteúdo serve</h3>
-<p>Este artigo é para pessoas que vivenciam medo urbano, evitação ou sensação de insegurança crônica na cidade e buscam entender melhor o que estão sentindo. Não substitui um acompanhamento clínico.</p>
-</section>
-
-<section class="note">
-<h3>Quando buscar ajuda profissional</h3>
-<p>Se o medo de circular, a evitação de lugares ou a hipervigilância está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
-</section>
-
-<section class="note">
-<h3>Limites deste conteúdo</h3>
-<p>Este texto informa e acolhe, mas não realiza avaliação clínica. Cada experiência é única e merece ser escutada no seu próprio contexto.</p>
+<p>Este texto informa e não substitui um acompanhamento. Se o que você vive está pesando, pode me escrever.</p>
 </section>
 
 <section class="cta">
 <h2>Se a cidade está ficando pequena demais para você, vale olhar para isso</h2>
 
 <p>
-Se a sensação de insegurança tem reduzido sua liberdade, seus encontros e sua capacidade de circular com algum descanso, a terapia pode ajudar a diferenciar risco real, alerta aprendido e sofrimento acumulado. O objetivo não é negar a cidade, é voltar a habitá-la com mais recurso interno.
+Se a insegurança tem reduzido sua liberdade e seus encontros, a terapia pode ser um lugar para falar do que esse medo tem feito com você.
 </p>
 
 <p>

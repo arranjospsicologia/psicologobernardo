@@ -167,10 +167,13 @@ Escolher um psicólogo é também escolher um espaço de cuidado: um tempo da su
 e construir mais clareza por dentro.
 </p>
 <p>
+Basta me escrever pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão.
+</p>
+<p>
 <a href="/sobre/">Conheça meu trabalho</a>
 ·
 <a href="/servicos/psicoterapia-individual/">Como funciona a psicoterapia</a>
 ·
-<a href="/contato/">Agendar / tirar dúvidas</a>
+<a href="/contato/">Entrar em contato</a>
 </p>
 </section>

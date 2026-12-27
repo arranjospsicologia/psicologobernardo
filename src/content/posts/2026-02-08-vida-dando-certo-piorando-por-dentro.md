@@ -16,7 +16,6 @@ lastReviewed: "2026-12-27"
 tags:
   - "Saúde Mental"
   - "Vazio Existencial"
-  - "Alta Renda"
   - "Autoconhecimento"
   - "Vitória ES"
 faq:
@@ -155,7 +154,7 @@ E você já é grato. Não é ingratidão o que você sente. É desconexão.
 </p>
 
 <p>
-Por isso, muitas vezes o consultório de terapia se torna o único lugar onde isso pode ser dito sem julgamento. Um espaço onde você não precisa <a href="/acp/aceitacao-incondicional">convencer ninguém de que seu sofrimento é legítimo</a>.
+Por isso, muitas vezes o consultório de terapia se torna o único lugar onde isso pode ser dito. Um espaço onde você não precisa <a href="/acp/aceitacao-incondicional">convencer ninguém de que seu sofrimento é legítimo</a>.
 </p>
 </section>
 

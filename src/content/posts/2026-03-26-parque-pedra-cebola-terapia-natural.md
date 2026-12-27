@@ -14,7 +14,7 @@ image: "/images/blog/parque-pedra-cebola-terapia-natural.webp"
 published: true
 altText: "Formas orgânicas fluidas em tons de verde e turquesa sobre fundo bege claro, representando a natureza do Parque Pedra da Cebola como recurso para regulação emocional em Vitória."
 schemaType: "Article"
-lastReviewed: "2026-03-26"
+lastReviewed: "2026-12-27"
 tags:
   - "Pedra da Cebola"
   - "Saúde Mental"
@@ -90,7 +90,7 @@ Não precisa transformar o parque em mais uma tarefa de autocuidado. Costuma fun
 </ul>
 
 <p>
-Se a ideia de sair de casa anda difícil, talvez ajude começar por um passo pequeno e complementar está leitura com <a href="/saude-mental/onde-cuidar-saude-mental-jardim-da-penha/">este guia de espaços de cuidado em Jardim da Penha</a> e com o texto sobre <a href="/saude-mental/medo-urbano-seguranca-jardim-da-penha/">medo urbano e evitação</a>.
+Se a ideia de sair de casa anda difícil, talvez ajude começar por um passo pequeno e complementar esta leitura com <a href="/saude-mental/onde-cuidar-saude-mental-jardim-da-penha/">este guia de espaços de cuidado em Jardim da Penha</a> e com o texto sobre <a href="/saude-mental/medo-urbano-seguranca-jardim-da-penha/">medo urbano e evitação</a>.
 </p>
 </section>
 
@@ -114,24 +114,13 @@ A <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a> pode 
 </p>
 
 <p>
-Especialmente para quem vive entre UFES, Jardim da Penha e Mata da Praia, o valor de um recurso local assim está também na viabilidade. O cuidado tende a contínuar mais quando cabe na geografia real da vida.
+Especialmente para quem vive entre UFES, Jardim da Penha e Mata da Praia, o valor de um recurso local assim está também na viabilidade. O cuidado tende a continuar mais quando cabe na geografia real da vida.
 </p>
 </section>
 
 
 <section class="note">
-<h3>Para quem este conteúdo serve</h3>
-<p>Este artigo é para pessoas que vivenciam sobrecarga, busca por regulação emocional ou necessidade de pausa e buscam entender melhor o que estão sentindo. Não substitui um acompanhamento clínico.</p>
-</section>
-
-<section class="note">
-<h3>Quando buscar ajuda profissional</h3>
-<p>Se o cansaço, a hiperestimulação ou o desânimo está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
-</section>
-
-<section class="note">
-<h3>Limites deste conteúdo</h3>
-<p>Este texto informa e acolhe, mas não realiza avaliação clínica. Cada experiência é única e merece ser escutada no seu próprio contexto.</p>
+<p>Este texto informa e não substitui um acompanhamento. Se o que você vive está pesando, pode me escrever.</p>
 </section>
 
 <section class="cta">

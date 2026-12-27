@@ -1,7 +1,7 @@
 ---
 slug: "esperar-piorar-sai-mais-caro"
-title: "Por que você não precisa esperar piorar para fazer terapia"
-description: "Você não precisa estar em crise para buscar terapia. O cuidado preventivo com a saúde mental evita que o desgaste acumulado se transforme em colapso."
+title: "Preciso estar mal para fazer terapia?"
+description: "Você não precisa estar em crise para buscar terapia. Às vezes, basta um desconforto que você ainda não sabe nomear e quer entender melhor."
 category: "psicoterapia"
 categoryLabel: "Psicoterapia"
 date: "2026-02-18"
@@ -17,7 +17,6 @@ tags:
   - "Psicoterapia"
   - "Terapia Preventiva"
   - "Prevenção Saúde Mental"
-  - "Alta Renda"
   - "Vitória ES"
 faq:
   - question: "Preciso estar em crise para fazer terapia?"
@@ -27,7 +26,7 @@ faq:
   - question: "Como saber se preciso de terapia se está tudo bem?"
     answer: "Se 'tudo bem' vem acompanhado de insônia, irritação constante, perda de interesse, distanciamento dos outros ou sensação de vazio, talvez algo esteja pedindo atenção. A ausência de crise não significa ausência de sofrimento."
   - question: "Quanto custa esperar demais para começar terapia?"
-    answer: "O custo nem sempre é financeiro. Pode ser relacional (vínculos que se deterioram), profissional (burnout que exige afastamento) ou emocional (um colapso que poderia ter sido evitado)."
+    answer: "O custo nem sempre é financeiro. Pode ser relacional (vínculos que se deterioram), profissional (burnout que exige afastamento) ou emocional (um cansaço que vai se acumulando)."
 references:
   - "Rogers, C. R. (2019). Tornar-se pessoa (6ª ed.). Martins Fontes."
   - "World Health Organization. (2022). Mental health: strengthening our response. https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
@@ -40,10 +39,6 @@ Existe uma lógica que parece fazer sentido: "Se estou dando conta, para quê me
 
 <p>
 <strong>Terapia preventiva é o cuidado com a saúde mental antes que o sofrimento se torne uma crise.</strong> Não se trata de esperar o corpo gritar para então prestar atenção. É reconhecer que o desgaste acumulado, por mais silencioso que seja, também pesa - e que você pode cuidar de si antes de estar no limite.
-</p>
-
-<p>
-Mas existe um custo invisível nessa espera. E ele costuma ser maior do que o de começar.
 </p>
 
 <section>
@@ -71,7 +66,7 @@ Muitas vezes, o que te impede de buscar terapia não é a ausência de necessida
 </section>
 
 <section>
-<h2>O custo invisível de esperar</h2>
+<h2>O que vai se acumulando</h2>
 
 <p>
 O <a href="/saude-mental/burnout-o-que-e-quando-corpo-para/">desgaste emocional</a> funciona por acúmulo. Não é um evento dramático - é uma erosão lenta. Semana após semana, você engole o que incomoda, adapta-se ao que não cabe, ignora sinais que o corpo tenta dar. E como "está tudo bem" por fora, ninguém percebe. Às vezes, nem você.
@@ -154,7 +149,7 @@ E muitas vezes, é justamente nesse espaço que as coisas mais importantes apare
 <h2>Cuidar de si não precisa esperar uma crise</h2>
 
 <p>
-Se algo nesse texto fez sentido para você, talvez esse seja o sinal que faltava. Não precisa ser uma decisão definitiva. Pode ser só o começo de uma conversa.
+Se algo neste texto fez sentido para você, pode me escrever. Não precisa ser uma decisão definitiva. Pode ser só o começo de uma conversa.
 </p>
 
 <p>

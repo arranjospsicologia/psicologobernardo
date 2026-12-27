@@ -11,7 +11,7 @@ readTime: "8 min de leitura"
 image: "/images/blog/vinculos-liquidos-intimidade-digital.webp"
 published: true
 altText: "Ilustração abstrata de duas silhuetas humanas se conectando - uma formada por pixels fragmentados representando conexões digitais, outra com formas orgânicas representando intimidade real"
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Relacionamentos"
   - "Intimidade"
@@ -22,7 +22,7 @@ faq:
   - question: "Vínculos líquidos significam que estou fazendo algo errado?"
     answer: "Não necessariamente. Vínculos líquidos são uma característica da nossa época, não uma falha pessoal. A questão não é culpa, mas consciência: ao perceber esse padrão, você pode escolher caminhos diferentes."
   - question: "Terapia ajuda a construir relacionamentos mais profundos?"
-    answer: "Sim. A terapia oferece um espaço seguro para entender seus padrões de vínculo, trabalhar medos de vulnerabilidade e aprender formas mais autênticas de se relacionar."
+    answer: "Sim. A terapia é um lugar para entender seus padrões de vínculo, trabalhar medos de vulnerabilidade e aprender formas mais autênticas de se relacionar."
   - question: "É possível ter intimidade em relacionamentos online?"
     answer: "É possível, mas exige intencionalidade. Relacionamentos à distância ou mediados pela tecnologia podem ter profundidade, desde que haja espaço para vulnerabilidade e escuta real, não apenas trocas rápidas."
   - question: "Como saber se um vínculo é líquido ou profundo?"
@@ -52,7 +52,7 @@ Vivemos em uma cultura que valoriza a praticidade, a velocidade e a descartabili
 </p>
 
 <p>
-Nas redes sociais, relacionamos com versões editadas do outro. Curtidas, comentários rápidos e mensagens de áudio substituem conversas profundas. O resultado? Muitas interações, pouca intimidade. A quantidade engana: cem reações em um post não equivalem a uma pessoa que realmente te conhece.
+Nas redes sociais, nos relacionamos com versões editadas do outro. Curtidas, comentários rápidos e mensagens de áudio substituem conversas profundas. O resultado? Muitas interações, pouca intimidade. A quantidade engana: cem reações em um post não equivalem a uma pessoa que realmente te conhece.
 </p>
 
 <p>
@@ -64,7 +64,7 @@ Além disso, o medo da vulnerabilidade nos leva a manter uma distância de segur
 <h2>O que é intimidade real?</h2>
 
 <p>
-<strong>Intimidade real é a experiência de ser visto e aceito como você é</strong>, sem máscaras e sem precisar performar. É quando você pode falar sobre suas fraquezas e o outro não sai correndo. É quando o silêncio não é incômodo, e a presença já diz muito.
+<strong>Intimidade real é a experiência de ser visto e aceito como você é</strong>, sem máscaras. É quando você pode falar sobre suas fraquezas e o outro não sai correndo. É quando o silêncio não é incômodo, e a presença já diz muito.
 </p>
 
 <p>
@@ -124,7 +124,7 @@ Relacionamentos reais têm atrito. Evitar todo desentendimento é evitar também
 
 <h3>5. Busque espaços de escuta</h3>
 <p>
-Às vezes, precisamos de alguém de fora para nos ajudar a olhar para o que estamos vivendo. A terapia é um desses espaços: um lugar onde você pode ser ouvido sem julgamento, e reaprender a confiar e se abrir.
+Às vezes, precisamos de alguém de fora para nos ajudar a olhar para o que estamos vivendo. A terapia é um desses espaços: um lugar onde você pode ser ouvido e reaprender a confiar e se abrir.
 </p>
 </section>
 

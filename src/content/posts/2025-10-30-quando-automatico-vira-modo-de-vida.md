@@ -10,7 +10,7 @@ publishedOrder: 1
 readTime: "10 min de leitura"
 image: "/images/blog/quando-automatico-vira-modo-de-vida.webp"
 published: true
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "autoconhecimento"
   - "saude-mental"
@@ -72,7 +72,7 @@ legacySlug: "quando-automatico-vira-modo-de-vida"
 
 <p>Na ACP, eu não vou te dar uma lista de metas prontas ou um roteiro de "como viver melhor". O que a gente faz junto é criar espaço pra você se ouvir. Pra você reconhecer o que está sentindo, o que quer, o que precisa — e o que está atrapalhando essa escuta.</p>
 
-<p>Exploramos juntos o que <strong>funciona pra você</strong>: organização, pausas, conversas difíceis, escolhas. O ritmo é seu. A direção também. Meu papel é estar presente, sem julgamento, enquanto você reconstrói essa conexão consigo mesmo.</p>
+<p>Exploramos juntos o que <strong>funciona pra você</strong>: organização, pausas, conversas difíceis, escolhas. O ritmo é seu. A direção também. Meu papel é estar presente enquanto você reconstrói essa conexão consigo mesmo.</p>
 
 <h2>E se o automático estiver ligado a algo maior?</h2>
 

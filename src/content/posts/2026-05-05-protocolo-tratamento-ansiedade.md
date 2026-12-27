@@ -10,7 +10,7 @@ image: "/images/blog/protocolo-tratamento-ansiedade.webp"
 published: true
 altText: "Silhueta humana de pé com linhas turquesa que se expandem de forma orgânica a partir do peito, enquanto ao redor uma grade geométrica rígida se dissolve, representando a diferença entre protocolo padronizado e processo terapêutico vivo."
 schemaType: "Article"
-lastReviewed: "2026-05-05"
+lastReviewed: "2026-12-27"
 tags:
   - "Psicoterapia"
   - "Ansiedade"
@@ -88,7 +88,7 @@ Isso não é exclusividade da ACP. Outras psicologias humanistas e existenciais 
 
 Aqui é onde muita gente estranha. Porque o acompanhamento na Abordagem Centrada na Pessoa não segue um cronograma de sessões pré-determinado. Não há lista de exercícios para casa. Não há um roteiro que o terapeuta segue por trás das cortinas.
 
-O que existe são <a href="https://counsellingtutor.com/core-conditions/" target="_blank" rel="noopener">condições relacionais</a> que Rogers considerou necessárias e suficientes para a mudança terapêutica: empatia, aceitação incondicional positiva e congruência do terapeuta. Quando essas condições estão presentes na relação, o cliente começa, no seu próprio tempo, a entrar em contato com o que estava sendo negado ou distorcido.
+O que existe são <a href="/acp/seis-condicoes-carl-rogers/">condições relacionais</a> que Rogers considerou necessárias e suficientes para a mudança terapêutica: empatia, aceitação incondicional positiva e congruência do terapeuta. Quando essas condições estão presentes na relação, o cliente começa, no seu próprio tempo, a entrar em contato com o que estava sendo negado ou distorcido.
 
 O processo segue o ritmo da pessoa. Não o ritmo do manual.
 
@@ -151,9 +151,9 @@ A psicologia, como campo, é vasta. Inclui abordagens muito diferentes entre si,
 
 <section class="cta">
 
-## Um convite
+## Se quiser conversar
 
-Se você chegou até aqui procurando um protocolo e encontrou, em vez disso, uma conversa sobre o que a terapia pode ser quando confia na pessoa que você é, talvez isso já diga algo. O espaço terapêutico não precisa de um roteiro pronto. Ele precisa de presença, escuta e tempo.
+Se você chegou até aqui procurando um protocolo e encontrou uma conversa sobre confiar na pessoa que você é, talvez isso já diga algo. Se quiser continuar essa conversa, pode me escrever.
 
 [Conheça meu trabalho](/sobre/) -
 [Como funciona a psicoterapia](/servicos/psicoterapia-individual/) -

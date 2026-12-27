@@ -93,11 +93,11 @@ Se a dificuldade principal hoje é conversar sem escalar rápido, vale complemen
 <h2>Como funciona a terapia de casal?</h2>
 
 <p>
-Na terapia de casal, o foco não é decidir quem está certo. Segundo a abordagem de <a href="https://counsellingtutor.com/counselling-approaches/person-centred-approach/" target="_blank" rel="noopener">Carl Rogers</a>, o trabalho é criar um espaço em que a relação possa ser escutada com mais clareza. Isso inclui o que cada um sente, o que cada um entende do conflito e quais padrões estão se repetindo entre vocês.
+Na terapia de casal, o foco não é decidir quem está certo. Segundo a <a href="/acp/abordagem-centrada-pessoa/">abordagem de Carl Rogers</a>, o trabalho é criar um espaço em que a relação possa ser escutada com mais clareza. Isso inclui o que cada um sente, o que cada um entende do conflito e quais padrões estão se repetindo entre vocês.
 </p>
 
 <p>
-O "paciente" passa a ser o vínculo. Em vez de transformar a sessão em tribunal, a proposta é desacelerar o automatismo da briga, nomear o que está acontecendo e reconstruir condições mínimas para uma conversa menos defensiva. Se quiser entender melhor o enquadre do serviço, a página principal de <a href="/servicos/terapia-de-casal/">terapia de casal</a> explica como esse trabalho acontece.
+A conversa é sobre a relação, e cada um continua sendo escutado. Em vez de transformar a sessão em tribunal, a proposta é desacelerar o automatismo da briga, nomear o que está acontecendo e reconstruir condições mínimas para uma conversa menos defensiva. Se quiser entender melhor o enquadre do serviço, a página principal de <a href="/servicos/terapia-de-casal/">terapia de casal</a> explica como esse trabalho acontece.
 </p>
 </section>
 
@@ -139,18 +139,7 @@ Não existe garantia de resultado rápido, mas existe uma diferença importante 
 
 
 <section class="note">
-<h3>Para quem este conteúdo serve</h3>
-<p>Este artigo é para pessoas que vivenciam dificuldades de comunicação, distância emocional ou conflitos recorrentes no relacionamento e buscam entender melhor o que estão sentindo. Não substitui um acompanhamento clínico.</p>
-</section>
-
-<section class="note">
-<h3>Quando buscar ajuda profissional</h3>
-<p>Se o diálogo deixou de funcionar, os mesmos conflitos se repetem ou a relação ficou burocrática, e isso está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
-</section>
-
-<section class="note">
-<h3>Limites deste conteúdo</h3>
-<p>Este texto informa e acolhe, mas não realiza avaliação clínica. Cada experiência é única e merece ser escutada no seu próprio contexto.</p>
+<p>Este texto informa e não substitui um acompanhamento. Se o que você vive está pesando, pode me escrever.</p>
 </section>
 
 <section class="cta">

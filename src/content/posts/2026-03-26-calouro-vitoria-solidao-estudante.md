@@ -50,7 +50,7 @@ Passar na UFES e se mudar para Vitória pode parecer, de fora, o começo de uma 
 <h2>Por que esse começo costuma doer tanto?</h2>
 
 <p>
-Mudar de cidade para estudar é mais do que trocar de endereço. Segundo dados da <a href="https://www.acha.org/" target="_blank" rel="noopener">American College Health Association</a>, dificuldades de adaptação e solidão estão entre as queixas mais frequentes entre universitários em transição. Você sai de um lugar onde já era conhecido para um espaço em que ainda está tentando descobrir quem é, onde fica, com quem conta e como se sustenta emocionalmente.
+Mudar de cidade para estudar é mais do que trocar de endereço. Dificuldades de adaptação e solidão são queixas comuns entre universitários nessa transição. Você sai de um lugar onde já era conhecido para um espaço em que ainda está tentando descobrir quem é, onde fica, com quem conta e como se sustenta emocionalmente.
 </p>
 
 <p>
@@ -121,25 +121,14 @@ Se você ainda está entendendo como procurar ajuda nessa região, vale ver tamb
 
 
 <section class="note">
-<h3>Para quem este conteúdo serve</h3>
-<p>Este artigo é para pessoas que vivenciam solidão, saudade ou dificuldade de adaptação após mudar de cidade para estudar e buscam entender melhor o que estão sentindo. Não substitui um acompanhamento clínico.</p>
-</section>
-
-<section class="note">
-<h3>Quando buscar ajuda profissional</h3>
-<p>Se a solidão, o isolamento ou a tristeza estão interferindo na rotina, no sono ou nos estudos, e isso está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
-</section>
-
-<section class="note">
-<h3>Limites deste conteúdo</h3>
-<p>Este texto informa e acolhe, mas não realiza avaliação clínica. Cada experiência é única e merece ser escutada no seu próprio contexto.</p>
+<p>Este texto informa e não substitui um acompanhamento. Se o que você vive está pesando, pode me escrever.</p>
 </section>
 
 <section class="cta">
 <h2>Se fizer sentido, você não precisa atravessar esse começo sozinho</h2>
 
 <p>
-Se a adaptação a Vitória e à UFES está mais pesada do que parecia, a terapia pode ser um lugar para organizar essa experiência sem pressa e sem a exigência de já estar bem. O objetivo não é performar maturidade, é criar algum chão para você se ouvir melhor.
+Se a adaptação a Vitória e à UFES está mais pesada do que parecia, a terapia pode ser um lugar para organizar essa experiência sem pressa e sem a exigência de já estar bem. Você não precisa parecer mais adaptado do que está.
 </p>
 
 <p>

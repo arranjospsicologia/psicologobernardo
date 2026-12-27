@@ -33,7 +33,7 @@ faq:
   - question: "A terapia centrada na pessoa tem metas e objetivos definidos?"
     answer: "Não da mesma forma que abordagens diretivas. Na ACP, o processo é guiado pelo que o cliente considera relevante, não por metas impostas externamente. Isso não significa que a terapia seja sem direção: é que a direção emerge de dentro, à medida que o próprio cliente vai se conhecendo melhor."
   - question: "Como a terapia ajuda a me conhecer melhor?"
-    answer: "Ao oferecer um espaço onde você pode falar livremente, sem julgamento, sobre o que realmente importa para você, a terapia cria condições para que coisas até então não percebidas venham à superfície. O autoconhecimento não é ensinado pelo terapeuta: ele surge quando você tem espaço para se ouvir, muitas vezes pela primeira vez."
+    answer: "Ao oferecer um espaço onde você pode falar livremente sobre o que realmente importa para você, a terapia cria condições para que coisas até então não percebidas venham à superfície. O autoconhecimento não é ensinado pelo terapeuta: ele surge quando você tem espaço para se ouvir, muitas vezes pela primeira vez."
 references:
   - "Rogers, C. R. (2019). Tornar-se pessoa (6a ed.). Martins Fontes. (Obra original publicada em 1961)"
   - "Rogers, C. R. (1951). Client-centered therapy: Its current practice, implications and theory. Houghton Mifflin."
@@ -89,7 +89,7 @@ Isso não atrapalha a primeira sessão. Na verdade, essa dificuldade costuma ser
 </p>
 
 <p>
-Muitas vezes, a primeira coisa útil é justamente reconhecer o impasse: "eu sinto muita coisa, mas não consigo organizar". Quando isso aparece, o começo do trabalho pode ser criar espaço para nomear melhor a experiência. Carl Rogers chamou isso de <a href="https://counsellingtutor.com/person-centred-approach/congruence/" target="_blank" rel="noopener">congruência</a>: a possibilidade de ser cada vez mais inteiro diante de si mesmo, sem pressa e sem cobrança de desempenho.
+Muitas vezes, a primeira coisa útil é justamente reconhecer o impasse: "eu sinto muita coisa, mas não consigo organizar". Quando isso aparece, o começo do trabalho pode ser criar espaço para nomear melhor a experiência. Carl Rogers chamou isso de <a href="/acp/autenticidade-qualidade-vida/">congruência</a>: a possibilidade de ser cada vez mais inteiro diante de si mesmo, sem pressa e sem cobrança de desempenho.
 </p>
 </section>
 
@@ -117,7 +117,7 @@ A ideia de que o cliente define o que importa na sessão não é descuido nem fa
 </p>
 
 <p>
-Rogers chamou isso de <strong>tendência atualizante</strong>: uma orientação natural para o crescimento. O terapeuta não "ativa" esse processo; ele oferece o espaço seguro para que ele se manifeste.
+Rogers chamou isso de <strong>tendência atualizante</strong>: uma orientação natural para o crescimento. O terapeuta não "ativa" esse processo; ele oferece as condições para que ele se manifeste.
 </p>
 
 <p>
@@ -145,7 +145,7 @@ Um dos pilares da ACP é a <a href="/acp/aceitacao-incondicional/">aceitação i
 </p>
 
 <p>
-Quando alguém percebe que pode ser como é, sem julgamentos, começa a se tratar com a mesma aceitação. O acesso a partes escondidas de si torna-se possível porque o peso da expectativa externa é removido.
+Quando alguém percebe que pode ser como é, começa a se tratar com a mesma aceitação. O acesso a partes escondidas de si torna-se possível porque o peso da expectativa externa é removido.
 </p>
 </section>
 
@@ -212,25 +212,14 @@ Se você está pensando em começar, veja como funciona a <a href="/servicos/psi
 
 
 <section class="note">
-<h3>Para quem este conteúdo serve</h3>
-<p>Este artigo é para pessoas que vivenciam a dúvida sobre o que falar na primeira sessão de terapia ou como começar sem roteiro e buscam entender melhor o que estão sentindo. Não substitui um acompanhamento clínico.</p>
-</section>
-
-<section class="note">
-<h3>Quando buscar ajuda profissional</h3>
-<p>Se a ansiedade ou o medo de "não saber o que dizer" está adiando o início do processo, e isso está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso.</p>
-</section>
-
-<section class="note">
-<h3>Limites deste conteúdo</h3>
-<p>Este texto informa e acolhe, mas não realiza avaliação clínica. Cada experiência é única e merece ser escutada no seu próprio contexto.</p>
+<p>Este texto informa e não substitui um acompanhamento. Se o que você vive está pesando, pode me escrever.</p>
 </section>
 
 <section class="cta">
 <h2>Se quiser, a primeira conversa pode começar sem roteiro</h2>
 
 <p>
-Você pode chegar com uma dúvida, com um incômodo, com um episódio recente ou até com a frase "não sei bem o que dizer". Isso já basta para começar. O mais importante é que exista espaço para você falar sem precisar performar clareza.
+Você pode chegar com uma dúvida, com um incômodo, com um episódio recente ou até com a frase "não sei bem o que dizer". Isso já basta para começar. O mais importante é que exista espaço para você falar sem precisar ter clareza.
 </p>
 
 <p>

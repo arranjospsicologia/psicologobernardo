@@ -130,6 +130,7 @@
 <Section variant="white">
     <TrustPanel
         refundable={false}
+        onsiteOnly
         title="Documentos oficiais com rigor ético"
         intro="Todo laudo psicológico é um documento sério. Minha prática segue rigorosamente as resoluções do CFP, garantindo um processo transparente para você e para sua equipe médica."
         primaryHref={buildWhatsAppUrl("Olá, preciso de um laudo e gostaria de tirar uma dúvida técnica.")}

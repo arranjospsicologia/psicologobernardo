@@ -12,7 +12,7 @@ image: "/images/blog/preco-psiquico-nunca-depender-ninguem.webp"
 published: true
 altText: "Ilustração abstrata de uma figura masculina carregando um peso invisível, com fragmentos de conexão ao redor que não se completam"
 schemaType: "Article"
-lastReviewed: "2026-03-25"
+lastReviewed: "2026-12-27"
 tags:
   - "Homens"
   - "Masculinidades"
@@ -25,7 +25,7 @@ faq:
   - question: "Pedir ajuda é sinal de fraqueza?"
     answer: "Não. Pedir ajuda exige coragem e autoconhecimento. Reconhecer que você precisa de apoio é uma forma de inteligência emocional, não de fragilidade. O que a cultura ensinou como 'fraqueza' é, na verdade, a capacidade de construir vínculos reais."
   - question: "A terapia ajuda homens que não conseguem pedir ajuda?"
-    answer: "Sim. A terapia oferece um espaço onde você pode explorar, sem julgamento, por que é tão difícil depender de alguém. Não há cobrança por 'resolver' nada rapidamente. O processo respeita seu ritmo e sua forma de existir."
+    answer: "Sim. A terapia oferece um espaço onde você pode explorar por que é tão difícil depender de alguém. Não há cobrança por 'resolver' nada rapidamente. O processo respeita seu ritmo e sua forma de existir."
   - question: "Existe terapia específica para homens?"
     answer: "Não necessariamente uma 'terapia diferente', mas uma escuta que considera as construções específicas da masculinidade. Entender como você foi ensinado a ser homem pode ajudar a desfazer padrões que já não servem mais."
 references:
@@ -136,7 +136,7 @@ Precisar de alguém não é fraqueza. É humanidade. A força real não está em
 </p>
 
 <p>
-A terapia, nesse sentido, pode ser um espaço para começar a experimentar algo diferente: ser ouvido sem julgamento. Não para receber conselhos ou <a href="/psicoterapia/terapia-sem-respostas-prontas">receitas prontas</a>, mas para explorar, com segurança, o que está por trás dessa necessidade de nunca depender.
+A terapia, nesse sentido, pode ser um espaço para começar a experimentar algo diferente: ser ouvido. Não para receber conselhos ou <a href="/psicoterapia/terapia-sem-respostas-prontas">receitas prontas</a>, mas para explorar, com segurança, o que está por trás dessa necessidade de nunca depender.
 </p>
 
 <p>

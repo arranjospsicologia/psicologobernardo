@@ -41,7 +41,7 @@
 		},
 		{
 			question: "Como agendar uma consulta?",
-			answer: "Basta me escrever pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão. Se preferir, você também pode escolher um horário na agenda online.",
+			answer: "Basta me escrever pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão. Se preferir, você também pode escolher um horário na agenda do site.",
 		},
 	];
 

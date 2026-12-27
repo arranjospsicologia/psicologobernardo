@@ -149,7 +149,7 @@
         primaryHref={buildWhatsAppUrl(whatsappMessages.online)}
         primaryLabel="Agendar primeira sessão"
         secondaryHref="/agendar/"
-        secondaryLabel="Ver agenda online"
+        secondaryLabel="Ver horários disponíveis"
     />
 </Section>
 
@@ -244,7 +244,7 @@
                     Falar agora
                 </Button>
                 <Button href="/agendar/" variant="outline">
-                    Ver horários
+                    Ver horários disponíveis
                 </Button>
             </div>
         </div>
@@ -302,7 +302,7 @@
             Falar no WhatsApp
         </Button>
         <p class="cta-box__alt">
-            Prefere escolher um horário? <a href="/agendar/">Veja a agenda online</a>.
+            Prefere escolher pela agenda? <a href="/agendar/">Veja os horários disponíveis</a>.
         </p>
     </div>
 </Section>

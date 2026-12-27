@@ -79,7 +79,7 @@
                     Falar no WhatsApp
                 </Button>
                 <Button href="/agendar/" variant="outline">
-                    Ver agenda online
+                    Ver horários disponíveis
                 </Button>
             </div>
         </div>
@@ -126,13 +126,13 @@
             </Button>
         </article>
 
-        <!-- Agenda Online -->
+        <!-- Agenda -->
         <article>
-            <h2>Agenda online</h2>
+            <h2>Agenda</h2>
             <p>
                 Se você já deseja ver horários disponíveis, pode acessar a agenda diretamente via Doctoralia.
             </p>
-            <Button href="/agendar/" variant="outline">Abrir agenda</Button>
+            <Button href="/agendar/" variant="outline">Ver horários disponíveis</Button>
         </article>
 
         <!-- Email -->

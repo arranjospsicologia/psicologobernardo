@@ -141,7 +141,7 @@
         primaryHref={buildWhatsAppUrl(whatsappMessages.couple)}
         primaryLabel="Agendar primeira sessão"
         secondaryHref="/agendar/"
-        secondaryLabel="Ver agenda online"
+        secondaryLabel="Ver horários disponíveis"
         sessionLabel={`Sessões de ${siteProfile.sessionMinutes.couple} minutos para encontros de casal`}
     />
 </Section>
@@ -281,7 +281,7 @@
             Falar no WhatsApp
         </Button>
         <p class="cta-box__alt">
-            Preferem escolher um horário? <a href="/agendar/">Veja a agenda online</a>.
+            Preferem escolher pela agenda? <a href="/agendar/">Veja os horários disponíveis</a>.
         </p>
     </div>
 </Section>

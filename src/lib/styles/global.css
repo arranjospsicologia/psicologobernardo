@@ -1467,6 +1467,11 @@ main:not(:has(.section--convite)) + .footer {
 	color: var(--tinta-2);
 }
 
+.section > .container > .colunas:first-child > :first-child {
+	padding-top: 0;
+	border-top: 0;
+}
+
 /* Ao lado do título, a lista não repete a linha do marco */
 @media (min-width: 1001px) {
 	.duas .linhas > :first-child,

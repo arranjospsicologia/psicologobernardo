@@ -108,7 +108,7 @@
                     Agendar Avaliação
                 </Button>
                 <Button href="/agendar/" variant="outline">
-                    Ver agenda em Vitória
+                    Ver horários disponíveis
                 </Button>
             </div>
         </div>

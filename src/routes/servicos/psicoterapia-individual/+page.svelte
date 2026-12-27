@@ -122,7 +122,7 @@
                 <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
                     Falar pelo WhatsApp
                 </Button>
-                <Button href="/agendar/" variant="outline">Ver agenda online</Button>
+                <Button href="/agendar/" variant="outline">Ver horários disponíveis</Button>
             </div>
             <p class="nota">
                 Consultório em Jardim da Penha, em frente à UFES. Segunda a sexta, das 13h30 às 21h.
@@ -261,7 +261,7 @@
             Falar pelo WhatsApp
         </Button>
         <p class="cta-box__alt">
-            Prefere escolher um horário? <a href="/agendar/">Veja a agenda online</a>.
+            Prefere escolher pela agenda? <a href="/agendar/">Veja os horários disponíveis</a>.
         </p>
     </div>
 </Section>

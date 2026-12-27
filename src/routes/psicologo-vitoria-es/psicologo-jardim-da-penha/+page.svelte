@@ -31,7 +31,7 @@
         },
         {
             question: "Como marco a primeira sessão?",
-            answer: "Me escreva pelo WhatsApp ou veja a agenda online. Não precisa contar tudo por mensagem. Combinamos o horário e conversamos com calma no encontro.",
+            answer: "Me escreva pelo WhatsApp ou veja os horários disponíveis. Não precisa contar tudo por mensagem. Combinamos o horário e conversamos com calma no encontro.",
         },
     ];
 
@@ -112,7 +112,7 @@
                 <Button href={whatsappUrl} variant="primary">
                     Falar pelo WhatsApp
                 </Button>
-                <Button href="/agendar/" variant="outline">Ver agenda online</Button>
+                <Button href="/agendar/" variant="outline">Ver horários disponíveis</Button>
             </div>
             <div class="fatinhos quadro">
                 <p>Jardim da Penha</p>

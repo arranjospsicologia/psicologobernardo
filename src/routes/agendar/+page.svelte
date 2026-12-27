@@ -96,7 +96,7 @@
                 Combinar pelo WhatsApp
             </Button>
             <Button href="#agendar" variant="outline">
-                Ver agenda online
+                Ver horários disponíveis
             </Button>
         </div>
     </div>

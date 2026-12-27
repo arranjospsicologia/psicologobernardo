@@ -39,28 +39,28 @@ export const NOINDEX_ROUTES: readonly string[] = [
 // Observação: as rotas devem bater exatamente com a pasta em src/routes.
 // Ex.: `terapia-de-casal` (com "de"), não `terapia-casal`.
 export const STATIC_PAGE_LASTMOD: Record<string, string> = {
-    "/": "2026-12-23",
+    "/": "2026-12-26",
     "/sobre": "2026-12-26",
-    "/contato": "2026-12-23",
-    "/agendar": "2026-12-23",
+    "/contato": "2026-12-26",
+    "/agendar": "2026-12-26",
 
     "/servicos": "2026-12-23",
-    "/servicos/psicoterapia-individual": "2026-12-23",
-    "/servicos/psicologo-para-homens": "2026-12-23",
-    "/servicos/terapia-de-casal": "2026-12-23",
-    "/servicos/terapia-online": "2026-12-23",
+    "/servicos/psicoterapia-individual": "2026-12-26",
+    "/servicos/psicologo-para-homens": "2026-12-26",
+    "/servicos/terapia-de-casal": "2026-12-26",
+    "/servicos/terapia-online": "2026-12-26",
     "/servicos/grupos-e-rodas": "2026-12-23",
-    "/servicos/laudos-psicologicos": "2026-12-23",
+    "/servicos/laudos-psicologicos": "2026-12-26",
     "/servicos/supervisao-profissional": "2026-12-23",
 
     "/experiencia": "2026-12-23",
-    "/experiencia/ansiedade": "2026-12-23",
+    "/experiencia/ansiedade": "2026-12-26",
     "/experiencia/depressao": "2026-12-23",
     "/experiencia/burnout": "2026-12-23",
     "/experiencia/relacionamento": "2026-12-23",
     "/experiencia/autoestima": "2026-12-23",
 
-    "/psicologo-vitoria-es/psicologo-jardim-da-penha": "2026-12-23",
+    "/psicologo-vitoria-es/psicologo-jardim-da-penha": "2026-12-26",
 
     "/artigos": "2026-12-23",
 

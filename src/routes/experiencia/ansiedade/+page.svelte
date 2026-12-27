@@ -118,7 +118,7 @@
                 <Button href={buildWhatsAppUrl(whatsappMessages.default)} variant="primary">
                     Falar pelo WhatsApp
                 </Button>
-                <Button href="/agendar/" variant="outline">Ver agenda online</Button>
+                <Button href="/agendar/" variant="outline">Ver horários disponíveis</Button>
             </div>
             <p class="nota">
                 Consultório em Jardim da Penha, em frente à UFES. Segunda a sexta, das 13h30 às 21h.

@@ -219,7 +219,7 @@
 		height={1149}
 	/>
 	<div class="container">
-		<div class="servicos__texto">
+		<div class="servicos__texto marco">
 			<h2>Como posso <b>atender você</b></h2>
 			<p>Meu trabalho principal é a psicoterapia individual. Também atendo casais e faço atendimento online.</p>
 			<ul class="quadro">
@@ -245,7 +245,7 @@
 
 <!-- Consultório -->
 <section class="consultorio" id="consultorio">
-	<div class="container">
+	<div class="container marco">
 		<h2>Um espaço reservado <b>para a sua escuta</b></h2>
 		<div>
 			<p>
@@ -558,7 +558,7 @@
 		justify-content: flex-end;
 		align-items: center;
 		min-height: clamp(660px, 46vw, 860px);
-		padding-block: 56px;
+		padding-block: 72px;
 	}
 
 	.servicos__texto {
@@ -637,9 +637,14 @@
 	.consultorio .container {
 		display: grid;
 		grid-template-columns: 5fr 6fr;
-		gap: clamp(28px, 6vw, 96px);
+		gap: var(--marco-recuo) clamp(28px, 6vw, 96px);
 		align-items: start;
 		padding-block: clamp(64px, 7vw, 108px) clamp(44px, 5vw, 76px);
+	}
+
+	.consultorio .container::before {
+		grid-column: 1 / -1;
+		margin-bottom: 0;
 	}
 
 	.consultorio p {

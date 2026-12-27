@@ -30,6 +30,11 @@
 	--petroleo-2: #036369;
 	--turquesa: #08ba9c;
 	--fio: #10353d24;
+	--marco: /* linha que abre cada seção: forte sobre o título, leve no restante */
+		linear-gradient(var(--petroleo) 0 0) 0 0 / 36% 2px no-repeat,
+		linear-gradient(#10353d38 0 0) 0 0 / 100% 1px no-repeat;
+	--marco-recuo: clamp(24px, 2.5vw, 36px);
+	--entre-titulos: clamp(76px, 7.8vw, 116px);
 	--margem: clamp(20px, 4.6vw, 72px);
 	--respiro: clamp(64px, 8vw, 120px);
 	--curva: cubic-bezier(0.2, 0.7, 0.2, 1);
@@ -304,6 +309,21 @@ summary:hover .at,
 	color: var(--tinta-2);
 }
 
+/* Marco de abertura: o mesmo em todas as seções e títulos */
+.section:not(.section--convite) > .container::before,
+.marco::before {
+	content: "";
+	display: block;
+	height: 2px;
+	margin-bottom: var(--marco-recuo);
+	background: var(--marco);
+}
+
+/* Sem título para abrir: lista de artigos e corpo do artigo */
+.section > .container:has(> .artigos-busca, > .artigos-lista, > .post-content)::before {
+	content: none;
+}
+
 /* Título à esquerda, conteúdo à direita */
 .duas {
 	display: grid;
@@ -535,6 +555,7 @@ summary:hover .at,
 	display: grid;
 	grid-template-columns: minmax(0, 4.4fr) minmax(0, 7.6fr);
 	column-gap: clamp(28px, 5vw, 80px);
+	container-type: inline-size;
 }
 
 .conversa > * {
@@ -549,7 +570,7 @@ summary:hover .at,
 	font-weight: 600;
 	letter-spacing: -0.028em;
 	line-height: 1.16;
-	margin-top: clamp(48px, 5.6vw, 84px);
+	margin-top: var(--entre-titulos);
 }
 
 .conversa > h2:first-child,
@@ -558,7 +579,7 @@ summary:hover .at,
 }
 
 .conversa > h2 + * {
-	margin-top: clamp(48px, 5.6vw, 84px);
+	margin-top: var(--entre-titulos);
 }
 
 .conversa > * + p,
@@ -568,11 +589,30 @@ summary:hover .at,
 
 .conversa > h2 + p,
 .conversa > h2 + ul {
-	margin-top: clamp(48px, 5.6vw, 84px);
+	margin-top: var(--entre-titulos);
 }
 
 .conversa > h2:first-child + p {
 	margin-top: 0;
+}
+
+/* O primeiro título de uma seção já tem o marco dela */
+.conversa > h2:not(:first-child),
+.post-content h2,
+.secoes > * + .conversa > h2:first-child {
+	position: relative;
+}
+
+.conversa > h2:not(:first-child)::before,
+.post-content h2::before,
+.secoes > * + .conversa > h2:first-child::before {
+	content: "";
+	position: absolute;
+	bottom: calc(100% + var(--marco-recuo));
+	left: 0;
+	width: 100cqw;
+	height: 2px;
+	background: var(--marco);
 }
 
 .conversa a:not(.btn),
@@ -1012,7 +1052,7 @@ main:not(:has(.section--convite)) + .footer {
 
 /* Páginas em seções: legais e política editorial */
 .secoes > * + * {
-	margin-top: clamp(48px, 5vw, 76px);
+	margin-top: var(--entre-titulos);
 }
 
 .secoes h3 {
@@ -1225,9 +1265,13 @@ main:not(:has(.section--convite)) + .footer {
 	line-height: 1.18;
 }
 
+.post-content h2::before {
+	width: 100%;
+}
+
 .post-content > * + :is(h1, h2),
 .post-content > section {
-	margin-top: 3.4rem;
+	margin-top: var(--entre-titulos);
 }
 
 .post-content h3 {
@@ -1300,6 +1344,18 @@ main:not(:has(.section--convite)) + .footer {
 .post-content :is(.box, .note, .tip, .toc, .cta, .meta) + :is(.box, .note, .tip, .toc, .cta) {
 	border-top: 0;
 	margin-top: 0;
+}
+
+/* Quadro que abre com título: o marco substitui as linhas dele */
+.post-content section:is(.box, .note, .tip, .toc, .cta, .meta):has(> h2:first-child) {
+	margin-top: var(--entre-titulos);
+	padding-block: 0;
+	border-block: 0;
+}
+
+.post-content h2 + .faq-item {
+	padding-top: 0.5rem;
+	border-top: 0;
 }
 
 .post-content :is(.box, .note, .tip, .toc, .cta, .meta) > * + * {
@@ -1409,6 +1465,22 @@ main:not(:has(.section--convite)) + .footer {
 .author-description {
 	margin: 0.8rem 0 1.2rem;
 	color: var(--tinta-2);
+}
+
+/* Ao lado do título, a lista não repete a linha do marco */
+@media (min-width: 1001px) {
+	.duas .linhas > :first-child,
+	.duas .linha-artigo:first-child,
+	.duas .faq-item:first-child,
+	.related-links ul,
+	.related-links li:first-child,
+	.container > .colunas:first-child > * {
+		border-top: 0;
+	}
+
+	.container > .colunas:first-child > * {
+		padding-top: 0;
+	}
 }
 
 /* ---------- Telas menores ---------- */

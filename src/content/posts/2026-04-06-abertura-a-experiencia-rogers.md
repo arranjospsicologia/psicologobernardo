@@ -167,25 +167,14 @@ E essa distinção importa, porque vivemos numa época em que "ser autêntico" v
 </section>
 
 <section class="note">
-<h3>Para quem esse conteúdo serve</h3>
-<p>Este artigo é para pessoas que se interessam pela Abordagem Centrada na Pessoa, que buscam compreender melhor o que vivenciam emocionalmente, ou que querem entender como a terapia pode ajudar no processo de se tornar mais presente e menos defensivo. Não substitui um acompanhamento clínico.</p>
-</section>
-
-<section class="note">
-<h3>Quando buscar ajuda profissional</h3>
-<p>Se você percebe que vive com uma tensão constante, que evita olhar para o que sente, ou que a ansiedade interfere na sua rotina e nos seus relacionamentos, pode ser útil ter um espaço terapêutico para explorar isso com cuidado.</p>
-</section>
-
-<section class="note">
-<h3>Limites deste conteúdo</h3>
-<p>Este texto informa e acolhe, mas não realiza avaliação clínica. Cada experiência é única e merece ser escutada no seu próprio contexto.</p>
+<p>Este texto informa e não substitui um acompanhamento. Se o que você vive está pesando, pode me escrever.</p>
 </section>
 
 <section class="cta">
 <h2>Se quiser conversar</h2>
 
 <p>
-Se você reconheceu algo da sua própria experiência neste texto, pode me escrever. Atendo presencialmente em Jardim da Penha, em Vitória, e online.
+Se você reconheceu algo da sua própria experiência neste texto, pode me escrever. Atendo presencialmente em Jardim da Penha, em Vitória, e <a href="/servicos/terapia-online/">online</a>.
 </p>
 
 <p>

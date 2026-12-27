@@ -174,7 +174,7 @@
             </article>
             <article>
                 <h3>Como acontece</h3>
-                <p>Encontros semanais por vídeo, com foco total na sua experiência, sem deslocamentos.</p>
+                <p>Encontros por vídeo, com foco total na sua experiência, sem deslocamentos.</p>
             </article>
             <article>
                 <h3>O que você precisa</h3>

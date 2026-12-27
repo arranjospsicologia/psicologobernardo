@@ -147,13 +147,7 @@ Faça um teste: pergunte a uma IA algo profundo sobre psicologia. Depois, na mes
 Isso não é para demonizar tecnologia. É para lembrar que, em saúde mental, <a href="/saude-mental/contradicoes-ideologicas-capitalismo-ia/">a facilidade de acesso à informação nem sempre corresponde à qualidade do que se acessa</a>.
 
 <section class="note">
-<h3>Para quem este conteúdo serve</h3>
-<p>Este artigo é para quem já se perguntou se terapia funciona, se o que vê sobre psicologia nas redes sociais é confiável, ou se vale a pena investir num processo terapêutico. Não substitui avaliação clínica.</p>
-</section>
-
-<section class="note">
-<h3>Limites deste conteúdo</h3>
-<p>Este texto informa e contextualiza, mas não realiza avaliação clínica. Cada experiência é singular e merece ser escutada no seu próprio contexto.</p>
+<p>Este texto informa e não substitui um acompanhamento. Se o que você vive está pesando, pode me escrever.</p>
 </section>
 
 <section class="cta">

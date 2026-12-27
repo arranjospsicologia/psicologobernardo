@@ -16,7 +16,6 @@ lastReviewed: "2026-12-27"
 tags:
   - "Saúde Mental"
   - "Intelectualização"
-  - "Mecanismos de Defesa"
   - "Autoconhecimento"
   - "Vitória ES"
 faq:

@@ -97,18 +97,7 @@ Há um ponto em que o desgaste deixa de ser ocasional e vira clima permanente. S
 Isso vale tanto para quem reconhece o padrão em si mesmo quanto para quem o vive a partir do outro lado. Os dois lugares merecem ser escutados com calma. É parte do que acompanho na <a href="/experiencia/relacionamento/">terapia para dificuldades de relacionamento</a>.
 
 <section class="note">
-<h3>Para quem este conteúdo serve</h3>
-<p>Este artigo é para pessoas que reconheceram, em si ou em alguém próximo, um padrão de relação que envolve controle, ciúme e dificuldade com a autonomia do outro, e querem entender melhor o que está sendo vivido sem que o rótulo encerre a conversa. Não substitui acompanhamento clínico.</p>
-</section>
-
-<section class="note">
-<h3>Quando buscar ajuda profissional</h3>
-<p>Se padrões possessivos estão custando energia, gerando conflitos repetidos ou afetando a forma como você ou alguém próximo vive os vínculos importantes, pode ser útil ter um espaço terapêutico para isso.</p>
-</section>
-
-<section class="note">
-<h3>Limites deste conteúdo</h3>
-<p>Este texto informa e acolhe, mas não realiza avaliação clínica nem é capaz de avaliar a gravidade de uma situação relacional específica. Cada caso merece ser escutado no seu próprio contexto.</p>
+<p>Este texto informa e não substitui um acompanhamento. Se o que você vive está pesando, pode me escrever.</p>
 </section>
 
 <section class="cta">

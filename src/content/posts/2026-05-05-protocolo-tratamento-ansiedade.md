@@ -135,18 +135,7 @@ Quando é o protocolo que decide isso antes de a pessoa abrir a boca, a autonomi
 A psicologia, como campo, é vasta. Inclui abordagens muito diferentes entre si, com premissas diferentes sobre o que é uma pessoa e sobre o que produz mudança. Apresentá-la como se existisse um caminho único, definitivo, cientificamente comprovado para "curar" a ansiedade é uma simplificação que não faz justiça nem à ciência nem à pessoa que está buscando cuidado.
 
 <section class="note">
-<h3>Para quem este conteúdo serve</h3>
-<p>Este artigo é para pessoas que buscaram informações sobre tratamento de ansiedade e encontraram muitas promessas, mas poucas nuances. É para quem quer entender como diferentes abordagens pensam a ansiedade, e o que isso significa na prática. Não substitui avaliação clínica.</p>
-</section>
-
-<section class="note">
-<h3>Quando buscar ajuda profissional</h3>
-<p>Se a ansiedade está afetando sua rotina, seus relacionamentos ou sua capacidade de trabalhar, pode ser útil ter um espaço terapêutico para isso. Não é necessário esperar por uma crise para procurar acompanhamento.</p>
-</section>
-
-<section class="note">
-<h3>Limites deste conteúdo</h3>
-<p>Este texto informa e contextualiza, mas não realiza avaliação clínica. Cada experiência de ansiedade é singular e merece ser escutada no seu próprio contexto.</p>
+<p>Este texto informa e não substitui um acompanhamento. Se o que você vive está pesando, pode me escrever.</p>
 </section>
 
 <section class="cta">

@@ -98,25 +98,14 @@ Ler sobre apego ansioso pode trazer alívio momentâneo, mas há um limite no qu
 A terapia, quando funciona, é exatamente esse espaço. Não promete que você vai parar de sentir o que sente, mas oferece que você não precisa enfrentar isso sozinho, e que pode descobrir, por dentro, outras formas de estar com as pessoas que ama.
 
 <section class="note">
-<h3>Para quem este conteúdo serve</h3>
-<p>Este texto é para pessoas que se reconheceram no padrão chamado de apego ansioso e querem entender melhor o que isso aponta, sem virar diagnóstico de si mesmas. Não substitui acompanhamento clínico.</p>
-</section>
-
-<section class="note">
-<h3>Quando buscar ajuda profissional</h3>
-<p>Se o sofrimento nos vínculos está afetando seu sono, sua rotina ou sua saúde mental, pode ser útil ter um <a href="/experiencia/relacionamento/">espaço terapêutico para falar dos seus relacionamentos</a>. Não é necessário esperar a próxima crise para procurar acompanhamento.</p>
-</section>
-
-<section class="note">
-<h3>Limites deste conteúdo</h3>
-<p>Este texto informa e acolhe, mas não realiza avaliação clínica. Cada história de vínculo é única e merece ser escutada no seu próprio contexto.</p>
+<p>Este texto informa e não substitui um acompanhamento. Se o que você vive está pesando, pode me escrever.</p>
 </section>
 
 <section class="cta">
 
 ## Se quiser conversar
 
-Se algo neste texto tocou você, pode me escrever. Conversamos sobre o que você vive nos seus vínculos, sem pressa de consertar antes de entender.
+Se algo neste texto tocou você, pode me escrever. Conversamos sobre o que você vive nos seus <a href="/experiencia/relacionamento/">relacionamentos</a>, sem pressa de consertar antes de entender.
 
 [Conheça meu trabalho](/sobre/) -
 [Como funciona a psicoterapia](/servicos/psicoterapia-individual/) -

@@ -118,25 +118,15 @@ Se você reconheceu sua experiência no que foi descrito aqui, não corra para s
 A resposta nem sempre é grande. Pode ser "preciso de uma noite sem celular". Pode ser "preciso recusar mais coisas". Pode ser, sim, "preciso de ajuda profissional". <a href="/psicoterapia/esperar-piorar-sai-mais-caro/">Esperar piorar para procurar costuma sair mais caro</a>, não em dinheiro, mas em tempo de recuperação.
 
 <section class="note">
-<h3>Para quem este conteúdo serve</h3>
-<p>Este artigo é para pessoas que vêm percebendo um cansaço persistente, que não passa com descanso, e querem entender melhor o que está sendo vivido sem se prender a um rótulo. Não substitui acompanhamento clínico nem médico.</p>
-</section>
-
-<section class="note">
-<h3>Quando buscar ajuda profissional</h3>
-<p>Se o esgotamento está afetando sua rotina, seu sono, seu humor ou sua capacidade de trabalhar, pode ser útil ter um <a href="/experiencia/burnout/">espaço terapêutico para o esgotamento no trabalho</a>, e também avaliar com um médico se o corpo precisa de suporte. Não é necessário ter um diagnóstico de burnout para procurar acompanhamento.</p>
-</section>
-
-<section class="note">
-<h3>Limites deste conteúdo</h3>
-<p>Este texto informa e contextualiza, mas não realiza avaliação clínica. Cada experiência de esgotamento é única e merece ser escutada no seu próprio contexto.</p>
+<p>Este texto informa e não substitui um acompanhamento. Se o que você vive está pesando, pode me escrever.</p>
+<p>Vale também conversar com um médico, para ver se o corpo precisa de suporte.</p>
 </section>
 
 <section class="cta">
 
 ## Se quiser conversar
 
-Se você se reconheceu neste texto, pode me escrever. O que você vem carregando pode ser dito aqui sem precisar virar mais uma tarefa.
+Se você se reconheceu neste texto, veja como trabalho com <a href="/experiencia/burnout/">burnout</a> ou me escreva. O que você vem carregando pode ser dito aqui sem precisar virar mais uma tarefa.
 
 [Conheça meu trabalho](/sobre/) -
 [Como funciona a psicoterapia](/servicos/psicoterapia-individual/) -

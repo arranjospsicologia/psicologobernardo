@@ -424,6 +424,17 @@
 		object-position: 100% 22%;
 	}
 
+	/* A parede da foto acompanha o creme do cabeçalho */
+	@media (min-width: 981px) {
+		.hero > :global(picture)::after {
+			content: "";
+			position: absolute;
+			inset: 0;
+			background: linear-gradient(90deg, #f5eeec 40%, #fff 72%);
+			mix-blend-mode: multiply;
+		}
+	}
+
 	.hero .container {
 		position: relative;
 		display: flex;

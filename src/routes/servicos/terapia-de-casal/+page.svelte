@@ -16,20 +16,20 @@
 
     const faqItems = [
         {
-            question: "Quando a terapia de casal costuma fazer sentido?",
-            answer: "Ela costuma fazer sentido quando o casal percebe conflitos recorrentes, dificuldade de diálogo, afastamento emocional, quebra de confiança ou decisões importantes que não conseguem atravessar sozinhos.",
+            question: "Os dois precisam querer?",
+            answer: "É necessário que os dois estejam em acordo sobre a terapia. Um pode chegar com mais dúvidas do que o outro, e essas dúvidas também cabem na conversa.",
         },
         {
-            question: "É preciso que os dois estejam convencidos?",
-            answer: "Nem sempre. O ideal é que ambos estejam minimamente disponíveis para o processo, mas é comum que um chegue mais convencido que o outro no início.",
+            question: "A terapia de casal serve para evitar a separação?",
+            answer: "Ela serve para vocês conversarem. O que vão fazer com a relação é uma decisão de vocês.",
         },
         {
-            question: "A terapia de casal serve para evitar separação?",
-            answer: "O objetivo não é manter a relação a qualquer custo. O foco é ajudar o casal a enxergar melhor sua dinâmica e tomar decisões mais conscientes e respeitosas.",
+            question: "Você vai dizer quem está certo?",
+            answer: "Não. Se eu perceber algo, digo com franqueza aos dois.",
         },
         {
-            question: "Existe atendimento online?",
-            answer: "Sim. Casais que preferem mais flexibilidade ou vivem em cidades diferentes também podem fazer terapia de casal online para todo o Brasil e brasileiros no exterior.",
+            question: "Dá para fazer online?",
+            answer: "Sim, por Google Meet ou Zoom. Funciona também para casais que moram em cidades diferentes ou fora do Brasil.",
         },
     ];
 
@@ -55,7 +55,7 @@
                 serviceType: "Terapia de Casal",
                 name: "Terapia de casal em Vitória",
                 description:
-                    "Atendimento para casais em Vitória ES e online, com foco em diálogo, conflitos recorrentes e decisões importantes.",
+                    "Terapia de casal no consultório em Jardim da Penha, Vitória ES, e online, para os dois conversarem sobre o que está difícil na relação.",
                 provider: {
                     "@id": schemaIds.organization,
                 },
@@ -85,7 +85,7 @@
 
 <SEO
     title="Terapia de casal em Vitória ES | Psicólogo de casal"
-    description="Terapia de casal com o psicólogo Bernardo Carielo em Jardim da Penha, Vitória ES, e online. Veja quando procurar, como funciona e o que esperar das sessões."
+    description="Terapia de casal com o psicólogo Bernardo Carielo em Jardim da Penha, Vitória ES, e online. Para os dois conversarem sobre o que está difícil na relação."
     canonical="https://psicologobernardo.com.br/servicos/terapia-de-casal/"
     jsonLd={serviceSchema}
 />
@@ -133,172 +133,65 @@
     </div>
 </section>
 
-<!-- TrustPanel -->
 <Section variant="white">
+    <article class="conversa">
+        <h2>Quando a conversa em casa não anda</h2>
+        <p>
+            Às vezes é a mesma briga, com um motivo diferente a cada semana. Às vezes é o silêncio: os
+            dois resolvem a casa, os filhos e as contas, e quase não falam mais de si.
+        </p>
+        <p>
+            Também recebo casais que passaram por uma quebra de confiança, que se afastaram na
+            intimidade ou que precisam tomar uma decisão grande e não conseguem fazer isso juntos.
+        </p>
+
+        <h2>O que fazemos na terapia</h2>
+        <p>
+            Eu não digo quem está certo. Escuto os dois e ajudo cada um a dizer o que sente e a ouvir o
+            que o outro está dizendo.
+        </p>
+        <p>
+            Trabalho com a <strong>Abordagem Centrada na Pessoa</strong>, de Carl Rogers. Para mim, as
+            duas pessoas têm razões para sentir o que sentem, mesmo quando não concordam.
+        </p>
+        <p>
+            Também não tenho como prometer que vocês vão continuar juntos. Alguns casais encontram outro
+            jeito de estar na relação. Outros entendem que é hora de terminar. A terapia permanece sendo
+            o espaço para conversar com cuidado e chegar a uma decisão.
+        </p>
+
+        <h2>Como começamos</h2>
+        <p>
+            Vocês me escrevem, combinamos um horário e nos encontramos os três por cerca de
+            {siteProfile.sessionMinutes.couple} minutos. É necessário que os dois estejam em acordo sobre
+            a terapia. No fim, vemos juntos se faz sentido continuar.
+        </p>
+        <p>
+            As sessões costumam ser semanais, mas também podemos combinar outra frequência juntos. Podem
+            ser no <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">consultório</a> ou
+            <a href="/servicos/terapia-online/">online</a>, inclusive quando cada um está em uma cidade.
+        </p>
+
+        <h2>Quando só um quer vir</h2>
+        <p>
+            Você pode começar pela <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a> e falar do que tem vivido na relação. Escrevi sobre isso em
+            <a href="/psicoterapia/quando-so-um-do-casal-quer-terapia/">Quando só um do casal quer fazer terapia de casal</a>.
+        </p>
+    </article>
+</Section>
+
+<Section variant="beige">
     <TrustPanel
-        title="O que vale saber antes de começar"
-        intro="Como acontecem as sessões de casal no dia a dia."
+        title="O que vale saber antes de marcar"
+        intro="Local, horário, formato e nota fiscal."
         primaryHref={buildWhatsAppUrl(whatsappMessages.couple)}
-        primaryLabel="Agendar primeira sessão"
+        primaryLabel="Falar pelo WhatsApp"
         secondaryHref="/agendar/"
         secondaryLabel="Ver horários disponíveis"
         sessionLabel={`Sessões de ${siteProfile.sessionMinutes.couple} minutos para encontros de casal`}
     />
 </Section>
 
-<!-- Content -->
-<Section variant="white">
-    <article class="conversa">
-        <!-- Answer Box -->
-        <div class="answer-box">
-            <p>
-                A terapia de casal em Vitória pode fazer sentido quando a relação entra em ciclos de
-                conflito, silêncio, afastamento, desgaste ou dúvida importante. O objetivo não é provar
-                quem está certo, mas criar um espaço em que o casal possa compreender melhor sua dinâmica
-                e tomar decisões mais conscientes através de sessões de {siteProfile.sessionMinutes.couple} minutos.
-            </p>
-        </div>
-
-        <!-- Decision Grid -->
-        <div class="colunas">
-            <article>
-                <h3>Quando procurar</h3>
-                <p>Quando as conversas travam, os mesmos conflitos voltam e o casal começa a se perder na própria dinâmica.</p>
-            </article>
-            <article>
-                <h3>Como funciona</h3>
-                <p>Um enquadre para falar e ouvir de forma menos reativa, sem arbitragem simplista nem busca de culpados.</p>
-            </article>
-            <article>
-                <h3>Quando pode não bastar sozinho</h3>
-                <p>Em alguns casos, uma das pessoas também precisa de cuidado individual para sustentar o processo.</p>
-            </article>
-        </div>
-
-        <h2>Quando a terapia de casal costuma fazer sentido</h2>
-        <p>
-            A terapia de casal é um espaço para escutar e ser escutado dentro da
-            relação. Muitas vezes, o conflito não é sinal de fracasso, mas um
-            pedido de reconexão. Costuma ser procurada em casos de:
-        </p>
-        <ul>
-            <li><strong>Dificuldades de comunicação e discussões recorrentes</strong></li>
-            <li><strong>Crises de confiança, ciúmes ou distanciamento afetivo</strong></li>
-            <li><strong>Questões de intimidade e sexualidade</strong></li>
-            <li><strong>Descompasso em decisões importantes (filhos, carreira, moradia)</strong></li>
-            <li><strong>Desejo de reconstruir a relação com mais clareza e respeito</strong></li>
-        </ul>
-
-        <h2>Como funciona, na prática</h2>
-        <p>
-            A terapia de casal pela <strong>Abordagem Centrada na Pessoa</strong>
-            parte do princípio de que cada pessoa traz uma verdade legítima. O papel do terapeuta
-            não é julgar quem está certo ou errado, mas atuar como facilitador do diálogo, ajudando cada 
-            pessoa a se expressar de forma autêntica e a compreender a perspectiva do outro com empatia.
-        </p>
-        <p>
-            Meu papel é sustentar um ambiente seguro para que a comunicação possa sair do impasse habitual. 
-            As sessões duram aproximadamente <strong>{siteProfile.sessionMinutes.couple} minutos</strong> e podem acontecer
-            presencialmente em Vitória ou online.
-        </p>
-
-        <!-- Mid-CTA -->
-        <div class="mid-cta-box">
-            <h3>Se um dos dois ainda está em dúvida, isso não impede a primeira sessão.</h3>
-            <p>
-                Na primeira sessão conversamos sobre o momento da relação e vemos juntos se a terapia de casal é o melhor caminho agora.
-            </p>
-            <div class="botoes">
-                <Button
-                    href={buildWhatsAppUrl(whatsappMessages.couple)}
-                    variant="primary"
-                >
-                    Tirar dúvidas
-                </Button>
-                <Button href="/servicos/psicoterapia-individual/" variant="outline">
-                    Ver psicoterapia individual
-                </Button>
-            </div>
-        </div>
-
-        <h2>O que esperar das sessões</h2>
-        <p>
-            No início, o mais comum é que cada pessoa chegue com sua própria leitura do problema. 
-            Isso faz parte. O trabalho é justamente começar a enxergar como a dinâmica se organiza entre os
-            dois, e não apenas no argumento individual de cada um. Vocês terão espaço para:
-        </p>
-        <ul>
-            <li>
-                <strong>Falar e ser ouvido</strong> — sem medo de julgamento imediato
-            </li>
-            <li>
-                <strong>Compreender a perspectiva do outro</strong> — mesmo que não
-                concordem plenamente
-            </li>
-            <li>
-                <strong>Identificar padrões</strong> — dinâmicas de comportamento que se repetem e geram impasse
-            </li>
-            <li>
-                <strong>Entender o momento de vocês</strong> — o que ainda aproxima e o que cada um quer
-            </li>
-        </ul>
-
-        <h2>Quando a terapia de casal pode não ser suficiente sozinha</h2>
-        <p>
-            Em alguns cenários, pode ser importante considerar também acompanhamento individual, seja
-            porque uma das pessoas está muito sobrecarregada emocionalmente, seja porque parte da questão
-            ultrapassa a relação em si. Nesses casos, a
-            <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a> pode ajudar.
-        </p>
-
-        <h2>Atendimento em Vitória e online</h2>
-        <p>
-            O consultório fica em <strong
-                ><a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">Jardim da Penha (Vitória - ES)</a></strong>
-            e também ofereço terapia de casal
-            <a href="/servicos/terapia-online/">online</a> para casais que precisam de mais flexibilidade 
-            ou que vivem em diferentes localidades.
-        </p>
-        <p>
-            Se vocês chegaram até aqui por uma dificuldade específica em lidar com o outro, também 
-            podem explorar a página sobre <a href="/experiencia/relacionamento/">demandas de relacionamento</a>.
-        </p>
-    </article>
-</Section>
-
-<!-- CTA Box -->
-<Section variant="beige">
-    <div class="cta-box">
-        <h3>Agendem a <b>primeira sessão</b></h3>
-        <p>
-            Basta me escreverem. Combinamos o horário e conversamos com calma no nosso encontro.
-        </p>
-        <Button
-            href={buildWhatsAppUrl(whatsappMessages.couple)}
-            variant="primary"
-        >
-            Falar no WhatsApp
-        </Button>
-        <p class="cta-box__alt">
-            Preferem escolher pela agenda? <a href="/agendar/">Veja os horários disponíveis</a>.
-        </p>
-    </div>
-</Section>
-
-<!-- Related Links -->
-<Section variant="white">
-    <div class="related-links duas">
-        <h3>Veja também</h3>
-        <ul>
-            <li><a href="/servicos/psicoterapia-individual/">Psicoterapia individual</a></li>
-            <li><a href="/servicos/terapia-online/">Terapia online</a></li>
-            <li><a href="/experiencia/relacionamento/">Dificuldades nos relacionamentos</a></li>
-            <li><a href="/">Psicólogo em Vitória ES</a></li>
-        </ul>
-    </div>
-</Section>
-
-<!-- FAQ -->
 <Section variant="white" id="faq">
     <div class="duas">
         <div class="section-header">
@@ -308,18 +201,25 @@
     </div>
 </Section>
 
-<!-- CTA Final -->
+<Section variant="white">
+    <div class="related-links duas">
+        <h3>Veja também</h3>
+        <ul>
+            <li><a href="/servicos/psicoterapia-individual/">Psicoterapia individual</a></li>
+            <li><a href="/servicos/terapia-online/">Terapia online</a></li>
+            <li><a href="/experiencia/relacionamento/">Dificuldades nos relacionamentos</a></li>
+            <li><a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">Consultório em Jardim da Penha</a></li>
+            <li><a href="/">Psicólogo em Vitória ES</a></li>
+        </ul>
+    </div>
+</Section>
+
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Quando fizer sentido, <b>o primeiro passo pode ser <span class="sub">simples</span></b></h2>
-        <p>
-            Basta me escreverem. Combinamos o horário e conversamos com calma no nosso encontro.
-        </p>
-        <Button
-            href={buildWhatsAppUrl(whatsappMessages.couple)}
-            variant="secondary"
-        >
-            Agendar Consulta
+        <h2 class="curto">Basta <b class="sub">me escreverem</b></h2>
+        <p>Combinamos o horário e conversamos com calma no nosso encontro.</p>
+        <Button href={buildWhatsAppUrl(whatsappMessages.couple)} variant="secondary">
+            Falar pelo WhatsApp
         </Button>
     </div>
 </Section>

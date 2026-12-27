@@ -9,31 +9,31 @@ export const serviceNavItems: NavigationItem[] = [
         name: "Psicoterapia Individual",
         href: "/servicos/psicoterapia-individual/",
         description:
-            "Para conversar sobre relacionamentos, ansiedade e decisões que trazem incerteza e medo.",
+            "Para conversar sobre os desafios da vida, ansiedade e decisões que trazem incerteza e medo.",
     },
     {
         name: "Terapia de Casal",
         href: "/servicos/terapia-de-casal/",
         description:
-            "Espaço para comunicação, conflitos recorrentes e decisões importantes na relação.",
+            "Para os dois conversarem sobre o que está difícil na relação.",
     },
     {
         name: "Terapia Online",
         href: "/servicos/terapia-online/",
         description:
-            "Modalidade por videochamada para quem busca cuidado com mais flexibilidade.",
+            "Para quem mora longe, viaja ou prefere fazer terapia de casa.",
     },
     {
         name: "Psicoterapia para Homens",
         href: "/servicos/psicologo-para-homens/",
         description:
-            "Um lugar para homens falarem do que vivem, no próprio ritmo, em Vitória ou online.",
+            "É a mesma psicoterapia individual. Homens são apenas um público que me procura com mais frequência.",
     },
     {
         name: "Laudos Psicológicos",
         href: "/servicos/laudos-psicologicos/",
         description:
-            "Serviço técnico para demandas pontuais que exigem avaliação e documentação.",
+            "Avaliação presencial para cirurgia bariátrica, vasectomia e laqueadura.",
     },
 ];
 

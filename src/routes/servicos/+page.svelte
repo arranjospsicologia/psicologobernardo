@@ -2,7 +2,7 @@
     import { entityNodes } from "$lib/seo/entities";
     import { Breadcrumb, Button, SEO, Section, Foto, At } from "$lib";
     import { buildWhatsAppUrl, schemaIds, siteProfile } from "$lib/data/siteProfile";
-    import { primaryServiceItems, serviceNavItems } from "$lib/data/siteNavigation";
+    import { serviceNavItems } from "$lib/data/siteNavigation";
 
     const jsonLd = {
         "@context": "https://schema.org",
@@ -36,7 +36,7 @@
 
 <SEO
     title="Serviços de Psicologia em Vitória ES | Bernardo Carielo"
-    description="Conheça os serviços de psicologia oferecidos por Bernardo Carielo em Vitória ES e online, com destaque para psicoterapia individual e terapia de casal."
+    description="Psicoterapia individual, terapia de casal e terapia online com o psicólogo Bernardo Carielo, em Jardim da Penha, Vitória ES. Veja por onde começar."
     canonical="https://psicologobernardo.com.br/servicos/"
     {jsonLd}
 />
@@ -48,9 +48,8 @@
         <div class="topo__texto">
             <h1><b>Serviços de psicologia</b> em Vitória e online</h1>
             <p>
-                Ofereço diferentes caminhos de cuidado clínico, todos baseados na escuta atenta e na
-                presença humana. Seja na terapia individual ou de casal, o foco é construir um espaço
-                seguro para o seu desenvolvimento.
+                Atendo adultos e casais, no consultório em Jardim da Penha e online. A maior parte do
+                meu trabalho é a psicoterapia individual.
             </p>
             <div class="botoes">
                 <Button
@@ -80,40 +79,27 @@
 
 <Section variant="white">
     <div class="conversa">
-        <p class="lead-paragraph">
-            Se você está buscando um psicólogo em Vitória, a forma mais simples de decidir por onde
-            começar é pensar na natureza da sua demanda. Quando a questão é sua história, seus
-            sentimentos, sua rotina ou seus relacionamentos, a porta principal costuma ser a
-            <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a>.
+        <h2>Por onde começar</h2>
+        <p>
+            Se o que pesa é a sua história, o trabalho, uma decisão ou o que você sente, a
+            <a href="/servicos/psicoterapia-individual/">psicoterapia individual</a> costuma ser o começo. Isso vale também quando o assunto é uma relação e você quer
+            falar dela sozinho.
         </p>
+        <p>
+            Se a relação é o assunto e os dois estão de acordo em conversar sobre ela, veja a
+            <a href="/servicos/terapia-de-casal/">terapia de casal</a>.
+        </p>
+        <p>Você não precisa decidir sozinho se tiver dúvidas. Podemos ver isso juntos.</p>
     </div>
 </Section>
 
 <Section variant="white">
     <div class="duas">
         <div class="section-header">
-        <h2>Serviços <b>principais</b></h2>
+        <h2>Os <b>atendimentos</b></h2>
     </div>
         <ul class="linhas">
-        {#each primaryServiceItems as item}
-            <li>
-                <a href={item.href} class="linhas__link">
-                    <h3><At texto={item.name} /></h3>
-                    <p>{item.description}</p>
-                </a>
-            </li>
-        {/each}
-        </ul>
-    </div>
-</Section>
-
-<Section variant="white">
-    <div class="duas">
-        <div class="section-header">
-        <h2>Outros <b>atendimentos</b></h2>
-    </div>
-        <ul class="linhas">
-        {#each serviceNavItems.slice(3) as item}
+        {#each serviceNavItems as item}
             <li>
                 <a href={item.href} class="linhas__link">
                     <h3><At texto={item.name} /></h3>
@@ -127,23 +113,10 @@
 
 <Section variant="beige">
     <div class="related-links duas">
-        <h3>Como decidir por onde começar</h3>
+        <h3>Veja também</h3>
         <ul>
-            <li>
-                <a href="/servicos/psicoterapia-individual/"
-                    >Quero um espaço para trabalhar minhas questões de forma individual</a
-                >
-            </li>
-            <li>
-                <a href="/servicos/terapia-de-casal/"
-                    >A principal demanda envolve a relação e precisa ser olhada em conjunto</a
-                >
-            </li>
-            <li>
-                <a href="/experiencia/"
-                    >Ainda não sei o tipo de serviço, mas reconheço a dor ou o contexto em que estou</a
-                >
-            </li>
+            <li><a href="/experiencia/">Ansiedade, relacionamentos e outros temas</a></li>
+            <li><a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">Consultório em Jardim da Penha</a></li>
         </ul>
     </div>
 </Section>

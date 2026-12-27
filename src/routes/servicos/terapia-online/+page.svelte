@@ -16,20 +16,20 @@
 
     const faqItems = [
         {
-            question: "Como funciona a terapia online?",
-            answer: "O atendimento acontece via videochamada no Google Meet ou Zoom. O processo é idêntico ao presencial: escuta ativa, sigilo e o mesmo rigor ético, mas com a praticidade de ser feito de onde você estiver.",
+            question: "A terapia online é diferente da presencial?",
+            answer: "O formato muda, e o cuidado é o mesmo. Algumas pessoas ficam mais à vontade por vídeo, outras no consultório.",
         },
         {
-            question: "O atendimento online é diferente do presencial?",
-            answer: "O formato muda, e o cuidado ético é o mesmo. A modalidade é regulamentada pelo Conselho Federal de Psicologia. Algumas pessoas se sentem à vontade por vídeo, outras preferem o consultório. Podemos conversar sobre o que faz mais sentido para você.",
-        },
-        {
-            question: "Quais são os requisitos para a sessão?",
-            answer: "Você precisa apenas de um dispositivo com câmera e microfone, uma conexão estável e, o mais importante: um lugar privativo onde você se sinta à vontade para falar sem ser interrompido.",
+            question: "E se a internet cair?",
+            answer: "Tentamos de novo. Se não der, combinamos por mensagem como continuar.",
         },
         {
             question: "Atende brasileiros no exterior?",
-            answer: "Sim. Atendo brasileiros que moram em outros países, de segunda a sexta, das 13h30 às 21h no horário de Brasília. Quem mora fora paga por transferência.",
+            answer: "Sim, em português, de segunda a sexta, das 13h30 às 21h no horário de Brasília. O pagamento é por transferência.",
+        },
+        {
+            question: "Atende casais online?",
+            answer: "Sim. Cada um pode estar em um lugar, desde que os dois estejam em acordo sobre a terapia.",
         },
     ];
 
@@ -55,7 +55,7 @@
                 serviceType: "Psicoterapia Online",
                 name: "Terapia Online",
                 description:
-                    "Psicoterapia online com a mesma qualidade e ética do atendimento presencial. Atendimento para todo o Brasil e brasileiros no exterior.",
+                    "Psicoterapia por videochamada, em português, para quem mora no Brasil ou no exterior.",
                 provider: {
                     "@id": schemaIds.organization,
                 },
@@ -92,7 +92,7 @@
 
 <SEO
     title="Terapia Online | Atendimento para todo o Brasil e Exterior"
-    description="Psicoterapia online pela Abordagem Centrada na Pessoa. Mesma qualidade e ética do atendimento presencial, com flexibilidade e segurança. Autorizada pelo CFP."
+    description="Terapia por videochamada com o psicólogo Bernardo Carielo, para quem mora longe de Vitória, viaja muito, vive fora do Brasil ou prefere fazer terapia de casa."
     canonical="https://psicologobernardo.com.br/servicos/terapia-online/"
     jsonLd={serviceSchema}
 />
@@ -110,10 +110,10 @@
 <section class="topo topo--foto">
     <div class="container">
         <div class="topo__texto">
-            <h1><b>Terapia Online</b> para todo o Brasil e Exterior</h1>
+            <h1><b>Terapia online</b> para todo o Brasil e exterior</h1>
             <p>
-                O mesmo acolhimento e ética do atendimento presencial, com
-                flexibilidade para se conectar de onde estiver, no seu ritmo.
+                Atendo por videochamada quem mora longe de Vitória, quem viaja muito e quem prefere fazer
+                terapia de casa.
             </p>
             <div class="botoes">
                 <Button
@@ -141,219 +141,91 @@
     </div>
 </section>
 
-<!-- TrustPanel -->
 <Section variant="white">
+    <article class="conversa">
+        <h2>Como funciona</h2>
+        <p>
+            No horário combinado, nos encontramos pelo Google Meet ou pelo Zoom. A sessão
+            <a href="/servicos/psicoterapia-individual/">individual</a> dura cerca de
+            {siteProfile.sessionMinutes.individual} minutos, e a
+            <a href="/servicos/terapia-de-casal/">de casal</a>, cerca de
+            {siteProfile.sessionMinutes.couple}. As sessões costumam ser semanais, mas também podemos
+            combinar outra frequência juntos.
+        </p>
+        <p>
+            O que muda é o meio. Eu escuto do mesmo jeito, e você traz o que estiver vivo para você
+            naquele dia. Não gravo as sessões.
+        </p>
+
+        <h2>Dá para criar vínculo por vídeo?</h2>
+        <p>
+            Sim. Para algumas pessoas, estar em casa até facilita. Outras sentem falta do cara a cara e
+            preferem o consultório. Se você está em Vitória, pode experimentar um formato e mudar depois.
+        </p>
+
+        <h2>O que você precisa</h2>
+        <ul>
+            <li>Um celular ou computador com câmera e internet estável</li>
+            <li>Um lugar onde você sinta que tem privacidade para os assuntos que quer trazer</li>
+            <li>Fones de ouvido, se puder. Eles ajudam na privacidade</li>
+        </ul>
+
+        <h2>Se você mora fora do Brasil</h2>
+        <p>
+            Morar em outro país mexe com muita coisa: a saudade, a língua, a sensação de não ser bem de
+            lugar nenhum. Aqui a conversa é em português, com alguém que conhece o lugar de onde você veio.
+        </p>
+        <p>
+            Atendo de segunda a sexta, das 13h30 às 21h, no horário de Brasília. O pagamento é por
+            transferência.
+        </p>
+
+        <h2>Sigilo e regras</h2>
+        <p>
+            O sigilo é o mesmo do consultório. O atendimento online é regulamentado pelo Conselho Federal
+            de Psicologia, na Resolução 9/2024.
+        </p>
+    </article>
+</Section>
+
+<Section variant="beige">
     <TrustPanel
-        title="O que esperar do seu consultório online"
-        intro="A modalidade é regulamentada pelo Conselho Federal de Psicologia. As sessões acontecem por vídeo, com o mesmo cuidado ético do atendimento presencial."
+        title="O que vale saber antes de marcar"
+        intro="Local, horário, formato e nota fiscal."
         primaryHref={buildWhatsAppUrl(whatsappMessages.online)}
-        primaryLabel="Agendar primeira sessão"
+        primaryLabel="Falar pelo WhatsApp"
         secondaryHref="/agendar/"
         secondaryLabel="Ver horários disponíveis"
     />
 </Section>
 
-<!-- Content -->
-<Section variant="white">
-    <article class="conversa">
-        <!-- Answer Box -->
-        <div class="answer-box">
-            <p>
-                A terapia online é o atendimento psicológico realizado via videochamada segura (Google Meet ou Zoom). 
-                Indicada para quem reside fora de Vitória, brasileiros no exterior ou quem busca praticidade, a 
-                modalidade mantém o mesmo rigor ético e clínico do consultório. As sessões duram 
-                {siteProfile.sessionMinutes.individual} minutos e são autorizadas pelo Conselho Federal de Psicologia.
-            </p>
-        </div>
-
-        <!-- Decision Grid -->
-        <div class="colunas">
-            <article>
-                <h3>Para quem é</h3>
-                <p>Quem viaja muito, mora longe do consultório ou prefere o conforto e a privacidade do próprio ambiente.</p>
-            </article>
-            <article>
-                <h3>Como acontece</h3>
-                <p>Encontros por vídeo, com foco total na sua experiência, sem deslocamentos.</p>
-            </article>
-            <article>
-                <h3>O que você precisa</h3>
-                <p>Internet estável, um dispositivo com câmera e um lugar onde você não possa ser ouvido ou interrompido.</p>
-            </article>
-        </div>
-
-        <h2>O que é e como funciona a terapia online</h2>
-        <p>
-            A terapia online oferece o mesmo acolhimento e ética do atendimento
-            presencial, com a flexibilidade de se conectar de onde estiver.
-            Regulamentada pelo Conselho Federal de Psicologia (Resolução 9/2024),
-            a modalidade permite encontros por videochamada, pelo Google Meet ou Zoom.
-        </p>
-        <p>
-            Ideal para quem mora fora de <strong>Vitória</strong>, vive em
-            outros estados ou países, ou prefere a praticidade de fazer terapia
-            de casa. Atendo
-            <strong
-                >pessoas de todo o Brasil e brasileiros vivendo no exterior</strong
-            >. Atendo das 13h30 às 21h, no horário de Brasília.
-        </p>
-
-        <h2>Vantagens reais da modalidade online</h2>
-        <p>
-            Diferente do que muitos pensam, o atendimento online não é uma "versão simplificada" da terapia. 
-            Ele oferece benefícios práticos que muitas vezes facilitam a continuidade do processo:
-        </p>
-        <ul>
-            <li>
-                <strong>Flexibilidade de localização</strong> — sua terapia acompanha você, mesmo em viagens
-            </li>
-            <li><strong>Economia de tempo</strong> — elimine o estresse e os custos de deslocamento no trânsito</li>
-            <li><strong>Ambiente familiar</strong> — estar no seu próprio espaço pode ajudar no relaxamento inicial</li>
-            <li>
-                <strong>Acessibilidade total</strong> — permite o cuidado para quem tem dificuldades de locomoção
-            </li>
-            <li>
-                <strong>Continuidade preservada</strong> — menos cancelamentos por imprevistos de logística
-            </li>
-        </ul>
-
-        <h2>Os requisitos para uma boa sessão online</h2>
-        <p>
-            Para que o processo flua com a mesma profundidade do presencial, recomendo alguns cuidados simples 
-            no momento da sessão:
-        </p>
-        <ul>
-            <li><strong>Conexão estável</strong> — de preferência Wi-Fi ou cabo para evitar quedas no áudio</li>
-            <li><strong>Lugar privativo</strong> — garantir que ninguém entrará no cômodo durante a sessão</li>
-            <li><strong>Fones de ouvido</strong> — aumentam a percepção de sigilo e melhoram o foco na fala</li>
-            <li><strong>Bateria carregada</strong> — para não interromper o raciocínio clínico por problemas técnicos</li>
-        </ul>
-
-        <!-- Mid-CTA -->
-        <div class="mid-cta-box">
-            <h3>A dúvida de muitos é: "conseguirei criar vínculo por vídeo?"</h3>
-            <p>
-                A experiência clínica mostra que o vínculo se constrói na qualidade da escuta e da aceitação, 
-                o que atravessa a tela com facilidade. Se quiser experimentar, marcamos uma primeira sessão.
-            </p>
-            <div class="botoes">
-                <Button
-                    href={buildWhatsAppUrl(whatsappMessages.online)}
-                    variant="primary"
-                >
-                    Falar agora
-                </Button>
-                <Button href="/agendar/" variant="outline">
-                    Ver horários disponíveis
-                </Button>
-            </div>
-        </div>
-
-        <h2>Atendimento para brasileiros no exterior</h2>
-        <p>
-            Viver em outro país traz desafios emocionais únicos. Atendo brasileiros que precisam falar sobre 
-            suas experiências na sua língua nativa, garantindo que as nuances culturais e emocionais sejam 
-            plenamente compreendidas pelo terapeuta.
-        </p>
-
-        <h2>Segurança e ética digital</h2>
-        <p>
-            Utilizo ferramentas que respeitam a LGPD e as normas do CFP. Não há gravação de sessões e 
-            os links são gerados exclusivamente para o seu horário. O sigilo profissional é 
-            rigorosamente o mesmo do atendimento físico.
-        </p>
-    </article>
-</Section>
-
-<!-- Info Grid -->
-<Section variant="white">
-    <div class="colunas">
-        <div>
-            <h3>Videochamada</h3>
-            <p>As sessões acontecem por videochamada, pelo Google Meet ou Zoom.</p>
-        </div>
-        <div>
-            <h3>Sigilo Garantido</h3>
-            <p>Atendimento 100% regulamentado pelo Código de Ética do Psicólogo e normas do CFP.</p>
-        </div>
-        <div>
-            <h3>Horários</h3>
-            <p>Atendo de segunda a sexta, das 13h30 às 21h, no horário de Brasília.</p>
-        </div>
-        <div>
-            <h3>Brasil e Exterior</h3>
-            <p>Acolhimento para brasileiros em qualquer lugar do mundo, sem barreiras geográficas.</p>
-        </div>
-    </div>
-</Section>
-
-<!-- CTA Box -->
-<Section variant="beige">
-    <div class="cta-box">
-        <h3>Agende sua <b>terapia online</b></h3>
-        <p>
-            Me escreva pelo WhatsApp e combinamos o melhor horário, considerando o seu fuso se você
-            estiver fora do Brasil.
-        </p>
-        <Button
-            href={buildWhatsAppUrl(whatsappMessages.online)}
-            variant="primary"
-        >
-            Falar no WhatsApp
-        </Button>
-        <p class="cta-box__alt">
-            Prefere escolher pela agenda? <a href="/agendar/">Veja os horários disponíveis</a>.
-        </p>
-    </div>
-</Section>
-
-<!-- Related Links -->
-<Section variant="white">
-    <div class="related-links duas">
-        <h3>Veja também</h3>
-        <ul>
-            <li>
-                <a href="/servicos/psicoterapia-individual/"
-                    >Psicoterapia Individual em Vitória</a
-                >
-            </li>
-            <li>
-                <a href="/servicos/terapia-de-casal/"
-                    >Terapia de Casal Online</a
-                >
-            </li>
-            <li>
-                <a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/"
-                    >Psicólogo em Vitória ES</a
-                >
-            </li>
-            <li>
-                <a href="/sobre/">Conheça a Abordagem Centrada na Pessoa</a>
-            </li>
-        </ul>
-    </div>
-</Section>
-
-<!-- FAQ -->
 <Section variant="white" id="faq">
     <div class="duas">
         <div class="section-header">
-        <h2>Dúvidas comuns sobre <b>o atendimento online</b></h2>
+        <h2>Perguntas frequentes sobre <b>terapia online</b></h2>
     </div>
         <Faq items={faqItems} />
     </div>
 </Section>
 
-<!-- CTA Final -->
+<Section variant="white">
+    <div class="related-links duas">
+        <h3>Veja também</h3>
+        <ul>
+            <li><a href="/servicos/psicoterapia-individual/">Psicoterapia individual</a></li>
+            <li><a href="/servicos/terapia-de-casal/">Terapia de casal</a></li>
+            <li><a href="/psicologo-vitoria-es/psicologo-jardim-da-penha/">Consultório em Jardim da Penha</a></li>
+            <li><a href="/sobre/">Conheça a Abordagem Centrada na Pessoa</a></li>
+        </ul>
+    </div>
+</Section>
+
 <Section variant="gradient">
     <div class="cta-content">
-        <h2>Quando quiser <b class="sub">começar</b></h2>
-        <p>Basta me escrever. Combinamos o horário e conversamos com calma no nosso encontro.</p>
-        <Button
-            href={buildWhatsAppUrl(whatsappMessages.online)}
-            variant="secondary"
-        >
-            Falar no WhatsApp
+        <h2 class="curto">Quando quiser começar, <b class="sub">basta me escrever</b></h2>
+        <p>Combinamos o horário, considerando o seu fuso se você estiver fora do Brasil.</p>
+        <Button href={buildWhatsAppUrl(whatsappMessages.online)} variant="secondary">
+            Falar pelo WhatsApp
         </Button>
     </div>
 </Section>

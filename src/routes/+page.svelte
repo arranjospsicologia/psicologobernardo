@@ -558,7 +558,7 @@
 		justify-content: flex-end;
 		align-items: center;
 		min-height: clamp(660px, 46vw, 860px);
-		padding-block: 72px;
+		padding-block: 46px;
 	}
 
 	.servicos__texto {
@@ -583,11 +583,11 @@
 	}
 
 	.servicos h2 + p {
-		margin-top: 1.1rem;
+		margin-top: 0.9rem;
 	}
 
 	.servicos ul {
-		margin-top: 1.8rem;
+		margin-top: 1.4rem;
 	}
 
 	.servicos li + li {

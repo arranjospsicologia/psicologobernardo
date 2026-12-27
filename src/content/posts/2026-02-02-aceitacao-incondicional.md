@@ -29,7 +29,7 @@ faq:
   - question: "Como a terapia ajuda a desenvolver autoaceitação?"
     answer: "Na Abordagem Centrada na Pessoa, o terapeuta oferece uma experiência de aceitação genuína - sem julgamento, sem condições. Vivenciar isso repetidamente ajuda a internalizar uma forma mais gentil de se relacionar consigo mesmo."
   - question: "Posso aprender a me aceitar sozinho?"
-    answer: "Em parte, sim. Práticas de autocompaixão, como as desenvolvidas por Kristin Neff, podem ajudar. Mas a aceitação é, por natureza, relacional. Muitas vezes, precisamos de alguém que nos aceite primeiro para aprendermos a aceitar a nós mesmos."
+    answer: "Em parte, sim. Mas a aceitação é, por natureza, relacional. Muitas vezes, precisamos de alguém que nos aceite primeiro para aprendermos a aceitar a nós mesmos."
   - question: "E se eu não conseguir me aceitar de jeito nenhum?"
     answer: "Esse sentimento é mais comum do que parece. Muitas pessoas foram ensinadas, desde cedo, que não mereciam aceitação. A terapia pode ser um caminho para revisitar essas crenças e construir uma relação diferente consigo."
 references:

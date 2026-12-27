@@ -187,7 +187,7 @@ Aqui está o que pode surpreender: <a href="/psicoterapia/terapia-sem-respostas-
 </section>
 
 <section>
-<h2>O que costuma ajudar nessa primeira conversa?</h2>
+<h2>O que costuma ajudar nessa primeira sessão?</h2>
 
 <p>
 O que mais ajuda não é chegar brilhando em clareza, mas chegar com alguma honestidade sobre o que está difícil. Às vezes isso vem como um problema bem nomeado. Às vezes vem como desconforto difuso. As duas coisas servem.
@@ -216,7 +216,7 @@ Se você está pensando em começar, veja como funciona a <a href="/servicos/psi
 </section>
 
 <section class="cta">
-<h2>Se quiser, a primeira conversa pode começar sem roteiro</h2>
+<h2>Se quiser, a primeira sessão pode começar sem roteiro</h2>
 
 <p>
 Você pode chegar com uma dúvida, com um incômodo, com um episódio recente ou até com a frase "não sei bem o que dizer". Isso já basta para começar. O mais importante é que exista espaço para você falar sem precisar ter clareza.

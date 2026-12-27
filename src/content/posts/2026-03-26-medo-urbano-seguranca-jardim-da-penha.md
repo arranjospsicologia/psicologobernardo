@@ -24,7 +24,7 @@ faq:
   - question: "É normal sentir medo de andar na rua em Vitória?"
     answer: "Sim. Algum nível de cautela pode ser uma resposta realista ao contexto urbano. O ponto de atenção aparece quando o medo começa a impedir atividades importantes, encontros e deslocamentos simples."
   - question: "Como diferenciar prudência de ansiedade excessiva?"
-    answer: "A prudência adapta a rotina sem paralisar a vida. A ansiedade excessiva costuma gerar evitação, hipervigilância constante e sofrimento desproporcional mesmo em situações relativamente manejáveis. O <a href=\"https://www.nhs.uk/mental-health/conditions/agoraphobia/symptoms/\" target=\"_blank\" rel=\"noopener\">NHS</a> descreve sintomas semelhantes ao caracterizar a agorafobia."
+    answer: "A prudência adapta a rotina sem paralisar a vida. A ansiedade excessiva costuma gerar evitação, hipervigilância constante e sofrimento desproporcional mesmo em situações relativamente manejáveis. O NHS, o serviço público de saúde britânico, descreve sintomas semelhantes ao caracterizar a agorafobia."
   - question: "Medo urbano pode piorar com o tempo?"
     answer: "Pode. Quando a pessoa passa a evitar cada vez mais lugares e horários, o corpo aprende que sair é sempre perigoso, e a sensação de ameaça tende a aumentar."
   - question: "Terapia ajuda mesmo quando o risco da cidade é real?"

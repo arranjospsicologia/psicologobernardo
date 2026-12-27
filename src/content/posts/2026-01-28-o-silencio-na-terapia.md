@@ -54,7 +54,7 @@ O silêncio na terapia muitas vezes é mal compreendido. Vivemos em um mundo ond
 <section>
 <h2>O papel do psicólogo no silêncio</h2>
 <p>Se fico em silêncio, não é porque estou distante ou julgando. Pelo contrário. Fico ali com você, sem pressa. Interromper um silêncio produtivo pode ser como acordar alguém de um sonho importante; quebra-se o fluxo de descoberta.</p>
-<p>Nossa presença silenciosa é uma forma de dizer: "Estou aqui com você, pode levar o tempo que precisar, este espaço é seguro".</p>
+<p>Minha presença silenciosa é uma forma de dizer: "Estou aqui com você, pode levar o tempo que precisar, este espaço é seguro".</p>
 </section>
 
 <section>

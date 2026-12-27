@@ -208,7 +208,7 @@ Se ainda estiver em dúvida, você não precisa decidir tudo sozinho antes de co
 <h2>Se fizer sentido, começamos pelo formato que cabe na sua vida hoje</h2>
 
 <p>
-Não existe obrigação de acertar a modalidade perfeita antes da primeira conversa. Você pode me contar como está sua rotina, sua privacidade e o que tem dificultado começar, e eu explico qual formato tende a ficar mais sustentável neste momento.
+Não existe obrigação de acertar a modalidade perfeita antes da primeira sessão. Você pode me contar como está sua rotina, sua privacidade e o que tem dificultado começar, e eu explico qual formato tende a ficar mais sustentável neste momento.
 </p>
 
 <p>

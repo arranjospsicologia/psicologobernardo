@@ -44,7 +44,7 @@ faq:
   - question: "Terapia é indicada para quem está fazendo TCC e está travado?"
     answer: "Pode ser indicada quando o TCC vira fonte de sofrimento, paralisia, autocobrança intensa ou sensação de incapacidade. A terapia pode ajudar a entender o que mantém o travamento, reduzir o peso emocional do processo e construir uma forma mais gentil e possível de seguir, respeitando limites e realidade da rotina."
   - question: "Como agendar terapia perto da UFES em Vitória (ES)?"
-    answer: "Você pode começar entrando em contato pelo site para tirar dúvidas e verificar horários disponíveis. Se a prioridade for praticidade, vale informar que você estuda na UFES e qual turno/rotina (aulas, estágio, laboratório), para buscar um horário compatível e sustentável durante o semestre."
+    answer: "Basta me escrever pelo WhatsApp. Combinamos o horário e o formato, e conversamos com calma na primeira sessão. Se a prioridade for praticidade, vale informar que você estuda na UFES e qual turno/rotina (aulas, estágio, laboratório), para buscar um horário compatível e sustentável durante o semestre."
   - question: "Vale escolher psicólogo só pela proximidade da UFES?"
     answer: "Não. A proximidade ajuda, mas também vale verificar CRP, tipo de atendimento, formato, ética profissional e se o processo faz sentido para a sua demanda."
   - question: "Existe atendimento psicológico além do particular nessa região?"
